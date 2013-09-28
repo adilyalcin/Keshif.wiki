@@ -1,6 +1,6 @@
 h2. Adding Keshif
 
-# Insert kshf.init(params) function in a page load callback (===) using an object with parameters defined ===here===.
+# Insert kshf.init(params) function in a page load callback (===) using an object with parameters defined "here":#basic-config-parameters.
 # You need to include javascript files for jquery, d3, keshif and magnific-popup. You can insert the following scripts to your page, if you want to use current keshif distribution structure. Your file locations and names may vary.
 
 @<script type="text/javascript" src="./jquery/jquery-1.9.1.min.js"></script>@
