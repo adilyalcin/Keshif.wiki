@@ -1,6 +1,8 @@
+
+
 h2. Adding Keshif
 
-# Insert kshf.init(params) function in a page load callback (===) using an object with parameters defined "here":#basic-config-parameters.
+# Insert kshf.init(params) function in a page load callback (===) using an object with parameters defined <a href="#basicconfigparameters">here</a>.
 # You need to include javascript files for jquery, d3, keshif and magnific-popup. You can insert the following scripts to your page, if you want to use current keshif distribution structure. Your file locations and names may vary.
 
 @<script type="text/javascript" src="./jquery/jquery-1.9.1.min.js"></script>@
@@ -11,6 +13,8 @@ h2. Adding Keshif
 Also, insert the following style sheets for keshif and magnific-popup to your page head section:
 @<link rel="stylesheet" type="text/css" href="./keshif.css"/>@
 @<link rel="stylesheet" href="magnific-popup/magnific-popup.css">@
+
+<a name="basicconfigparameters"></a>
 
 h2. Basic Config Parameters
 
@@ -191,4 +195,3 @@ In the case above 'Size' is the name of the column we want to access, and spill.
 ## Google: google.setOnLoadCallback(loadChart);
 
 * You can only add 1 keshif per page for now. Future updates may support multiple instances.
-
