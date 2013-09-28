@@ -12,9 +12,6 @@ Also, insert the following style sheets for keshif and magnific-popup to your pa
 @<link rel="stylesheet" type="text/css" href="./keshif.css"/>@
 @<link rel="stylesheet" href="magnific-popup/magnific-popup.css">@
 
-
-***
-
 h2. Basic Config Parameters
 
 - domID :=
@@ -40,3 +37,120 @@ _string - Optional_ - If provided, chart title is shown as the top row. =:
 
 - loadedCb :=
 _function - Optional_ - The function called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data you'd like to do here. =:
+
+
+h2. Source Config Parameters
+
+Source description object is composed of main source parameters (gdoc or text file), and an array of data sheet descriptions.
+
+h3. Google Spreadsheet Parameters
+
+- gdocId :=
+_string_ - The id of your google document. =:
+
+*Access control:* Set share setting of your document to whoever you want to allow access (read) to your data on the webpage. You can make your spreadsheet public, or you can only share it with a specific group of people.
+
+h3. Text File Parameters
+
+Each data sheet is expected to be in separate files. The file names are generated using sheet name and the following parameters.
+
+- dirPath := _string_ - The directory which stores the files.
+- fileType:= 
+_string_ - Only 'csv' is supported for now. The first row (line) must only include column names / headers.
+Full file path is dirPath+sheetName+"."+fileType =:
+
+h3. Data Sheet Parameters
+
+First sheet listed always holds primary data (shown/filtered on the list). Following parameters are supported:
+
+- name := 
+_string_ - Sheet name. If using google spreadhseet, it is the sheet name shown on bottom. If using text files, it is the file name without extension. =:
+
+- id := 
+_string - Optional_ - By default, the column that holds the unique id for each row in the data tables is assumed to be named 'id'. If it is names something else (ie. studentid), and you don't want to/cannot update spreadsheet, insert the column header name here. =:
+
+- tableName := 
+_string - Optional_
+By default, the tableName is the same as name parameter for sheet. If you need to use the same data table for multiple charts (for example, have two filters based on teams (baseball dataset)), you need to download the same dataset twice using different tableName's. You should then link catTableName with this custom tableNames. =:
+
+- query := 
+_string - Optional, Google Spreadheet only_
+The query string as accepted by google. Example: "select A,B,D" The documentation is on "this page":https://developers.google.com/chart/interactive/docs/querylanguage. =:
+
+- range :=
+_string - Optional, Google Spreadheet only_
+You can get a subset of the dataset using this parameter. Example: "A1:S100"
+The range (including header row) that you want to retrieve from the data sheet. =:
+
+
+
+h2. Facet Parameters
+
+The properties that can be defined in each facet are:
+
+- facetTitle:=
+_string_ - The title of the facet =:
+
+- itemMapCtgry:=
+_function_ - A function that gets a primary item and returns how the data is mapped to categories in facet. 
+It can return null, a single value, or an array of values for multiple mappings. =:
+
+- filter:=
+_object_ - The text used for displaying filter state. Ex: { rowConj: 'on', rowGroupName: 'road types' } =:
+
+- timeTitle:= 
+_string_ - The title text used for timeline. Only the first facet defined in the array can include a time extension. =:
+
+- itemMapTime :=
+_function_ - A function that gets a primary item and returns time object(s) relating to that item. =:
+
+- catTableName:=
+_string - Optional_
+By default, the list of categories is generated from the values returned by itemMapCtgry function. In some cases, the category data may be available in a spreadsheet already loaded, and include additional information per category. If so, you can provide catTableName, which matches the tableName in data source description. Parameters that take a category description will take all the row data in this specified table. =:
+
+- catLabelText:=
+_function - Optional_
+By default, category labels are automatically extrackted from cells.
+If you have a separate sheet that describes labels (see catTableName) and/or you want to use abbreviations, you can define a function which returns the label of a given category data. =:
+
+- catTooltipText:= 
+_function - Optional_
+By default, the tooltip text (shown on mouse over) is the same as label text.
+However, in some cases, you may choose to use abbreviations for labels and display full text as a tooltip.
+You can set this property to a function similar to catLabelText, but returns a different (longer/full) string for label. =:
+
+- catDispCountFix:=
+_integer - Optional_
+By default, the number of visible categories is dynamically adjusted by the layout algorithm. If you need a specific & static number of visible categories in a facet, you can specify it using this parameter. =:
+
+- singleSelect:= 
+_boolean - Optional_
+If you want the categories to be single-select only (like a radio box), set this parameter to true. =:
+
+- forceSearch:=
+_boolean - Optional_
+By default, text search on category labels is enabled ahwn there are 20 or more categories.
+If this property is set false, text search will not be shown in such a case.
+If this property is set true, text search will be shown regardless of category count. =:
+
+- collapsed:=
+_boolean - Optional_
+If set to true, the facet will be shown as collapsed (title only). =:
+
+- sortingFuncs:=
+_object - Optional_
+This is an array of sorting descriptions. Each option can have the following properties: =:
+
+h3. Sorting Options
+
+- name:=
+_string - Optional_ - If you have multiple sorting options, name will be displayed in combob-box selection. =:
+
+- func:=
+_function_ - The function that takes two category data, and returns a sorting order, as can be used by JavaScript array sort function (-1,0,1). =:
+
+- no_resort:=
+_boolean - Optional_
+By default, the categories are resorted after each update. In some cases, you may want a static ordering of categories. If so, set this parameter to true. =:
+
+
