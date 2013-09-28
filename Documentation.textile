@@ -48,6 +48,9 @@ h3. Google Spreadsheet Parameters
 - gdocId :=
 _string_ - The id of your google document. =:
 
+You also need to include the following script to load data from google spreadhsheets:
+@<script type="text/javascript" src="http://www.google.com/jsapi"></script>@
+
 *Access control:* Set share setting of your document to whoever you want to allow access (read) to your data on the webpage. You can make your spreadsheet public, or you can only share it with a specific group of people.
 
 h3. Text File Parameters
@@ -153,4 +156,39 @@ _function_ - The function that takes two category data, and returns a sorting or
 _boolean - Optional_
 By default, the categories are resorted after each update. In some cases, you may want a static ordering of categories. If so, set this parameter to true. =:
 
+h2. List Parameters
+
+- contentFunc:=
+_function_ - A function that takes a primary item data, and returns an html describing how an item should appear on the display. =:
+
+- sortOpts:=
+_array_ -  An array or sorting options. TODO: complete =:
+
+- textSearch:= 
+_function - Optional_
+A function that returns a text given a primary item, which is used by the text search option. You can return any specific row or combinations to enable searching in multiple fields. =:
+
+- textSearchTitle:=
+_string - Optional_
+By default, this parameter is set to "title". Text search displays "Search *textSearchTitle*" as text to guide the user. By updating this, you can guide the user to which fields the search is performed. =:
+
+h2. Notes
+
+How do you define functions that take data parameters? Let's take a look at an example function:
+itemMapFunc : function(spill){ return spill.data[spillsCol.Size]; },
+
+Parameter spill holds a primary item, and related data is stored in data property as an array.
+spillsCol is a custom variable set by the user for easy access to kshf.dt_ColNames.Spills;
+kshf.dt_ColNames.*** maps column names to column index (as can be used in a data property).
+In the case above 'Size' is the name of the column we want to access, and spill.data[spillsCol.Size] returns the relevant data.
+
+* If you need better date object support for your data/display, you can include moment library (not required by keshif by default)
+	<script type="text/javascript" src="moment.min.js" charset="utf-8"></script>
+
+* You can use various page callback methods depending on the frameworks you use.
+## lean: define body onLoad event.
+## jquery: $(document).ready(loadChart);
+## Google: google.setOnLoadCallback(loadChart);
+
+* You can only add 1 keshif per page for now. Future updates may support multiple instances.
 
