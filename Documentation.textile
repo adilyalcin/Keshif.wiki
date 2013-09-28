@@ -1,8 +1,6 @@
-
-
 h2. Adding Keshif
 
-# Insert kshf.init(params) function in a page load callback (===) using an object with parameters defined <a href="#basicconfigparameters">here</a>.
+# Insert kshf.init(params) function in a <a href="#howtocallback">page load callback</a> using an object with parameters defined <a href="#basicconfigparameters">here</a>.
 # You need to include javascript files for jquery, d3, keshif and magnific-popup. You can insert the following scripts to your page, if you want to use current keshif distribution structure. Your file locations and names may vary.
 
 @<script type="text/javascript" src="./jquery/jquery-1.9.1.min.js"></script>@
@@ -10,9 +8,9 @@ h2. Adding Keshif
 @<script type="text/javascript" src="./keshif.js" charset="utf-8"></script>@
 @<script type="text/javascript" src="./magnific-popup/jquery.magnific-popup.js"></script>@
 
-Also, insert the following style sheets for keshif and magnific-popup to your page head section:
+Also, insert the following style sheets to your page head section:
 @<link rel="stylesheet" type="text/css" href="./keshif.css"/>@
-@<link rel="stylesheet" href="magnific-popup/magnific-popup.css">@
+@<link rel="stylesheet" href="./magnific-popup/magnific-popup.css">@
 
 <a name="basicconfigparameters"></a>
 
@@ -188,6 +186,9 @@ In the case above 'Size' is the name of the column we want to access, and spill.
 
 * If you need better date object support for your data/display, you can include moment library (not required by keshif by default)
 	<script type="text/javascript" src="moment.min.js" charset="utf-8"></script>
+
+
+<a name="howtocallback"></a>
 
 * You can use various page callback methods depending on the frameworks you use.
 ## lean: define body onLoad event.
