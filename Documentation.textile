@@ -1,3 +1,48 @@
+h2. Sample Code
+
+Here is a sample code that creates a keshif widget for your dataset that uses 2 simple category facets. All the parameter options are described below the sample code.
+
+<pre><code>kshf.init({
+    facetTitle: "5 Years of Infosthetics",
+    domID : "#chart_div4",
+    itemName : "posts",
+    categoryTextWidth:186,
+    source : {
+        gdocId : '0Ai6LdDWgaqgNdFhuMXh0V1E2Wk5tU19JaDltUWVMVnc',
+        sheets : [ {name:"Posts"}]
+    },
+    loadedCb: function(){
+        postCols = kshf.dt_ColNames.Posts;
+        kshf.cellToArray(kshf.dt.Posts, [postCols.categories], ",", false);
+    },
+    charts: [
+        {
+            facetTitle: "Categories",
+            itemMapCtgry : function(post){ return post.data[postCols.categories]; },
+            filter: { rowConj: 'in category' }
+        },{
+            facetTitle: "Author",
+            itemMapCtgryf : function(post){ return post.data[postCols.author]; },
+            catDispCountFix: 6,
+            filter: { rowConj: 'in category' }
+        }
+    ],
+    sortOpts:{
+        columns : [
+            {   name: 'Date',
+                width: 45,
+                value: function(d){ return d.data[postCols.date].getUTCFullYear(); },
+                value_type : 'number'
+            }
+        ],
+        textSearch : function (d) { return d.data[postCols.title]; },
+        textSearchTitle : "post title",
+        contentFunc : function(d) { 
+        	// return an html string which you can generate from the data parameter, d
+        }
+    }
+});</code></pre>
+
 h2. Adding Keshif
 
 # Insert kshf.init(params) function in a <a href="#howtocallback">page load callback</a> using an object with parameters defined <a href="#basicconfigparameters">here</a>.
