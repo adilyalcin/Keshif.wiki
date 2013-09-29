@@ -23,16 +23,16 @@ _string_ - HTML Dom element ID which will hold all the interface components (sta
 _string_ - The name of the primary item of your dataset. Item name is shown on top of list display, as in "X *itemName* (selected)" =:
 
 - categoryTextWidth :=
-_integer_ - The text width in left facet panel (pixels). This width includes the text for category label and item count. Make it wide enough so that all your labels are visible. You can define abbrevations to make them shorter. ((TODO Link)) =:
+_integer_ - The text width in left facet panel (pixels). This width includes the text for category label and item count. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make them shorter . =:
 
 - source :=
-_object_ - Data source description (text files or google spreadsheet), specified as an object with properties. Source parameter options are explained <a href="#sourceparams">here</a> =:
+_object_ - Data source description (text files or google spreadsheet), specified as an object with properties. Source parameter options are explained <a href="#sourceparams">here</a>. =:
 
 - charts :=
-_array_ - Facet descriptions, specified as an array. Facets are inserted in the order specified top to bottom. Facet parameter options are explained <a href="#chartparams">here</a> =:
+_array_ - Facet descriptions, specified as an array. Facets are inserted in the order specified top to bottom. Facet parameter options are explained <a href="#chartparams">here</a>. =:
 
 - list :=
-_object_ - List display description. List parameter options are explained <a href="#listparams">here</a> =:
+_object_ - List display description. List parameter options are explained <a href="#listparams">here</a>. =:
 
 - chartTitle := 
 _string - Optional_ - If provided, chart title is shown as the top row. =:
@@ -58,11 +58,11 @@ You also need to include the following script to load data from google spreadhsh
 
 h3. Text File Parameters
 
-Each data sheet is expected to be in separate files. The file names are generated using sheet name and the following parameters.
+Each data sheet is expected to be in separate files. The full file path & names are generated using dirPath+sheetName+"."+fileType.
 
 - dirPath := _string_ - The directory which stores the files.
 - fileType:= 
-_string_ - Only 'csv' is supported for now. The first row (line) must only include column names / headers. Full file path is dirPath+sheetName+"."+fileType =:
+_string_ - Only 'csv' is supported for now. The first row (line) must only include column names / headers.  =:
 
 h3. Data Sheet Parameters
 
@@ -112,6 +112,8 @@ _function_ - A function that gets a primary item and returns time object(s) rela
 _string - Optional_
 By default, the list of categories is generated from the values returned by itemMapCtgry function. In some cases, the category data may be available in a spreadsheet already loaded and include additional information per category. If so, you can provide catTableName, which matches the tableName in data source description. Parameters that take a category description will take all the row data in this specified table. =:
 
+<a name="catLabelText"></a>
+
 - catLabelText:=
 _function - Optional_
 By default, category labels are automatically extracted from cells. If you have a separate sheet that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data. =:
@@ -153,8 +155,7 @@ _string - Optional_ - If you have multiple sorting options, name will be display
 _function_ - The function that takes two category data, and returns a sorting order, as can be used by JavaScript array sort function (-1,0,1). =:
 
 - no_resort:=
-_boolean - Optional_
-By default, the categories are resorted after each update. In some cases, you may want a static ordering of categories. If so, set this parameter to true. =:
+_boolean - Optional_ - By default, the categories are resorted after each update. In some cases, you may want a static ordering of categories. If so, set this parameter to true. =:
 
 <a name="listparams"></a>
 
@@ -176,16 +177,14 @@ By default, this parameter is set to "title". Text search displays "Search *text
 
 h2. Notes
 
-How do you define functions that take data parameters? Let's take a look at an example function:
-itemMapFunc : function(spill){ return spill.data[spillsCol.Size]; },
+How do you define functions that take data parameters? Let's take a look at this example function:
 
-Parameter spill holds a primary item, and related data is stored in data property as an array.
-spillsCol is a custom variable set by the user for easy access to kshf.dt_ColNames.Spills;
-kshf.dt_ColNames.*** maps column names to column index (as can be used in a data property).
-In the case above 'Size' is the name of the column we want to access, and spill.data[spillsCol.Size] returns the relevant data.
+@itemMapFunc : function(spill){ return spill.data[spillsCol.Size]; }@
+
+Parameter _spill_ holds a primary item, and related data is stored in data property as an array (spill.data[]). The next question is how to know the integer index of a column easily? spillsCol is a custom variable set by the user to kshf.dt_ColNames.Spills. kshf.dt_ColNames.'tableName' maps column names to column index (as can be used in a data property). In the case above 'Size' is the name of the column we want to access, and spill.data[spillsCol.Size] returns the relevant data.
 
 * If you need better date object support for your data/display, you can include moment library (not required by keshif by default)
-	<script type="text/javascript" src="moment.min.js" charset="utf-8"></script>
+@<script type="text/javascript" src="moment.min.js" charset="utf-8"></script>@
 
 
 <a name="howtocallback"></a>
