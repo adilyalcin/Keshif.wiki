@@ -28,9 +28,9 @@ h2. Demos
   *Filters* (5): _Result, Vote Date, Session, Yea's, Nay's_
 * "Transactions In Major League Baseball":http://adilyalcin.github.io/Keshif/demo/baseball.html - 4022 items
   *Filters* (5): _Transaction Type, Date, From Team, From League, To Team, To League_
-* "Zoo - Some Animal List":http://adilyalcin.github.io/Keshif/zoo.html 
-* "Reuters 1987 News Dataset":http://adilyalcin.github.io/Keshif/reuters.html - 21578 items
+* "Zoo - Some Animal List":http://adilyalcin.github.io/Keshif/demo/zoo.html 
+* "Reuters 1987 News Dataset":http://adilyalcin.github.io/Keshif/demo/reuters.html - 21578 items
   *Filters* (5): _Category, Date, Topic, Country, People_
-* "Marvin Minsky's publications":http://adilyalcin.github.io/Keshif/minsky.html - 248 items
+* "Marvin Minsky's publications":http://adilyalcin.github.io/Keshif/demo/minsky.html - 248 items
   *Filters* (4): _Topic, Year, Co-Authors, Publication Type_
 
