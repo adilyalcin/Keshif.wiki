@@ -34,3 +34,7 @@ h2. Demos
 * "Marvin Minsky's publications":http://adilyalcin.github.io/Keshif/demo/minsky.html - 248 items
   *Filters* (4): _Topic, Year, Co-Authors, Publication Type_
 
+h3. Author
+
+Mehmet Adil Yalcin @ HCIL, University of Maryland, College Park
+
