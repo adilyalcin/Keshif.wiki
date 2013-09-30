@@ -3,8 +3,11 @@ h1. Keshif
 * You have some list-of-items (mails, digital collections, news, ...) that you want to easily get an overview of?
 * Filtering options that feels intuitive, and gives you the right power when needed?
 * Don't have much screen space for the box, and want to scale easily without losing control?
+* Simple API to manage it all.
 
 *Keshif* is here to help you.
+
+To see how to use Keshif and further documetation, "serve yourself":https://github.com/adilyalcin/Keshif/wiki/Documentation.
 
 h2. Demos
 
@@ -37,4 +40,3 @@ h2. Demos
 h3. Author
 
 Mehmet Adil Yalcin @ HCIL, University of Maryland, College Park
-
