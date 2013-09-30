@@ -1,6 +1,6 @@
 h2. Sample Code
 
-Here is a sample code that creates a keshif widget for your dataset that uses 2 simple category facets. All the parameter options are described below the sample code.
+Here is a sample code that creates a keshif widget for your dataset that uses 2 simple category facets. All the parameter options used below and more are described below this sample code.
 
 <pre><code>kshf.init({
     facetTitle: "5 Years of Infosthetics",
