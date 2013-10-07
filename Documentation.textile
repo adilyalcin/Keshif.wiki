@@ -18,11 +18,11 @@ Here is a sample code that creates a keshif widget for your dataset that uses 2 
     charts: [
         {
             facetTitle: "Categories",
-            itemMapCtgry : function(post){ return post.data[postCols.categories]; },
+            catItemMap : function(post){ return post.data[postCols.categories]; },
             filter: { rowConj: 'in category' }
         },{
             facetTitle: "Author",
-            itemMapCtgryf : function(post){ return post.data[postCols.author]; },
+            catItemMap : function(post){ return post.data[postCols.author]; },
             catDispCountFix: 6,
             filter: { rowConj: 'in category' }
         }
@@ -142,7 +142,7 @@ The properties that can be defined in each facet are:
 - facetTitle:=
 _string_ - The title of the facet =:
 
-- itemMapCtgry:=
+- catItemMap:=
 _function_ - A function that gets a primary item and returns how the data is mapped to categories in facet. 
 It can return null, a single value, or an array of values for multiple mappings. =:
 
@@ -152,12 +152,12 @@ _object_ - The text used for displaying filter state. Ex: { rowConj: 'on', rowGr
 - timeTitle:= 
 _string_ - The title text used for timeline. Only the first facet defined in the array can include a time extension. =:
 
-- itemMapTime :=
+- timeItemMap :=
 _function_ - A function that gets a primary item and returns time object(s) relating to that item. =:
 
 - catTableName:=
 _string - Optional_
-By default, the list of categories is generated from the values returned by itemMapCtgry function. In some cases, the category data may be available in a spreadsheet already loaded and include additional information per category. If so, you can provide catTableName, which matches the tableName in data source description. Parameters that take a category description will take all the row data in this specified table. =:
+By default, the list of categories is generated from the values returned by catItemMap function. In some cases, the category data may be available in a spreadsheet already loaded and include additional information per category. If so, you can provide catTableName, which matches the tableName in data source description. Parameters that take a category description will take all the row data in this specified table. =:
 
 <a name="catLabelText"></a>
 
