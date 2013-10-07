@@ -93,6 +93,8 @@ Source description object is composed of main source parameters (gdoc or text fi
 
 h3. Google Spreadsheet Parameters
 
+Basic information about accessing Google Spreadsheets is available "here":https://developers.google.com/chart/interactive/docs/spreadsheets .
+
 - gdocId :=
 _string_ - The id of your google document. =:
 
