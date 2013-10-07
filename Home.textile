@@ -9,6 +9,10 @@ h1. Keshif
 
 To see how to use Keshif and further documentation, "serve yourself":https://github.com/adilyalcin/Keshif/wiki/Documentation.
 
+h2. Screenshot
+
+<img src="https://raw.github.com/adilyalcin/Keshif/master/screenshot.png">
+
 h2. Demos
 
 * "World Country Flags":http://adilyalcin.github.io/Keshif/demo/flags.html - 193 items 
@@ -31,3 +35,4 @@ h3. Author
 Mehmet Adil Yalcin @ HCIL, University of Maryland, College Park
 
 Supported in part by <a href="http://www.huawei.com">Huawei</a>.
+
