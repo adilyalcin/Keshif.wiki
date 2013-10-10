@@ -64,8 +64,8 @@ h2. Basic Config Parameters
 - domID :=
 _string_ - HTML Dom element ID which will hold all the interface components (starting with # character). =:
 
-_ dirRoot :=
-_string_ - The root directory where keshif files (for now, only images) appear. Set to "./" by default. =:
+- dirRoot :=
+_string_ - The root directory where keshif files (for now, only images) appear. Set to ./ by default. =:
 
 - itemName := 
 _string_ - The name of the primary item of your dataset. Item name is shown on top of list display, as in "X *itemName* (selected)" =:
