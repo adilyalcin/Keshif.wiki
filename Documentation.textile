@@ -82,11 +82,15 @@ _array_ - Facet descriptions, specified as an array. Facets are inserted in the 
 - list :=
 _object_ - List display description. List parameter options are explained <a href="#listparams">here</a>. =:
 
+- loadedCb :=
+_function - Optional_ - The function called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here. =:
+
 - chartTitle := 
 _string - Optional_ - If provided, chart title is shown as the top row. =:
 
-- loadedCb :=
-_function - Optional_ - The function called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here. =:
+- showDataSource :=
+_boolean - Optional_ - If set to false, the data source link will not be shown in the generated browser. Default option is set to true.=:
+
 
 <a name="sourceparams"></a>
 
