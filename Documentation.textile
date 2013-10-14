@@ -124,7 +124,7 @@ Sheets are described as an array. First sheet is always expected to hold primary
 _string_ - Sheet name. If using google spreadhseet, it is the sheet name shown on bottom. If using text files, it is the file name without extension. =:
 
 - data := 
-_string_ - The 2D array which includes your data table. The first row includes column header names. Structure is similar to a csv file, but with a 2D javascript array format. =:
+_string - Optional_ - *Loading data from memory*. The 2D array which includes your data table. The first row includes column header names. Structure is similar to a csv file, but with a 2D javascript array format. =:
 
 
 - id := 
