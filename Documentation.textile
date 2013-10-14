@@ -72,7 +72,7 @@ _string_ - The name of the primary item of your dataset. Item name is shown on t
 _integer_ - The text width in left facet panel (pixels). This width includes the text for category label and item count. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make them shorter . =:
 
 - source :=
-_object_ - Data source description (text files or google spreadsheet), specified as an object with properties. Source parameter options are explained <a href="#sourceparams">here</a>. =:
+_object_ - Data source description (google spreadsheet, text files or memory), specified as an object with properties. Source parameter options are explained <a href="#sourceparams">here</a>. =:
 
 - charts :=
 _array_ - Facet descriptions, specified as an array. Facets are inserted in the order specified top to bottom. Facet parameter options are explained <a href="#chartparams">here</a>. =:
@@ -94,7 +94,7 @@ _boolean - Optional_ - If set to false, the data source link will not be shown i
 
 h2. Source Config Parameters
 
-Source description object is composed of main source parameters (gdoc or text file), and an array of data sheet descriptions.
+Source description object is composed of main source parameters (gdoc,text file or memory), and an array of data sheet descriptions.
 
 h3. Google Spreadsheet Parameters
 
@@ -103,7 +103,7 @@ Basic information about accessing Google Spreadsheets is available "here":https:
 - gdocId :=
 _string_ - The id of your google document. =:
 
-You also need to include the following script to load data from google spreadhsheets:
+You also need to include the following script in your page to be able to load data from google spreadhsheets:
 @<script type="text/javascript" src="http://www.google.com/jsapi"></script>@
 
 *Access control:* Set share setting of your document to whoever you want to allow access (read) to your data on the webpage. You can make your spreadsheet public, or you can only share it with a specific group of people.
@@ -122,6 +122,10 @@ Sheets are described as an array. First sheet is always expected to hold primary
 
 - name := 
 _string_ - Sheet name. If using google spreadhseet, it is the sheet name shown on bottom. If using text files, it is the file name without extension. =:
+
+- data := 
+_string_ - The 2D array which includes your data table. The first row includes column header names. Structure is similar to a csv file, but with a 2D javascript array format. =:
+
 
 - id := 
 _string - Optional_ - By default, the column that holds the unique id for each row in the data tables is assumed to be named 'id'. If it is names something else (ie. studentid), and you don't want to/cannot update spreadsheet, insert the column header name here. =:
