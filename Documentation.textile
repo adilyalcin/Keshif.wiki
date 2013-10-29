@@ -126,7 +126,6 @@ _string_ - Sheet name. If using google spreadhseet, it is the sheet name shown o
 - data := 
 _string - Optional_ - *Loading data from memory*. The 2D array which includes your data table. The first row includes column header names. Structure is similar to a csv file, but with a 2D javascript array format. =:
 
-
 - id := 
 _string - Optional_ - By default, the column that holds the unique id for each row in the data tables is assumed to be named 'id'. If it is names something else (ie. studentid), and you don't want to/cannot update spreadsheet, insert the column header name here. =:
 
@@ -163,6 +162,9 @@ _string_ - The title text used for timeline. Only the first facet defined in the
 
 - timeItemMap :=
 _function_ - A function that gets a primary item and returns time object(s) relating to that item. =:
+
+- timeDotConfig :=
+_string - Optional_ - Forces a specific visual configuration for time dot display. Currently supported options are: Solid / Gradient-100 / Gradient-75 / Gradient-50 . If dot distribution is sparse and most dots are overlapping, you can use Solid. If there are many dots overlapping, use a Gradient- value=:
 
 - catTableName:=
 _string - Optional_
