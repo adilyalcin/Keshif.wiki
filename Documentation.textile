@@ -66,7 +66,7 @@ _string_ - HTML Dom element ID which will hold all the interface components (sta
 _string_ - The root directory where keshif files (for now, only images) appear. Set to ./ by default. =:
 
 - itemName := 
-_string_ - The name of the primary item of your dataset. Item name is shown on top of list display, as in "X *itemName* (selected)" =:
+_string_ - Optional- The name of the primary item of your dataset. By default, it is set to the first sheet name in data source. Item name is shown on top of list display, as in "X *itemName* (selected)" =:
 
 - categoryTextWidth :=
 _integer_ - The text width in left facet panel (pixels). This width includes the text for category label and item count. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make them shorter . =:
