@@ -1,12 +1,12 @@
 The properties that can be defined in each facet are:
 
 - facetTitle:=
-_string_ - The title of the facet
++string+ - The title of the facet
 Example: @facetTitle : 'Language'@=:
 
 - catItemMap:=
-_function - Optional_ - A function that gets a primary item and returns how the data is mapped to categories in facet. It can return null, a single value, or an array of values for multiple mappings. 
-Default: Retrieves the data from column named as facetTitle in data source sheet.
++function+ - A function that gets a primary item and returns how the data is mapped to categories in facet. It can return null, a single value, or an array of values for multiple mappings.
++Default+: The data from column named as facetTitle parameter in primary data source sheet is mapped to the facet.
 Example: @catItemMap : function(country){return country.data[countryCol['Language']]; }@=:
 
 - filter:=
