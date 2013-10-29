@@ -17,7 +17,7 @@ _string_ - The title text used for timeline. Only the first facet defined in the
 _function_ - A function that gets a primary item and returns time object(s) relating to that item. =:
 
 - timeDotConfig :=
-_string - Optional_ - Forces a specific visual configuration for time dot display. Currently supported options are: Solid / Gradient-100 / Gradient-75 / Gradient-50 . If dot distribution is sparse and most dots are overlapping, you can use Solid. If there are many dots overlapping, use a Gradient- value=:
+_string - Optional_ - Forces a specific visual configuration for time dot display. Currently supported options are: Solid / Gradient-100 / Gradient-75 / Gradient-50 / Gradient-25. If dot distribution is sparse and most dots are overlapping, you can use Solid. If there are many dots overlapping, use a Gradient- value=:
 
 - catTableName:=
 _string - Optional_
