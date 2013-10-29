@@ -46,26 +46,23 @@ Example: @facetTitle : 'Language'@=:
 *Integer* - If you need a specific & static number of visible categories in a facet, you can specify it using this parameter.
 +Default+: The number of visible categories is dynamically adjusted by the layout algorithm. =:
 
-- singleSelect:= 
-_boolean - Optional_
-Default: False
-If you want the categories to be single-select only (like a radio box), set this parameter to true.
+- +singleSelect+ := 
+*Boolean* - If you want the categories to be single-select only (like a radio box), set this parameter to true.
++Default+: False
 =:
 
-- forceSearch:=
-_boolean - Optional_
-Default: Text search on category labels is auto-enabled when there are 20 or more categories.
-If this property is set false, text search will not be shown in such a case.
-If this property is set true, text search will be shown regardless of category count. =:
+- +forceSearch+ :=
+*Boolean* - If this property is set false, text search will not be shown in such a case. If this property is set true, text search will be shown regardless of category count. 
++Default+: Text search on category labels is auto-enabled when there are 20 or more categories.
+=:
 
-- collapsed:=
-_boolean - Optional_
-Default: False
-If set to true, the facet will be shown as collapsed (title only). =:
+- +collapsed+ :=
+*Boolean* - If set to true, the facet will be shown as collapsed (title only).
++Default+: False
+=:
 
-- sortingFuncs:=
-_object - Optional_
-This is an array of sorting descriptions. Each option can have the following properties: =:
+- +sortingFuncs+ :=
+*Object* - This is an array of sorting descriptions. Each option can have the following properties: =:
 
 h3. Category Sorting Options
 
