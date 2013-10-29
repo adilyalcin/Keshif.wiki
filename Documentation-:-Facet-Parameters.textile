@@ -14,24 +14,29 @@ _object_ - The text used for displaying filter state.
 Example: @{ rowConj: 'on', rowGroupName: 'road types' }@=:
 
 - timeTitle:= 
-_string_ - The title text used for timeline. Only the first facet defined in the array can include a time extension. =:
+_string_ - The title text used for timeline. 
+Note: Only the first facet defined in the array can include a time extension. =:
 
 - timeItemMap :=
 _function_ - A function that gets a primary item and returns time object(s) relating to that item. 
 Example: @timeItemMap : function(post){ return post.data[postCols['DateTime']]; }@=:
 
 - timeDotConfig :=
-_string - Optional_ - Forces a specific visual configuration for time dot display. Currently supported options are: Solid / Gradient-100 / Gradient-75 / Gradient-50 / Gradient-25. If dot distribution is sparse and most dots are overlapping, you can use Solid. If there are many dots overlapping, use a Gradient- value=:
+_string - Optional_ - 
+Default: The dot visul config is automatically set by the library.
+Setting this option forces a specific visual configuration for time dot display. If dot distribution is sparse and most dots are overlapping, use Solid. If there are many dots overlapping, use a Gradient- value.
+Supported options: @Solid , Gradient-100 , Gradient-75 , Gradient-50 , Gradient-25@. =:
 
 - catTableName:=
 _string - Optional_
-By default, the list of categories is generated from the values returned by catItemMap function. In some cases, the category data may be available in a spreadsheet already loaded and include additional information per category. If so, you can provide catTableName, which matches the tableName in data source description. Parameters that take a category description will take all the row data in this specified table. =:
+By default, the list of categories is generated from the values returned by catItemMap function. 
+In some cases, the category data may be available in a spreadsheet already loaded and include additional information per category. If so, you can provide catTableName, which matches the tableName in data source description. Parameters that take a category description will take all the row data in this specified table. =:
 
 <a name="catLabelText"></a>
 
 - catLabelText:=
 _function - Optional_
-Default: Category labels are automatically extracted from cells. 
+Default: Category labels are automatically extracted from cells.
 If you have a separate sheet that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data.
 Example:@catLabelText: function(category){ return category.data[keywordCol.keyword]; }@=:
 
