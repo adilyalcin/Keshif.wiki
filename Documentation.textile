@@ -89,25 +89,6 @@ _string - Optional_ - If provided, chart title is shown as the top row. =:
 - showDataSource :=
 _boolean - Optional_ - If set to false, the data source link will not be shown in the generated browser. Default option is set to true.=:
 
-
-<a name="listparams"></a>
-
-h2. List Parameters
-
-- contentFunc:=
-_function_ - A function that takes a primary item data, and returns an html describing how an item should appear on the display. =:
-
-- sortOpts:=
-_array_ -  An array or sorting options. TODO: complete =:
-
-- textSearch:= 
-_function - Optional_
-A function that returns a text given a primary item, which is used by the text search option. You can return any specific row or combinations to enable searching in multiple fields. =:
-
-- textSearchTitle:=
-_string - Optional_
-By default, this parameter is set to "title". Text search displays "Search *textSearchTitle*" as text to guide the user. By updating this, you can guide the user to which fields the search is performed. =:
-
 h2. Notes
 
 How do you define functions that take data parameters? Let's take a look at this example function:
