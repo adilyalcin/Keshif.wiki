@@ -2,7 +2,7 @@ The properties that can be defined in each facet are:
 
 - +facetTitle+ :=
 *String* title of the category facet
-Example: @facetTitle : 'Language'@=:
++Example+: @facetTitle : 'Language'@=:
 
 - +catItemMap+ :=
 *Function* that gets a primary item and returns how the data is mapped to categories in facet. It can return null, a single value, or an array of values for multiple mappings.
