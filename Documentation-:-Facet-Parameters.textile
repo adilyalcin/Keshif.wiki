@@ -10,7 +10,7 @@ The properties that can be defined in each facet are:
 +Example+: @catItemMap : function(country){return country.data[countryCol['Language']]; }@=:
 
 - +filter+ :=
-*object* The text used for displaying filter state. 
+*Object* The text used for displaying filter state. TODO: Complete/improve
 +Example+: @{ rowConj: 'on', rowGroupName: 'road types' }@=:
 
 - +timeTitle+ := 
