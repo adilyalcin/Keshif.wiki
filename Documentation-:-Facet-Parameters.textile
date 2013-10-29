@@ -15,7 +15,9 @@ The properties that can be defined in each facet are:
 
 - +timeTitle+ := 
 *String* title of the time facet
-+Note+: Only the first facet defined in the array can include a time extension. =:
++Note+: Only the first facet defined in the array can include a time extension.
++Example+: @timeTitle : 'Purchase Date'@=:
+=:
 
 - +timeItemMap+ :=
 *Function* that gets a primary item and returns time object(s) relating to that item. 
