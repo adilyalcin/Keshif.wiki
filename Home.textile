@@ -66,11 +66,11 @@ h2. Adding Keshif
 
 h2. API Documentation
 
-"Main Parameters":./Documentation-:-Main-Parameters
-"Data Source Parameters":./Documentation-:-Data-Source-Parameters
-"Facet Parameters":./Documentation-:-Facet-Parameters
-"Link Parameters":./Documentation-:-Link-Parameters
-"Notes":./Documentation-:-Notes
+"Main Parameters":./wiki/Documentation-:-Main-Parameters
+"Data Source Parameters":./wiki/Documentation-:-Data-Source-Parameters
+"Facet Parameters":./wiki/Documentation-:-Facet-Parameters
+"Link Parameters":./wiki/Documentation-:-Link-Parameters
+"Notes":./wiki/Documentation-:-Notes
 
 h2. Demos
 
