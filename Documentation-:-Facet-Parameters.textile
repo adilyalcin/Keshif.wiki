@@ -15,6 +15,7 @@
 
 - +timeItemMap+ :=
 *Function* that gets a primary item and returns time object(s) relating to that item. 
++Default+: The function retrieves data from column named *timeTitle* in primary data source sheet.
 +Note+: This options only works in the first facet that's described in facet list.
 +Example+: @timeItemMap : function(post){ return post.data[postCols['DateTime']]; }@
 =:
