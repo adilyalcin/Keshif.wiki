@@ -7,8 +7,6 @@ h2. Keshif
 
 *Keshif* is here to help you.
 
-To see how to use Keshif and further documentation, "serve yourself":https://github.com/adilyalcin/Keshif/wiki/Documentation.
-
 h2. Screenshot
 
 <img src="https://raw.github.com/adilyalcin/Keshif/master/screenshot.png">
