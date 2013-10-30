@@ -1,4 +1,4 @@
-Data source description object is composed of main source parameters (gdoc,text file or memory), and an array of data sheet descriptions.
+Data source description object is composed of main source parameters (google doc,text file or memory), and an array of data sheet descriptions.
 
 h3. Google Spreadsheet Parameters
 
