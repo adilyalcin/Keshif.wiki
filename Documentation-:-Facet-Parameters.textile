@@ -25,7 +25,7 @@
 +Values+: @Solid , Gradient-100 , Gradient-75 , Gradient-50 , Gradient-25@. =:
 
 - +catTableName+ :=
-*String* -  In some cases, the category data may be available in a spreadsheet already loaded and include additional information per category. If so, you can provide catTableName, which matches the tableName in data source description. Parameters that take a category description will take all the row data in this specified table. 
+*String* -  In some cases, the category data may be available in a spreadsheet already loaded and include additional information per category. If so, you can provide catTableName, which matches the *sheet.name* in data source description. Parameters which are functions taking a category description will take all the row data in this specified table, retrieved by ID(s) returned by *catItemMap*.
 +Default+: the list of categories is generated from the values returned by catItemMap function. 
 =:
 
