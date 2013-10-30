@@ -74,6 +74,7 @@ h2. API Documentation
 "Data Source Parameters":./Documentation-:-Data-Source-Parameters
 "Facet Parameters":./Documentation-:-Facet-Parameters
 "Link Parameters":./Documentation-:-Link-Parameters
+"Notes":./Documentation-:-Notes
 
 h2. Demos
 
