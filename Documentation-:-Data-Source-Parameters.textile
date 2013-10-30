@@ -4,7 +4,7 @@ h3. Google Spreadsheet Parameters
 
 Basic information about accessing Google Spreadsheets is available "here":https://developers.google.com/chart/interactive/docs/spreadsheets .
 
-You  need to include the following script in your page to be able to load data from google spreadhsheets:
+You need to include the following script in your page to be able to load data from google spreadsheets:
 @<script type="text/javascript" src="http://www.google.com/jsapi"></script>@
 
 - +gdocId+ :=
@@ -17,8 +17,8 @@ h3. Text File Parameters
 
 Each data sheet is expected to be in separate files. The full file path & names are generated using dirPath+sheetName+"."+fileType.
 
-- dirPath := *String* name of the directory which stores the sheet files.
-- fileType:= 
+- +dirPath+ := *String* name of the directory which stores the sheet files.
+- +fileType+:= 
 _string_ - Only 'csv' (comma separated) and 'tsv' (tab separated) is supported for now. The first row (line) must only include column names / headers.  =:
 
 h3. Data Sheet Parameters
