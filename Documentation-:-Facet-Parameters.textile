@@ -34,11 +34,12 @@
 - +catLabelText+ :=
 *Function* - If you have a separate sheet that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data.
 +Default+: Category labels are automatically extracted from cells.
-+Example+:@catLabelText: function(category){ return category.data[keywordCol.keyword]; }@=:
++Example+:@catLabelText: function(category){ return category.data[keywordCol.shortDescr]; }@=:
 
 - +catTooltipText+ := 
 *Function* - In some cases, you may want to use abbreviations for labels and display full text as a tooltip. You can set this property to a function similar to catLabelText, but to return a different (longer/full) string for label. 
 +Default+: The tooltip text (shown on mouse over) is the same as label text.
++Example+:@catLabelText: function(category){ return category.data[keywordCol.longDescr]; }@=:
 =:
 
 - +textFilter+ :=
