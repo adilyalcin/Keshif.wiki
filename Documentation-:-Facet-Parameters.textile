@@ -9,10 +9,6 @@ The properties that can be defined in each facet are:
 +Default+: The data from column named as facetTitle parameter in primary data source sheet is mapped to the facet.
 +Example+: @catItemMap : function(country){return country.data[countryCol['Language']]; }@=:
 
-- +filter+ :=
-*Object* The text used for displaying filter state. TODO: Complete/improve
-+Example+: @{ rowConj: 'on', rowGroupName: 'road types' }@=:
-
 - +timeTitle+ := 
 *String* title of the time facet
 +Note+: Only the first facet defined in the array can include a time extension.
@@ -43,6 +39,16 @@ The properties that can be defined in each facet are:
 - +catTooltipText+ := 
 *Function* - In some cases, you may want to use abbreviations for labels and display full text as a tooltip. You can set this property to a function similar to catLabelText, but to return a different (longer/full) string for label. 
 +Default+: The tooltip text (shown on mouse over) is the same as label text.
+=:
+
+- +textFilter+ :=
+*String* that is used to in filter / tooltip summaries. Example: 10 countries *size* Large.
++Default+: Facet title.
+=:
+
+- +textFilter+ :=
+*String* that is used to in filter / tooltip summaries when multiple categories are collapsed into a number. Example: 10 papers *with* 5 *coauthors*.
++Default+: "categories".
 =:
 
 - +catDispCountFix+ :=
