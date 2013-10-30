@@ -3,7 +3,7 @@
 +Example+: @facetTitle : 'Language'@=:
 
 - +catItemMap+ :=
-*Function* that gets a primary item and returns how the data is mapped to categories in facet. It can return null, a single value, or an array of values for multiple mappings.
+*Function* that gets a primary item and returns how the data is mapped to categories in facet. It can return null, a single value, or an array of values for multiple category mappings.
 +Default+: The data from column named as *facetTitle* parameter in primary data source sheet is mapped to the facet.
 +Example+: @catItemMap : function(country){return country.data[countryCol['Language']]; }@=:
 
