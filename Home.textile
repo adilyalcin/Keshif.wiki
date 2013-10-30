@@ -17,7 +17,6 @@ Here is a sample code that creates a keshif widget from a google spreadsheet.
 
 <pre><code>kshf.init({
     domID : "#chart_div4",
-    itemName : "posts",
     categoryTextWidth:186,
     source : {
         gdocId : '0Ai6LdDWgaqgNdFhuMXh0V1E2Wk5tU19JaDltUWVMVnc',
