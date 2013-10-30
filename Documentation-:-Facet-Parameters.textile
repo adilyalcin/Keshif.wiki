@@ -39,7 +39,7 @@
 - +catTooltipText+ := 
 *Function* - In some cases, you may want to use abbreviations for labels and display full text as a tooltip. You can set this property to a function similar to catLabelText, but to return a different (longer/full) string for label. 
 +Default+: The tooltip text (shown on mouse over) is the same as label text.
-+Example+:@catLabelText: function(category){ return category.data[keywordCol.longDescr]; }@=:
++Example+:@catLabelText: function(category){ return category.data[keywordCol.longDescr]; }@
 =:
 
 - +textFilter+ :=
