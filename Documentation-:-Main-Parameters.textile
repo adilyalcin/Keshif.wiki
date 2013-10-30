@@ -2,32 +2,39 @@
 
 h2. Basic Config Parameters
 
-- domID :=
-_string_ - HTML Dom element ID which will hold all the interface components (starting with # character). =:
+- +domID+ :=
+*String* - HTML Dom element ID which will hold all the interface components (starting with # character). =:
 
-- dirRoot :=
-_string_ - The root directory where keshif files (for now, only images) appear. Set to ./ by default. =:
+- +dirRoot+ :=
+*String* - The root directory where keshif files (for now, only images) appear. 
++Default+: @./@=:
 
-- categoryTextWidth :=
-_integer_ - The text width in left facet panel (pixels). This width includes the text for category label and item count. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make them shorter . =:
+- +categoryTextWidth+ :=
+*Integer* - The text width in left facet panel (pixels). This width includes the text for category label and item count. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make them shorter . =:
 
-- source :=
-_object_ - Data source description (google spreadsheet, text files or memory), specified as an object with properties. Source parameter options are explained <a href="#sourceparams">here</a>. =:
+- +source+ :=
+*Object* that described the data source (google spreadsheet, text files or memory). Source parameter options are explained <a href="#sourceparams">here</a>. =:
 
-- charts :=
-_array_ - Facet descriptions, specified as an array. Facets are inserted in the order specified top to bottom. Facet parameter options are explained <a href="#chartparams">here</a>. =:
+- +charts+ :=
+*Array* of facet descriptions. Facets are inserted in the order specified top to bottom. Facet parameter options are explained <a href="#chartparams">here</a>. =:
 
-- list :=
-_object_ - List display description. List parameter options are explained <a href="#listparams">here</a>. =:
+- +list+ :=
+*Object* describing list display settings. List parameter options are explained <a href="#listparams">here</a>. =:
 
-- loadedCb :=
-_function - Optional_ - The function called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here. =:
+- +loadedCb+ :=
+*Function* called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here.
++Default+: No operation =:
 
-- chartTitle := 
-_string - Optional_ - If provided, chart title is shown as the top row. =:
+- +chartTitle+ := 
+*String* chart title, which is shown as the top row in the browser.
++Default+: No title
+=:
 
-- itemName := 
-_string_ - Optional- The name of the primary item of your dataset. By default, it is set to the first sheet name in data source. Item name is shown on top of list display, as in "X *itemName* (selected)" =:
+- +itemName+ := 
+*String* name of the primary item of your dataset. Item name is shown on top of list display, as in "X *itemName* (selected)" 
++Default+: The first sheet name in data source. 
+=:
 
-- showDataSource :=
-_boolean - Optional_ - If set to false, the data source link will not be shown in the generated browser. Default option is set to true.=:
+- +showDataSource+ :=
+*Boolean* If set to false, the data source link will not be shown in the generated browser. 
++Default+: True=:
