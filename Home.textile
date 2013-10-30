@@ -78,7 +78,6 @@ h2. Demos
 * "Nobel Prize Winners":http://adilyalcin.github.io/Keshif/demo/nobel.html - 863 items 
 * "Ben Bederson's publications":http://adilyalcin.github.io/Keshif/demo/pub.html - 144 items 
 * "Accidents - Road Safety 2012 - UK":http://adilyalcin.github.io/Keshif/demo/accidents.html - 3939 items
-Light Cond., Weather Cond., Special Cond., Junction Detail, Junction Control_
 * "Petroleum Spills":http://adilyalcin.github.io/Keshif/demo/oilspills.html - 366 items
 * "Product - Tablet Computers on Amazon":http://adilyalcin.github.io/Keshif/demo/tablet.html - 573 items
 * "Teaching Assistant Evaluations":http://adilyalcin.github.io/Keshif/demo/ta-eval.html - 151 items
