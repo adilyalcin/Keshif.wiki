@@ -1,7 +1,3 @@
-<a name="basicconfigparameters"></a>
-
-h2. Basic Config Parameters
-
 - +domID+ :=
 *String* - HTML Dom element ID which will hold all the interface components (starting with # character). =:
 
