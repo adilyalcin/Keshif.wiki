@@ -1,7 +1,4 @@
-
-h2. Notes
-
-How do you define functions that take data parameters? Let's take a look at this example function:
+* How do you define functions that take data parameters? Let's take a look at this example function:
 
 @itemMapFunc : function(spill){ return spill.data[spillsCol.Size]; }@
 
