@@ -9,15 +9,14 @@
 
 - +timeTitle+ := 
 *String* title of the time facet
-+Note+: Only the first facet defined in the array can include a time extension.
-+Example+: @timeTitle : 'Purchase Date'@
 +Note+: This options only works in the first facet that's described in facet list.
++Example+: @timeTitle : 'Purchase Date'@
 =:
 
 - +timeItemMap+ :=
 *Function* that gets a primary item and returns time object(s) relating to that item. 
-+Example+: @timeItemMap : function(post){ return post.data[postCols['DateTime']]; }@
 +Note+: This options only works in the first facet that's described in facet list.
++Example+: @timeItemMap : function(post){ return post.data[postCols['DateTime']]; }@
 =:
 
 - +timeDotConfig+ :=
