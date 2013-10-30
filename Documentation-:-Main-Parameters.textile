@@ -9,7 +9,7 @@ h2. Basic Config Parameters
 *Integer* - The text width in left facet panel (pixels). This width includes the text for category label and item count. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make them shorter . =:
 
 - +source+ :=
-*Object* that described the data source (google spreadsheet, text files or memory). Source parameter options are explained "here":./wiki/Documentation-:-Data-Source-Parameters =:
+*Object* that described the data source (google spreadsheet, text files or memory). Source parameter options are explained "here":./Documentation-:-Data-Source-Parameters =:
 
 - +charts+ :=
 *Array* of facet descriptions. Facets are inserted in the order specified top to bottom. Facet parameter options are explained <a href="#chartparams">here</a>. =:
