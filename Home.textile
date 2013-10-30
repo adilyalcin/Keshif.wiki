@@ -13,7 +13,7 @@ h2. Screenshot
 
 h2. Sample Code
 
-Here is a sample code that creates a keshif widget from a google spreadsheet.
+Here is a sample code that creates a keshif browser from a google spreadsheet.
 
 <pre><code>kshf.init({
     domID : "#chart_div4",
