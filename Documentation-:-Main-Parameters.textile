@@ -5,10 +5,6 @@ h2. Basic Config Parameters
 - +domID+ :=
 *String* - HTML Dom element ID which will hold all the interface components (starting with # character). =:
 
-- +dirRoot+ :=
-*String* - The root directory where keshif files (for now, only images) appear. 
-+Default+: @./@=:
-
 - +categoryTextWidth+ :=
 *Integer* - The text width in left facet panel (pixels). This width includes the text for category label and item count. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make them shorter . =:
 
@@ -20,6 +16,10 @@ h2. Basic Config Parameters
 
 - +list+ :=
 *Object* describing list display settings. List parameter options are explained <a href="#listparams">here</a>. =:
+
+- +dirRoot+ :=
+*String* - The root directory where keshif files (for now, only images) appear. 
++Default+: @./@=:
 
 - +loadedCb+ :=
 *Function* called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here.
