@@ -69,7 +69,7 @@ h2. API Documentation
 "Main Parameters":./wiki/Documentation-:-Main-Parameters
 "Data Source Parameters":./wiki/Documentation-:-Data-Source-Parameters
 "Facet Parameters":./wiki/Documentation-:-Facet-Parameters
-"Link Parameters":./wiki/Documentation-:-Link-Parameters
+"Link Parameters":./wiki/Documentation-:-List-Parameters
 "Notes":./wiki/Documentation-:-Notes
 
 h2. Demos
