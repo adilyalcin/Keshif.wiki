@@ -3,13 +3,13 @@ h2. Sample Code
 Here is a sample code that creates a keshif widget for your dataset that uses 2 simple category facets. All the parameter options used in this sample and more are described below this sample code.
 
 <pre><code>kshf.init({
-    facetTitle: "5 Years of Infosthetics",
+    chartTitle: "5 Years of Infosthetics",
     domID : "#chart_div4",
     itemName : "posts",
     categoryTextWidth:186,
     source : {
         gdocId : '0Ai6LdDWgaqgNdFhuMXh0V1E2Wk5tU19JaDltUWVMVnc',
-        sheets : [ {name:"Posts"}]
+        sheets : [ {name:"Posts"} ]
     },
     loadedCb: function(){
         postCols = kshf.dt_ColNames.Posts;
@@ -17,14 +17,13 @@ Here is a sample code that creates a keshif widget for your dataset that uses 2 
     },
     charts: [
         {
-            facetTitle: "Categories",
-            catItemMap : function(post){ return post.data[postCols.categories]; },
-            filter: { rowConj: 'in category' }
+            facetTitle: "Category",
+            timeTitle: "Date",
+            timeItemMap : function(post){ return post.data[postCols['DateTime']]; }
         },{
             facetTitle: "Author",
-            catItemMap : function(post){ return post.data[postCols.author]; },
             catDispCountFix: 6,
-            filter: { rowConj: 'in category' }
+            textFilter: 'by', textGroup: 'authors'
         }
     ],
     sortOpts:{
