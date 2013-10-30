@@ -20,7 +20,7 @@ Each data sheet is expected to be in separate files. The full file path & names 
 - +dirPath+ := *String* name of the directory which stores the sheet files.
 - +fileType+:= *String* file extension/type. Only 'csv' (comma separated) and 'tsv' (tab separated) is supported for now. The first row (line) must only include column names / headers.  =:
 
-h3. Data Sheet Parameters
+h3. Sheet Parameters
 
 Sheets are described as an array under *sheets* property. First sheet is always expected to hold primary data (shown/filtered on the list). Following parameters are supported:
 
