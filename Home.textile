@@ -68,6 +68,8 @@ h2. Adding Keshif
 Also, insert the following style sheets to your page head section:
 @<link rel="stylesheet" type="text/css" href="./keshif.css"/>@
 
+h2. API Documentation
+
 "Main Parameters":./Documentation-:-Main-Parameters
 "Data Source Parameters":./Documentation-:-Data-Source-Parameters
 "Facet Parameters":./Documentation-:-Facet-Parameters
@@ -95,4 +97,3 @@ h3. Author
 Mehmet Adil Yalcin @ HCIL, University of Maryland, College Park
 
 Funded in part by <a href="http://www.huawei.com">Huawei</a>.
-
