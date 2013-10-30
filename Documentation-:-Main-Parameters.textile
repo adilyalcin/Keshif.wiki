@@ -12,10 +12,10 @@ h2. Basic Config Parameters
 *Object* that described the data source (google spreadsheet, text files or memory). Source parameter options are explained "here":./Documentation-:-Data-Source-Parameters =:
 
 - +charts+ :=
-*Array* of facet descriptions. Facets are inserted in the order specified top to bottom. Facet parameter options are explained <a href="#chartparams">here</a>. =:
+*Array* of facet descriptions. Facets are inserted in the order specified top to bottom. Facet parameter options are explained "here":./Documentation-:-Facet-Parameters =:
 
 - +list+ :=
-*Object* describing list display settings. List parameter options are explained <a href="#listparams">here</a>. =:
+*Object* describing list display settings. List parameter options are explained "here":./Documentation-:-List-Parameters =:
 
 - +dirRoot+ :=
 *String* - The root directory where keshif files (for now, only images) appear. 
