@@ -28,8 +28,7 @@ Here is a sample code that creates a keshif widget from a google spreadsheet.
     },
     charts: [ // 2 facets, the first one also describing time chart
         {   facetTitle: "Category",
-            timeTitle: "Date",
-            timeItemMap : function(post){ return post.data[postCols['DateTime']]; }
+            timeTitle: "Date"
         },{
             facetTitle: "Author",
             catDispCountFix: 6,
