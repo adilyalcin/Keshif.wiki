@@ -31,7 +31,6 @@
 =:
 
 <a name="catLabelText"></a>
-
 - +catLabelText+ :=
 *Function* - If you have a separate sheet that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data.
 +Default+: Category labels are automatically extracted from cells.
@@ -42,6 +41,12 @@
 +Default+: The tooltip text (shown on mouse over) is the same as label text.
 +Example+:@catLabelText: function(category){ return category.data[keywordCol.longDescr]; }@
 =:
+
+- +catBarScale+ := 
+*String* setting that describes customizations for bar chart scale. Currently, only supported option is *selected*, which scales the category bar chart width to the number of selected items.
++Default+: None: Bar chart scales with the largest count in the facet.
+=:
+
 
 - +textFilter+ :=
 *String* that is used to in filter / tooltip summaries. Example: 10 countries *size* Large.
