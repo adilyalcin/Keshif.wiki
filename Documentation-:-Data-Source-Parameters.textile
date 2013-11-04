@@ -24,8 +24,11 @@ h3. Sheet Parameters
 
 Sheets are described as an array under *sheets* property. First sheet is always expected to hold primary data (shown/filtered on the list). Following parameters are supported:
 
++Default+: Goggle Spreadsheets only - If no sheet info is provided, we load first sheet (with id=0) into the table called "Sheet_0".
+
 - +name+ := 
-*String* sheet name. If using google spreadhseet, it is the sheet name shown on bottom. If using text files, it is the file name without extension. =:
+*String* sheet name. If using google spreadhseet, it is the sheet name shown on bottom. If using text files, it is the file name without extension.
+=:
 
 - +data+ := 
 *2D array* which includes your data table *for loading data from memory*. The first row includes column header names. Structure is similar to a csv file, but with a 2D javascript array format. =:
