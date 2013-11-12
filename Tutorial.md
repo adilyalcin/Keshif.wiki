@@ -1,8 +1,8 @@
 Let's create a Keshif interface for a common and interesting dataset: Nobel Prizes!
 
-First comes the data, as with any visualization or browser. It is [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), with public read access. Note that this document is identified by **0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE** , available as a part of the link. While this document has 3 sheets, we are interested in two of them, **Prizes** and **Laureates**.
+First comes the data, as with any visualization or browser. It is [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), with public read access.
 
-To start coding, let's createa barebone HTML page that will hold our interface (you can structure this any way you like, embed it in custom pages, blog posts, etc...)
+To start coding, let's create the barebone HTML page that will hold our interface (you can structure this any way you like, embed it in custom pages, blog posts, etc...)
 
 ```html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
@@ -20,9 +20,9 @@ To start coding, let's createa barebone HTML page that will hold our interface (
 </html>
 ```
 
-Notice the scripts we included, mainly Google API so that we can access the spreadsheet, jquery, d3, and finally keshif. We also linked keshif css so we have the basic interface styles needed, and moment library so that we can later manipulate date data easier. The body includes just a single empty div, with a given id "nobelDiv".
+Notice the scripts we included, mainly Google API, jquery, d3, and finally keshif, all required any time ou want to use keshif library. We also linked keshif css so we have the basic interface styles needed, and moment library so that we can later manipulate date data easier. The body includes just a single empty div, with a given id "nobelDiv".
 
-Now, let's bring our data to this page, simply by adding a few lines of javascript:
+Now, let's bring our data to this page & create the keshif browser, simply by adding a few lines of javascript:
 
 ```javascript
 function loadChart() {
@@ -57,12 +57,11 @@ We used jquery's $(document).ready callback to load the data & create the chart.
 
 * **chartTitle** is used as the top chart title, and is actually optional.
 * **domID** is where you want keshif to insert the interface. Important!
-* **dirRoot** is where your put the keshif source directory relative to the current directory. By default, it's expected to be in the same folder, but your case may vary, and we put it in the parent directory.
-* **categoryTextWidth** is how wide you want the left panel width to be, which hosts category facets. The nice value may depend on your categories, you can start around 150, and increase it if your data requires.
-* **source** defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters).
+* **dirRoot** is where your put the keshif source directory relative to the current directory. By default, it's expected to be in the same folder, but your case may vary, and this sample puts keshif in the parent directory.
+* **categoryTextWidth** is how wide you want the left panel width to be (in pixels), which hosts category facets. You can set the value around 150, and modify it as your category labels require.
+* **source** defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters). Note that our document is identified by **0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE** , available as a part of the link. While this document has 3 sheets, we are interested in two of them, **Prizes** and **Laureates**.
 * By default, Keshif will try to create a search facet for all columns in the first table you specified. We don't want to create search on 2 of the columns, so we list them in **columnsSkip**.
 * Finally, we set our list display options, which includes **sortColWidth**, **sortOpts**, and ** contentFunc**. Details of config options are [here in API docs](./Documentation-:-List-Parameters).
 ** **sortOpts** is a list of sorting options. The simplest approach is to use the column names as sorting options, yet customizations are possible.
 ** **contentFunc** is used here to first retrieve the laureateID from prize columns, with the correct integer index retrieved using `kshf.dt_ColNames.Prizes.laureate_id`. Then, this laureateID is used to look up the second table, as in `kshf.dt_id.Laureates[laureateID]`, which includes the data for this item (row) under `.data` member. 
-
 
