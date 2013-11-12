@@ -1,8 +1,8 @@
 Let's create a Keshif interface for a common and interesting dataset: Nobel Prizes!
 
-First comes the data, as with any visualization or browser. We have it [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), set to public read mode so that everyone can access this data. Note that this document is identified by the ID **0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE** , available as a part of the link. While this document has 3 sheets, we are interested in two of them, **Prizes** and **Laureates**.
+First comes the data, as with any visualization or browser. It is [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), with public read access. Note that this document is identified by **0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE** , available as a part of the link. While this document has 3 sheets, we are interested in two of them, **Prizes** and **Laureates**.
 
-To start coding, let's create some barebone HTML page that will hold our interface (you can structure this any way you like, embed it in custom pages, blog posts, etc...)
+To start coding, let's createa barebone HTML page that will hold our interface (you can structure this any way you like, embed it in custom pages, blog posts, etc...)
 
 ```html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
