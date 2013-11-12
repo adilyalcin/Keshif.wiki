@@ -20,7 +20,7 @@ To start coding, let's create the barebone HTML page that will hold our interfac
 
 Notice the scripts we included, mainly Google API, jquery, d3, and finally keshif, all required any time ou want to use keshif library. We also linked keshif css so we have the basic interface styles needed, and moment library so that we can later manipulate date data easier. The body includes just a single empty div, with a given id "nobelDiv".
 
-Now, let's bring our data to this page & create the keshif browser, simply by adding a few lines of javascript:
+Let's bring our data to this page & create the keshif browser, simply by adding a few lines of javascript:
 
 ```javascript
 function loadChart() {
@@ -51,7 +51,7 @@ function loadChart() {
 $(document).ready(loadChart);
 ```
 
-We used jquery's $(document).ready callback to load the data & create the chart. There's only one call to kshf.init to create our interface. Let's look at the parameters:
+We used jquery's `$(document).ready` callback to run kshf.init to create our interface. Let's look at the parameters:
 
 * **chartTitle** is used as the top chart title, and is actually optional.
 * **domID** is where you want keshif to insert the interface. Important!
@@ -85,11 +85,11 @@ Let's take a look at the result of our simple approach so far: [Nobel dataset - 
 But, we can improve this result further, to the point of our final demo featured here:
 [Nobel dataset - final results](http://adilyalcin.github.io/Keshif/demo/nobel.html)
 
-Let's look at the differences on how we've made this initial result more useful. Most importantly, we will define **charts** parameter (an array), and remove **columnsSkip** option since we no longer will let keshif auto generate the facets.
+Let's look at the differences on how we've made this initial result more useful. First and foremost, we will define **charts** parameter (an array) in our keshif init call, and remove **columnsSkip** parameter since we no longer will let keshif auto generate the facets and will define our facets one by one.
 
 #### Adding TimeChart
 
-Since none of our columns included a complete date informations (years were processed as integers) keshif didn't know to apply them to the first category facet. Let's define this mix of category & time filter as first facet:
+Since none of our columns included a complete date informations (years were processed as integers) keshif didn't know to apply them to the first category facet. Let's define this mix of category & time filtering as first facet:
 
 ```javascript
 {
@@ -101,11 +101,11 @@ Since none of our columns included a complete date informations (years were proc
 }
 ```
 
-We needed to set **timeItemMap** function, so that it can convert the 'Year' Column to the date, and parse it using moment library, and return a javascript Date object. We also enabled **singleSelect** option, and changed the text that would be shown upon filtering, to "about XYZ**, where XYZ would be the selected category.
+We needed to set **timeItemMap** function, so that it can convert the 'Year' Column to the date, and parse it using moment library, and return a javascript Date object. We also enabled **singleSelect** option that applies to all categorical facets, and changed the text that would be shown upon filtering, to "about XYZ**, where XYZ would be the selected category. This should make it easier for your users to reach filtering state in breadcumbs.
 
-#### Filtering by columns in other table
+#### Filtering by columns found in other table
 
-Before, we had removed some unnecessary fields from automatically appearing in the filter. Now, we want to insert columns in another sheet for filtering. First, let's add filter for countries the prize winners were born in.
+We can make our filtering options richer by using columns in other sheets for filtering. First, let's add filter for countries the prize winners were born in.
 
 ```javascript
 {
@@ -139,7 +139,7 @@ We then repeat this approach in creating gender and affiliation filters. We will
 }
 ```
 
-You may have noticed a new parameter here: **catLabelText**. If we hadn't defined this, gender would be seen as 1,2 or 3! Check the source sheet for the values it stores. Somebody decided to use some mapping, and you want the user to see appropriate labels! This new parameter is different than **catItemMap**, this is a function in that it takes a different parameter, the column data. By default, `data[1]` includes the automatically extracted column name. Let's define `getGender` function below, to complete this label mapping feature.
+You may have noticed a new parameter here: **catLabelText**. If we hadn't defined this, gender would be seen as 1,2 or 3! Check the [source sheet](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE) for the values it stores. But you want the user to see appropriate labels as male, female and organization (no gender)! This new parameter is different than **catItemMap**. taking a different parameter, the column data, named as `d` in this example. By default, `d.data[1]` includes the automatically extracted column name. Let's define `getGender` function below, to complete this label mapping feature.
 
 ```javascript
 function getGender(v){
@@ -151,7 +151,7 @@ function getGender(v){
 }
 ```
 
-Let's apply this function to improve the mostly automated and simple column "Joint Awards". It would be nce to include some text in addition to number, so that your users understand the quantities better.
+Let's also apply this function to improve the mostly automated and simple column "Joint Awards". It would be nice to include some text in addition to number, so that your users understand the quantities better. This time, we won't need to modify catItemMap, since system automatically could extract it from main table using column name.
 ```
 {
     facetTitle: "Joint Awards",
@@ -159,10 +159,9 @@ Let's apply this function to improve the mostly automated and simple column "Joi
 }
 ```
 
-This time, we did not need to modify catItemMap, since system automatically could extract it from main table using column name.
-
 #### Decade Filter
 
+Lastly, we will include another time based filter. While it is not generally appropriate to include same property twice in different filters, it will also help use revisit **catItemMap** and **catLabelText** options, and introduce a new one, **sortingFuncs**, which should be a list of sorting options. Details regarding this configuration is explained [here](./Documentation-:-Facet-Parameters#category-sorting-options).
 
 ```
 {
@@ -185,7 +184,7 @@ This time, we did not need to modify catItemMap, since system automatically coul
 
 #### Adding text search for list view
 
-We added the following options to list config:
+We add the following options to list config to help users filter items by text, searching prize winner first name and family name together.
 ```javascript
 textSearch : "names",
 textSearchFunc : function (d) {
