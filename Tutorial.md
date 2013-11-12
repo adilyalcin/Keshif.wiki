@@ -103,6 +103,42 @@ Since none of our columns included a complete date informations (years were proc
 
 We needed to set **timeItemMap** function, so that it can convert the 'Year' Column to the date, and parse it using moment library, and return a javascript Date object. We also enabled **singleSelect** option, and changed the text that would be shown upon filtering, to "about XYZ**, where XYZ would be the selected category.
 
+#### Filtering by columns in other table
+
+Before, we had removed some unnecessary fields from automatically appearing in the filter. Now, we want to insert columns in another sheet for filtering. First, let's add filter for countries the prize winners were born in.
+
+```javascript
+{
+    facetTitle: "Born Country",
+    catItemMap : function(prize){ 
+        var laureate = kshf.dt_id.Laureates[prize.data[prizeCols.laureate_id]];
+        return laureate.data[kshf.dt_ColNames.Laureates.bornCountry];
+    },
+    catLabelText: function(d) { return getGender(d.data[1]); }
+}
+```
+
+We defined "Gender" as the **facetTitle**, the **catItemMap** function gets a prize (row from main table), access the laureate id column, and then use `kshf.dt_id.Laureates` table (where Laureates is the sheet name) to retrieve the laureate information, and finally return its data indexed at `kshf.dt_ColNames.Laureates.bornCountry`.
+
+We then repeat this approach in creating gender and affiliation filters:
+
+```javascript
+{
+   facetTitle: "Gender",
+   catItemMap : function(prize){ 
+       var laureate = kshf.dt_id.Laureates[prize.data[prizeCols.laureate_id]];
+       return laureate.data[lautCols.gender];
+   },
+   catLabelText: function(d) { return getGender(d.data[1]); }
+},{
+    facetTitle: "Affiliation",
+    catItemMap : function(prize){ 
+        var laureate = kshf.dt_id.Laureates[prize.data[prizeCols.laureate_id]];
+        return laureate.data[lautCols.name];
+    }
+}
+```
+
 #### Adding text search for list view
 
 We added the following options to list config:
