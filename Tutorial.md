@@ -4,6 +4,30 @@ First comes the data. We have it [here in Google Docs](https://docs.google.com/s
 
 While the sheet has 3 sheets, we are interested in two of them, **Prizes** and **Laureates**.
 
+Let's create some simple HTML page that will hold our interface (you can structure this any way you like, embed it in blog posts, etc...)
+
+```html
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+   <title>Nobel Prize Winners</title>
+   <script type="text/javascript" src="http://www.google.com/jsapi"></script>
+   <script type="text/javascript" src="../jquery/jquery-1.9.1.min.js"></script>
+   <script type="text/javascript" src="../d3.v3/d3.v3.js" charset="utf-8"></script>
+   <script type="text/javascript" src="../keshif.js" charset="utf-8"></script>
+   <link rel="stylesheet" href="../keshif.css"/ type="text/css">
+   <script type="text/javascript" src="moment.min.js" charset="utf-8"></script>
+</head>
+<body><div id="nobelDiv"></div></body>
+</html>
+```
+
+Notice the scripts we included, mainly Google API so that we can access the spreadsheet, jquery, d3, and finally keshif. We also linked keshif css so we have the basic interface styles needed, and moment library so that we can later manipulate date data easier. The body includes just a single empty div, with a given id "nobelDiv".
+
+
+
+
+
 ```javascript
 kshf.init({
     chartTitle: "Nobel Prize Winners",
