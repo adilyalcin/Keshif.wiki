@@ -118,9 +118,9 @@ We can make our filtering options richer by using columns in other sheets for fi
 }
 ```
 
-We defined "Gender" as the **facetTitle**, the **catItemMap** function gets a prize (row from main table), access the laureate id column, and then use `kshf.dt_id.Laureates` table (where Laureates is the sheet name) to retrieve the laureate information, and finally return its data indexed at `kshf.dt_ColNames.Laureates.bornCountry`.
+We defined "Born Country" as the **facetTitle**, the **catItemMap** function gets a prize (row from main table), access the laureate id column, and then use `kshf.dt_id.Laureates` table (where Laureates is the sheet name) to retrieve the laureate information, and finally return its data indexed at `kshf.dt_ColNames.Laureates.bornCountry`.
 
-We then repeat this approach in creating gender and affiliation filters. We will just be accessing different columns in the Laureate sheet to create the categories.
+We then repeat this approach in creating gender and affiliation filters. We will just access different columns in _Laureate_ sheet to create the two facets.
 
 ```javascript
 {
@@ -139,7 +139,7 @@ We then repeat this approach in creating gender and affiliation filters. We will
 }
 ```
 
-You may have noticed a new parameter here: **catLabelText**. If we hadn't defined this, gender would be seen as 1,2 or 3! Check the [source sheet](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE) for the values it stores. But you want the user to see appropriate labels as male, female and organization (no gender)! This new parameter is different than **catItemMap**. taking a different parameter, the column data, named as `d` in this example. By default, `d.data[1]` includes the automatically extracted column name. Let's define `getGender` function below, to complete this label mapping feature.
+You may have noticed a new parameter here: **catLabelText**. If we hadn't defined this, gender would be seen as 1,2 or 3!, as it is stored in the [document](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE). But you want the user to see appropriate labels as male, female and organization (no gender) instead. This new parameter is different than **catItemMap**, taking a different parameter, the column data which is named as `d` in this example. By default, `d.data[1]` includes the automatically extracted column name. Let's define `getGender` function below, to complete this label mapping feature.
 
 ```javascript
 function getGender(v){
@@ -184,7 +184,7 @@ Lastly, we will include another time based filter. While it is not generally app
 
 #### Adding text search for list view
 
-We add the following options to list config to help users filter items by text, searching prize winner first name and family name together.
+We add the following options to **list** config to help users filter items by text, searching prize winner first name and family name together.
 ```javascript
 textSearch : "names",
 textSearchFunc : function (d) {
@@ -195,7 +195,7 @@ textSearchFunc : function (d) {
 
 #### Improving item display in the list view
 
-We modify the **contentFunc** to include photos, and more information per item, such as categories, birth date and place, motivations for the awards, etc
+We finally modify the **contentFunc** to include photos, and more information per item, such as categories, birth date and place, motivations for the awards, etc
 
 ```javascript
 contentFunc : function(d) {
@@ -249,3 +249,5 @@ contentFunc : function(d) {
     return str;
 }
 ```
+
+After we make these changes, we are done with this tutorial, and we have a fine looking and easy to use interface for browsing and exploring Nobel Prize Winners!
