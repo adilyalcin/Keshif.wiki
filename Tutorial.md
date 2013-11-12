@@ -59,4 +59,5 @@ We used jquery's documunet ready callback to start loading the chart. There's on
 * domID is where you want keshif to insert the interface. Important!
 * dirRoot is where your put the keshif source directory relative to the current directory. By default, it's expected to be in the same folder, but your case may vary, and we put it in the parent directory.
 * categoryTextWidth is how wide you want the left panel width to be, which hosts category facets. The nice value may depend on your categories, you can start around 150, and increase it if your data requires.
-* source defines our datasource, and is mostly self explanatory, and configurable further as noted here[here in API docs](Documentation-:-Data-Source-Parameters).
+* source defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters).
+* By default, Keshif will try to create a search facet for all columns in the first table you specified. We don't want to create search on 2 of the columns, so we list them here
