@@ -148,7 +148,8 @@ function getGender(v){
         case 2: return "Female";
         case 3: return "Organization";
     }
-}```
+}
+```
 
 #### Adding text search for list view
 
