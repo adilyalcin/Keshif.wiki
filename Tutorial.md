@@ -80,9 +80,7 @@ function loadChart() {
 }
 ```
 
-Let's take a look at the result of our simple approach so far:
-
-[Nobel dataset - tutorial results](http://adilyalcin.github.io/Keshif/demo/nobel_tutorial.html)
+Let's take a look at the result of our simple approach so far: [Nobel dataset - tutorial results](http://adilyalcin.github.io/Keshif/demo/nobel_tutorial.html)
 
 But, we can improve this result further, to the point of our final demo featured here:
 [Nobel dataset - final results](http://adilyalcin.github.io/Keshif/demo/nobel.html)
