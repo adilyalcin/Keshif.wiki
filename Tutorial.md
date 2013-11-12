@@ -63,3 +63,19 @@ We used jquery's $(document).ready callback to load the data & create the chart.
 ** **sortOpts** is a list of sorting options. The simplest approach is to use the column names as sorting options, yet customizations are possible.
 ** **contentFunc** is used here to first retrieve the laureateID from prize columns, with the correct integer index retrieved using `kshf.dt_ColNames.Prizes.laureate_id`. Then, this laureateID is used to look up the second table, as in `kshf.dt_id.Laureates[laureateID]`, which includes the data for this item (row) under `.data` member. 
 
+To create our initial version, let's also make sure that the div that holds keshif interface is of correct size, and further dynamic to browser screen size! We create a function called `resetSize` below and call it in load chart function before initializing keshif, and then also link this function to window resize events and call kshf.updateLayout() after resize events so that keshif library can re-evalute its layout with updated div size.
+
+```javascript
+function resetSize(){
+    $('#nobelDiv').height($(window).height()-10);
+    $('#nobelDiv').width (1000);
+}
+function loadChart() {
+    resetSize();
+    $(window).resize(function() {
+        resetSize();
+        kshf.updateLayout();
+    });
+...
+}
+````
