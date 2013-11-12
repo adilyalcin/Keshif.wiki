@@ -161,7 +161,7 @@ Let's also apply this function to improve the mostly automated and simple column
 
 #### Decade Filter
 
-Lastly, we will include another time based filter. While it is not generally appropriate to include same property twice in different filters, it will also help use revisit **catItemMap** and **catLabelText** options, and introduce a new one, **sortingFuncs**, which should be a list of sorting options. Details regarding this configuration is explained [here](./Documentation-:-Facet-Parameters#category-sorting-options).
+Lastly, we will include another time based filter. While it is not generally appropriate to include same property twice in different filters, it will also help use revisit **catItemMap** and **catLabelText** options, and introduce a new one, **sortingFuncs**, which should be a list of sorting options. Details regarding this sorting configuration is explained [here](./Documentation-:-Facet-Parameters#category-sorting-options). Multiple sorting options are displayed under a combobox inside the facet.
 
 ```
 {
