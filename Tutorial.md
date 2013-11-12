@@ -25,21 +25,8 @@ Notice the scripts we included, mainly Google API so that we can access the spre
 Now, let's bring our data to this page, simply by adding a few lines of javascript:
 
 ```javascript
-function resetSize(){
-    $('#nobelDiv').height($(window).height()-10);
-//    $('#nobelDiv').height(730);
-    $('#nobelDiv').width (1000);
-}
-
 function loadChart() {
-    resetSize();
-    // set resize callback
-    $(window).resize(function() {
-        resetSize();
-        kshf.updateLayout();
-    });
-
-	kshf.init({
+    kshf.init({
         chartTitle: "Nobel Prize Winners",
         domID : "#nobelDiv",
         dirRoot: "../",
@@ -63,6 +50,5 @@ function loadChart() {
         }
     });
 }
-
 $(document).ready(loadChart);
 ```
