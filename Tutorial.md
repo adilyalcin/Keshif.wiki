@@ -85,7 +85,23 @@ Let's take a look at the result of our simple approach so far: [Nobel dataset - 
 But, we can improve this result further, to the point of our final demo featured here:
 [Nobel dataset - final results](http://adilyalcin.github.io/Keshif/demo/nobel.html)
 
-Let's look at the differences on how we've made this initial result more useful:
+Let's look at the differences on how we've made this initial result more useful. Most importantly, we will define **charts** parameter (an array), and remove **columnsSkip** option since we no longer will let keshif auto generate the facets.
+
+#### Adding TimeChart
+
+Since none of our columns included a complete date informations (years were processed as integers) keshif didn't know to apply them to the first category facet. Let's define this mix of category & time filter as first facet:
+
+```javascript
+{
+    facetTitle: "Category",
+    timeTitle: "Date",
+    timeItemMap : function(prize){ return new Date(moment(prize.data[prizeCols['Year']]+"01-01","YYYY-MM-DD")); },
+    singleSelect: true,
+    textFilter: 'about'
+}
+```
+
+We needed to set **timeItemMap** function, so that it can convert the 'Year' Column to the date, and parse it using moment library, and return a javascript Date object. We also enabled **singleSelect** option, and changed the text that would be shown upon filtering, to "about XYZ**, where XYZ would be the selected category.
 
 #### Adding text search for list view
 
@@ -154,4 +170,3 @@ contentFunc : function(d) {
     return str;
 }
 ```
-
