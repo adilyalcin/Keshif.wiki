@@ -4,7 +4,8 @@ First comes the data. We have it [here in Google Docs](https://docs.google.com/s
 
 While the sheet has 3 sheets, we are interested in two of them, **Prizes** and **Laureates**.
 
-`kshf.init({
+`
+kshf.init({
         chartTitle: "Nobel Prize Winners",
         domID : "#chart_div4",
         dirRoot: "../",
@@ -26,4 +27,5 @@ While the sheet has 3 sheets, we are interested in two of them, **Prizes** and *
                     "</div>";
             }
         }
-    });`
+    });
+`
