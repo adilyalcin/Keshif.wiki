@@ -87,7 +87,7 @@ But, we can improve this result further, to the point of our final demo featured
 
 Let's look at the differences on how we've made this initial result more useful:
 
-### Adding text search for list view
+#### Adding text search for list view
 
 We added the following options to list config:
 ```javascript
@@ -97,3 +97,61 @@ textSearchFunc : function (d) {
     return laureate.data[lautCols.firstname] + " " + laureate.data[lautCols.surname];
 },
 ```
+
+#### Improving item display in the list view
+
+We modify the **contentFunc** to include photos, and more information per item, such as categories, birth date and place, motivations for the awards, etc
+
+```javascript
+contentFunc : function(d) {
+    var j;
+    var str="";
+    var laureate = kshf.dt_id.Laureates[d.data[prizeCols.laureate_id]];
+    var surname_short = laureate.data[lautCols.surname].toLowerCase().replace(/ /g,"_");
+    surname_short = surname_short.replace("von_","").replace("la_","");
+    var imgUrl="./nobel_photo/"+surname_short+".jpg";
+
+    if(laureate.data[lautCols.gender]!=='org'){
+        str+="<img src=\\""+imgUrl+"\\" width=\\"80\\" style=\\"float:left\\">";
+        str+="<div style=\\"position: absolute; left:85px;\\">";
+    } else {
+        str+="<div style=\\"position: relative; left:85px;\\">";
+    }
+
+    // description
+    str+="<div class=\\"iteminfo iteminfo_0\\">";
+    str+=laureate.data[lautCols.firstname] + " " + laureate.data[lautCols.surname];
+    str+="</div>";
+
+    str+="<div class=\\"iteminfo iteminfo_3\\">";
+    if(laureate.data[lautCols.gender]!=='org'){
+        var born=laureate.data[lautCols.born];
+        var died=laureate.data[lautCols.died];
+        str+="Born: "+laureate.data[lautCols.bornCountry]+", "+laureate.data[lautCols.bornCity]+
+            (born!==null?(", "+moment(born).format("MMM. DD YYYY")):"")+
+            (died!==null?(", Died in "+moment(died).format("MMM. DD YYYY")):"")
+            ;
+    }
+    str+="</div>";
+
+    str+="<div class=\\"iteminfo iteminfo_1\\">Nobel Prize In: ";
+    str+=d.data[prizeCols['Category']];
+    str+="</div>";
+
+    str+="<div class=\\"iteminfo iteminfo_2\\">Motivation: ";
+    str+=d.data[prizeCols['Motivation']];
+    str+="</div>";
+
+    var mot = d.data[prizeCols['Overall Motivation']];
+    if(mot!=="" && mot!== null){
+        str+="<div class=\\"iteminfo iteminfo_3\\">Overall motivation: ";
+        str+=mot;
+        str+="</div>";
+    }
+
+    str+="</div>"
+
+    return str;
+}
+```
+
