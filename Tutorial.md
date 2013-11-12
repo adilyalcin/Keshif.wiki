@@ -1,6 +1,6 @@
 Let's create a Keshif interface for a common and interesting dataset: Nobel Prizes!
 
-First comes the data. We have it [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), set to public read mode so that everyone can access this data. Note that this spreadsheet is identified by the ID **0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE** , available as a part of the link.
+First comes the data, as with any visualization or browser. We have it [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), set to public read mode so that everyone can access this data. Note that this spreadsheet is identified by the ID **0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE** , available as a part of the link.
 
 While the sheet has 3 sheets, we are interested in two of them, **Prizes** and **Laureates**.
 
