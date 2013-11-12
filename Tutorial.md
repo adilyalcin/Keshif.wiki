@@ -53,11 +53,16 @@ function loadChart() {
 $(document).ready(loadChart);
 ```
 
-We used jquery's documunet ready callback to start loading the chart. There's only one call to kshf.init to create our interface. A single parameter to this function includes all the settings as a javascript object with certain indexes:
+We used jquery's $(document).ready callback to load the data & create the chart. There's only one call to kshf.init to create our interface. Let's look at the parameters:
 
-* chartTitle is used as the top chart title, and is actually optional.
-* domID is where you want keshif to insert the interface. Important!
-* dirRoot is where your put the keshif source directory relative to the current directory. By default, it's expected to be in the same folder, but your case may vary, and we put it in the parent directory.
-* categoryTextWidth is how wide you want the left panel width to be, which hosts category facets. The nice value may depend on your categories, you can start around 150, and increase it if your data requires.
-* source defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters).
-* By default, Keshif will try to create a search facet for all columns in the first table you specified. We don't want to create search on 2 of the columns, so we list them here
+* **chartTitle** is used as the top chart title, and is actually optional.
+* **domID** is where you want keshif to insert the interface. Important!
+* **dirRoot** is where your put the keshif source directory relative to the current directory. By default, it's expected to be in the same folder, but your case may vary, and we put it in the parent directory.
+* **categoryTextWidth** is how wide you want the left panel width to be, which hosts category facets. The nice value may depend on your categories, you can start around 150, and increase it if your data requires.
+* **source** defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters).
+* By default, Keshif will try to create a search facet for all columns in the first table you specified. We don't want to create search on 2 of the columns, so we list them in **columnsSkip**.
+* Finally, we set our list display options, which includes **sortColWidth**, **sortOpts**, and ** contentFunc**. Details of config options are [here in API docs](./Documentation-:-List-Parameters).
+** **sortOpts** is a list of sorting options. The simplest approach is to use the column names as sorting options, yet customizations are possible.
+** **contentFunc** is used here to first retrieve the laureateID from prize columns, with the correct integer index retrieved using `kshf.dt_ColNames.Prizes.laureate_id`. Then, this laureateID is used to look up the second table, as in `kshf.dt_id.Laureates[laureateID]`, which includes the data for this item (row) under `.data` member. 
+
+
