@@ -59,11 +59,11 @@ We used jquery's $(document).ready callback to load the data & create the chart.
 * **categoryTextWidth** is how wide you want the left panel width to be (in pixels), which hosts category facets. You can set the value around 150, and modify it as your category labels require.
 * **source** defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters). Note that our document is identified by _0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE_ , available as a part of the link. While this document has 3 sheets, we are interested in two of them, _Prizes_ and _Laureates_.
 * By default, Keshif will try to create a search facet for all columns in the first table you specified. We don't want to create search on 2 of the columns, so we list them in **columnsSkip**.
-* Finally, we set our list display options, which includes **sortColWidth**, **sortOpts**, and ** contentFunc**. Details of config options are [here in API docs](./Documentation-:-List-Parameters).
-** **sortOpts** is a list of sorting options. The simplest approach is to use the column names as sorting options, yet customizations are possible.
-** **contentFunc** is used here to first retrieve the laureateID from prize columns, with the correct integer index retrieved using `kshf.dt_ColNames.Prizes.laureate_id`. Then, this laureateID is used to look up the second table, as in `kshf.dt_id.Laureates[laureateID]`, which includes the data for this item (row) under `.data` member. 
+* Finally, we set our list display options, which includes **sortColWidth**, **sortOpts**, and **contentFunc**. Details of config options are [here in API docs](./Documentation-:-List-Parameters).
+* **sortOpts** is a list of sorting options. The simplest approach is to use the column names as sorting options, yet customizations are possible. You need to include at least one option here.
+* **contentFunc** is used here to first retrieve the laureateID from prize columns, with the correct integer index retrieved using `kshf.dt_ColNames.Prizes.laureate_id`. Then, this laureateID is used to look up the second table, as in `kshf.dt_id.Laureates[laureateID]`, which includes the data for this item (row) under `.data` member. 
 
-To create our initial version, let's also make sure that the div that holds keshif interface is of correct size, and further dynamic to browser screen size! We create a function called `resetSize` below and call it in load chart function before initializing keshif, and then also link this function to window resize events and call kshf.updateLayout() after resize events so that keshif library can re-evalute its layout with updated div size.
+To finish our initial take, let's also make sure that the div that holds keshif interface is of correct size, and further dynamic to browser screen size! We create a function called `resetSize` below and call it in load chart function before initializing keshif, and then also link this function to window resize events and call kshf.updateLayout() after resize events so that keshif library can re-evalute its layout with updated div size. You can, if you'd like, define a static size on div element (using css or other styling options), and remove this dynamic behavior.
 
 ```javascript
 function resetSize(){
@@ -86,3 +86,14 @@ But, we can improve this result further, to the point of our final demo featured
 [Nobel dataset - final results](http://adilyalcin.github.io/Keshif/demo/nobel.html)
 
 Let's look at the differences on how we've made this initial result more useful:
+
+### Adding text search for list view
+
+We added the following options to list config:
+```javascript
+textSearch : "names",
+textSearchFunc : function (d) {
+    var laureate = kshf.dt_id.Laureates[d.data[prizeCols.laureate_id]];
+    return laureate.data[lautCols.firstname] + " " + laureate.data[lautCols.surname];
+},
+```
