@@ -42,7 +42,7 @@ function loadChart() {
             contentFunc : function(d) {
                 var laureateID = d.data[kshf.dt_ColNames.Prizes.laureate_id];
                 var laureate = kshf.dt_id.Laureates[laureateID];
-                return "<div class=\"iteminfo iteminfo_0\">" +
+                return "<div class=\\"iteminfo iteminfo_0\\">" +
                     laureate.data[kshf.dt_ColNames.Laureates.firstname] + " " + 
                     laureate.data[kshf.dt_ColNames.Laureates.surname] +
                     "</div>";
