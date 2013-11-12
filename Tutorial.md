@@ -151,6 +151,38 @@ function getGender(v){
 }
 ```
 
+Let's apply this function to improve the mostly automated and simple column "Joint Awards". It would be nce to include some text in addition to number, so that your users understand the quantities better.
+```
+{
+    facetTitle: "Joint Awards",
+    catLabelText: function(d) { return d.data[1]+" awardee"+(d.data[1]===1?"":"s"); }
+}
+```
+
+This time, we did not need to modify catItemMap, since system automatically could extract it from main table using column name.
+
+#### Decade Filter
+
+
+```
+{
+    facetTitle: "Decade",
+    catItemMap : function(prize){ 
+        var x=prize.data[prizeCols['Year']];
+        return x - (x%10);
+    },
+    catLabelText: function(d) { return d.data[1]+"s"; },
+    sortingFuncs: [{
+            name:"Year",
+            no_resort: true,
+            func:function(a,b){ return b.data[1] -a.data[1]; }
+        },{ name:"Prize count"
+        }
+    ],
+    textFilter: 'in', textGroup: 'decades'
+}
+```
+
 #### Adding text search for list view
 
 We added the following options to list config:
