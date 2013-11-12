@@ -18,7 +18,7 @@ To start coding, let's create the barebone HTML page that will hold our interfac
 </html>
 ```
 
-Notice the scripts we included, mainly Google API, jquery, d3, and finally keshif, all required any time ou want to use keshif library. We also linked keshif css so we have the basic interface styles needed, and moment library so that we can later manipulate date data easier. The body includes just a single empty div, with a given id "nobelDiv".
+We included Google API, jquery and d3 scripts in addition to keshif. We also linked keshif css to have the basic interface styles needed, and moment library so that we can later manipulate date data easier. The body includes just a single empty div, with id "nobelDiv".
 
 Let's bring our data to this page & create the keshif browser, simply by adding a few lines of javascript:
 
@@ -58,12 +58,12 @@ We used jquery's `$(document).ready` callback to run kshf.init to create our int
 * **dirRoot** is where your put the keshif source directory relative to the current directory. By default, it's expected to be in the same folder, but your case may vary, and this sample puts keshif in the parent directory.
 * **categoryTextWidth** is how wide you want the left panel width to be (in pixels), which hosts category facets. You can set the value around 150, and modify it as your category labels require.
 * **source** defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters). Note that our document is identified by _0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE_ , available as a part of the link. While this document has 3 sheets, we are interested in two of them, _Prizes_ and _Laureates_.
-* By default, Keshif will try to create a search facet for all columns in the first table you specified. We don't want to create search on 2 of the columns, so we list them in **columnsSkip**.
-* Finally, we set our list display options, which includes **sortColWidth**, **sortOpts**, and **contentFunc**. Details of config options are [here in API docs](./Documentation-:-List-Parameters).
-* **sortOpts** is a list of sorting options. The simplest approach is to use the column names as sorting options, yet customizations are possible. You need to include at least one option here.
-* **contentFunc** is used here to first retrieve the laureateID from prize columns, with the correct integer index retrieved using `kshf.dt_ColNames.Prizes.laureate_id`. Then, this laureateID is used to look up the second table, as in `kshf.dt_id.Laureates[laureateID]`, which includes the data for this item (row) under `.data` member. 
+* By default, Keshif will try to create a search facet for all columns in the first table you specified. We don't want to create search on two of the columns, so we list them in **columnsSkip**.
+* We also set our **list** options, which includes **sortColWidth**, **sortOpts**, and **contentFunc**. Details of config options are [in API docs](./Documentation-:-List-Parameters).
+* **sortOpts** is a list of sorting options. The simplest approach is to use the column names as sorting options, yet customizations are possible. You need to include at least one sorting item.
+* **contentFunc** first retrieves the laureateID from prize columns, with the correct integer index retrieved using `kshf.dt_ColNames.Prizes.laureate_id`. Then, this laureateID is used to look up the second table, as in `kshf.dt_id.Laureates[laureateID]`, which includes the data for this item (row) under `.data` member. 
 
-To finish our initial take, let's also make sure that the div that holds keshif interface is of correct size, and further dynamic to browser screen size! We create a function called `resetSize` below and call it in load chart function before initializing keshif, and then also link this function to window resize events and call kshf.updateLayout() after resize events so that keshif library can re-evalute its layout with updated div size. You can, if you'd like, define a static size on div element (using css or other styling options), and remove this dynamic behavior.
+To finish our initial take, let's also make sure that the div that holds keshif interface is of correct size, and dynamically adjusts to browser screen size! We create a function called `resetSize` below and call it in load chart function before initializing keshif, and then also link this function to window resize events and call kshf.updateLayout() after resize events so that keshif library can re-evalute its layout with updated div size. You can, if you'd like, define a static size on div element (using css or other styling options), and remove this dynamic behavior.
 
 ```javascript
 function resetSize(){
@@ -89,7 +89,7 @@ Let's look at the differences on how we've made this initial result more useful.
 
 #### Adding TimeChart
 
-Since none of our columns included a complete date informations (years were processed as integers) keshif didn't know to apply them to the first category facet. Let's define this mix of category & time filtering as first facet:
+Since none of our columns included a complete date informations (years were processed as integers) keshif didn't know to apply them to the first category facet. Let's define this mix of category & time filtering as first facet inside **charts** parameter:
 
 ```javascript
 {
@@ -101,7 +101,7 @@ Since none of our columns included a complete date informations (years were proc
 }
 ```
 
-We needed to set **timeItemMap** function, so that it can convert the 'Year' Column to the date, and parse it using moment library, and return a javascript Date object. We also enabled **singleSelect** option that applies to all categorical facets, and changed the text that would be shown upon filtering, to "about XYZ**, where XYZ would be the selected category. This should make it easier for your users to reach filtering state in breadcumbs.
+We needed to set **timeItemMap** configuration, since we did not have a _Date_ column with complete date objects for each row. This function converts the integer 'Year' column to the date, and parse it using moment library, and return a Date object. We also enabled **singleSelect** option that applies to all categorical facets, and changed the text that would be shown upon filtering, to "about XYZ**, where XYZ would be the selected category. This should make it easier for your users to reach filtering state in breadcumbs.
 
 #### Filtering by columns found in other table
 
