@@ -120,24 +120,35 @@ Before, we had removed some unnecessary fields from automatically appearing in t
 
 We defined "Gender" as the **facetTitle**, the **catItemMap** function gets a prize (row from main table), access the laureate id column, and then use `kshf.dt_id.Laureates` table (where Laureates is the sheet name) to retrieve the laureate information, and finally return its data indexed at `kshf.dt_ColNames.Laureates.bornCountry`.
 
-We then repeat this approach in creating gender and affiliation filters:
+We then repeat this approach in creating gender and affiliation filters. We will just be accessing different columns in the Laureate sheet to create the categories.
 
 ```javascript
 {
    facetTitle: "Gender",
    catItemMap : function(prize){ 
        var laureate = kshf.dt_id.Laureates[prize.data[prizeCols.laureate_id]];
-       return laureate.data[lautCols.gender];
+       return kshf.dt_ColNames.Laureates.data[lautCols.gender];
    },
    catLabelText: function(d) { return getGender(d.data[1]); }
 },{
     facetTitle: "Affiliation",
     catItemMap : function(prize){ 
         var laureate = kshf.dt_id.Laureates[prize.data[prizeCols.laureate_id]];
-        return laureate.data[lautCols.name];
+        return kshf.dt_ColNames.Laureates.data[lautCols.name];
     }
 }
 ```
+
+You may have noticed a new parameter here: **catLabelText**. If we hadn't defined this, gender would be seen as 1,2 or 3! Check the source sheet for the values it stores. Somebody decided to use some mapping, and you want the user to see appropriate labels! This new parameter is different than **catItemMap**, this is a function in that it takes a different parameter, the column data. By default, `data[1]` includes the automatically extracted column name. Let's define `getGender` function below, to complete this label mapping feature.
+
+```javascript
+function getGender(v){
+    switch(v){
+        case 1: return "Male";
+        case 2: return "Female";
+        case 3: return "Organization";
+    }
+}```
 
 #### Adding text search for list view
 
