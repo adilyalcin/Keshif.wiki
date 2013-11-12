@@ -1,6 +1,4 @@
-Let's create a Keshif interface for a common and interesting dataset: Nobel Prizes!
-
-First comes the data, as with any visualization or browser. It is [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), with public read access.
+Let's create a Keshif interface for a common and interesting dataset: Nobel Prizes! First comes the data, as with any visualization or browser. It is [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), with public read access.
 
 To start coding, let's create the barebone HTML page that will hold our interface (you can structure this any way you like, embed it in custom pages, blog posts, etc...)
 
@@ -59,7 +57,7 @@ We used jquery's $(document).ready callback to load the data & create the chart.
 * **domID** is where you want keshif to insert the interface. Important!
 * **dirRoot** is where your put the keshif source directory relative to the current directory. By default, it's expected to be in the same folder, but your case may vary, and this sample puts keshif in the parent directory.
 * **categoryTextWidth** is how wide you want the left panel width to be (in pixels), which hosts category facets. You can set the value around 150, and modify it as your category labels require.
-* **source** defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters). Note that our document is identified by **0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE** , available as a part of the link. While this document has 3 sheets, we are interested in two of them, **Prizes** and **Laureates**.
+* **source** defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters). Note that our document is identified by _0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE_ , available as a part of the link. While this document has 3 sheets, we are interested in two of them, _Prizes_ and _Laureates_.
 * By default, Keshif will try to create a search facet for all columns in the first table you specified. We don't want to create search on 2 of the columns, so we list them in **columnsSkip**.
 * Finally, we set our list display options, which includes **sortColWidth**, **sortOpts**, and ** contentFunc**. Details of config options are [here in API docs](./Documentation-:-List-Parameters).
 ** **sortOpts** is a list of sorting options. The simplest approach is to use the column names as sorting options, yet customizations are possible.
