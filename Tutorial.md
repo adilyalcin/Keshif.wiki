@@ -30,7 +30,7 @@ function loadChart() {
         chartTitle: "Nobel Prize Winners",
         domID : "#nobelDiv",
         dirRoot: "../",
-        categoryTextWidth: 306,
+        categoryTextWidth: 200,
         source : {
             gdocId : '0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE',
             sheets : [ {name:"Prizes"}, {name:"Laureates"} ]
@@ -52,3 +52,11 @@ function loadChart() {
 }
 $(document).ready(loadChart);
 ```
+
+We used jquery's documunet ready callback to start loading the chart. There's only one call to kshf.init to create our interface. A single parameter to this function includes all the settings as a javascript object with certain indexes:
+
+* chartTitle is used as the top chart title, and is actually optional.
+* domID is where you want keshif to insert the interface. Important!
+* dirRoot is where your put the keshif source directory relative to the current directory. By default, it's expected to be in the same folder, but your case may vary, and we put it in the parent directory.
+* categoryTextWidth is how wide you want the left panel width to be, which hosts category facets. The nice value may depend on your categories, you can start around 150, and increase it if your data requires.
+* source defines our datasource, and is mostly self explanatory, and configurable further as noted here[here in API docs](Documentation-:-Data-Source-Parameters).
