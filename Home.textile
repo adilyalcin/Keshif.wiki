@@ -11,10 +11,11 @@ h2. Screenshot
 
 <img src="https://raw.github.com/adilyalcin/Keshif/master/screenshot.png" width="600">
 
-h2. Sample Code
+h2. Tutorial & Sample Code
 
-Here is a sample code that creates a keshif browser from a google spreadsheet.
+"Tutorial is here":./wiki/Tutorial . Using Nobel dataset, simply import the dataset with default configurations, then customize for more effective and detailed browsing.
 
+Sample code:
 <pre><code>kshf.init({
     domID : "#chart_div4",
     categoryTextWidth:186,
