@@ -11,7 +11,7 @@ h2. Tutorial & Sample Code
 
 "Tutorial is here":./wiki/Tutorial . Using Nobel dataset, simply import the dataset with default configurations, then customize for more effective and detailed browsing.
 
-Sample code:
+Sample code is here. Keshif only has one main function: kshf.init, and all the configuration is done by modifying the parameters passed to this function.
 <pre><code>kshf.init({
     domID : "#chart_div4",
     categoryTextWidth:186,
