@@ -1,15 +1,11 @@
-h2. Keshif
+<img src="https://raw.github.com/adilyalcin/Keshif/master/screenshot.png" width="600">
 
 * You have some list-of-items (mails, digital collections, news, ...) that you want to easily get an overview of?
 * Filtering options that feels intuitive, and gives you the right power when needed?
 * Don't have much screen space for the box, and want to scale easily without losing control?
-* Simple API to manage it all.
+* + Simple API to convert data into your interface.
 
 *Keshif* is here to help you.
-
-h2. Screenshot
-
-<img src="https://raw.github.com/adilyalcin/Keshif/master/screenshot.png" width="600">
 
 h2. Tutorial & Sample Code
 
