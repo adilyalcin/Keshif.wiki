@@ -9,9 +9,9 @@
 
 h2. Tutorial & Sample Code
 
-"Tutorial is here":./wiki/Tutorial . Using Nobel dataset, simply import the dataset with default configurations, then customize for more effective and detailed browsing.
+"Tutorial is here":./wiki/Tutorial . Using Nobel dataset, first simply import the data with default configurations, then customize for more effective and detailed browsing.
 
-Sample code is here. Keshif only has one main function: kshf.init, and all the configuration is done by modifying the parameters passed to this function.
+Sample code is below. Keshif only has one main function: kshf.init, and all the configuration is done by modifying the parameters passed to this function.
 <pre><code>kshf.init({
     domID : "#chart_div4",
     categoryTextWidth:186,
@@ -48,14 +48,6 @@ Sample code is here. Keshif only has one main function: kshf.init, and all the c
     }
 });</code></pre>
 
-h2. API Documentation
-
-"Main Parameters":./wiki/Documentation-:-Main-Parameters
-"Data Source Parameters":./wiki/Documentation-:-Data-Source-Parameters
-"Facet Parameters":./wiki/Documentation-:-Facet-Parameters
-"List Parameters":./wiki/Documentation-:-List-Parameters
-"Notes":./wiki/Documentation-:-Notes
-
 h2. Demos
 
 * "World Country Flags":http://adilyalcin.github.io/Keshif/demo/flags.html - 193 items 
@@ -72,7 +64,15 @@ h2. Demos
 * "Reuters 1987 News Dataset":http://adilyalcin.github.io/Keshif/demo/reuters.html - 21578 items
 * "Marvin Minsky's publications":http://adilyalcin.github.io/Keshif/demo/minsky.html - 248 items
 
-h3. Author
+h2. API Documentation
+
+"Main Parameters":./wiki/Documentation-:-Main-Parameters
+"Data Source Parameters":./wiki/Documentation-:-Data-Source-Parameters
+"Facet Parameters":./wiki/Documentation-:-Facet-Parameters
+"List Parameters":./wiki/Documentation-:-List-Parameters
+"Notes":./wiki/Documentation-:-Notes
+
+h2. Author
 
 "Mehmet Adil Yalcin":http://www.adilyalcin.me @ HCIL, University of Maryland, College Park
 
