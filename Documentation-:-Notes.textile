@@ -1,3 +1,10 @@
+* Working with time data:
+
+Keshif requires that the time facet gets "time" objects. So, if your data source is not formatted correctly, it can return integer (as year), or string. 
+
+- Google spreadsheet: Format column as a time object in your sheet (or use timeItemMap function for conversion).
+- csv: Use moment library to convert string into an appropriate date object, specified under timeItemMap property.
+
 * How do you define functions that take data parameters? Let's take a look at this example function:
 
 @itemMapFunc : function(spill){ return spill.data[spillsCol.Size]; }@
