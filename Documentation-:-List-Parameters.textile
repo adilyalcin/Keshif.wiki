@@ -1,13 +1,24 @@
 - contentFunc:=
-_function_ - A function that takes a primary item data, and returns an html describing how an item should appear on the display. =:
+*Function* that takes a primary item data, and returns an html describing how an item should appear on the display. =:
 
 - sortOpts:=
-_array_ -  An array or sorting options. TODO: complete =:
+_array_ -  An array or sorting options. TODO: incomplete =:
+
+- detailsToggle:=
+*Boolean* option that can turn on a "detail" column in list display. The column can be controlled per item, or through the header for the complete list of items. You can control which items are displayed using CSS rules in your page, on the condition that div.listItem[details=true] or div.listItem[details=false]
++Default+: False
+=:
+
+- detailsDefault:=
+*Boolean* option that sets whether the details would be displayed on load.
++Default+: False
+=:
 
 - textSearch:= 
-_function - Optional_
-A function that returns a text given a primary item, which is used by the text search option. You can return any specific row or combinations to enable searching in multiple fields. =:
+*Function* that returns a text given a primary item, which is used by the text search option. You can return any specific row or combinations to enable searching in multiple fields.
++Default+: Empty / no text search.
+=:
 
 - textSearchTitle:=
-_string - Optional_
-By default, this parameter is set to "title". Text search displays "Search *textSearchTitle*" as text to guide the user. By updating this, you can guide the user to which fields the search is performed. =:
+*String* that is shown  on text search display as a guide to the user on which fields are searched.
++Default+: "Title". =:
