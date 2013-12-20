@@ -5,7 +5,7 @@
 _array_ -  An array or sorting options. TODO: incomplete =:
 
 - detailsToggle:=
-*Boolean* option that can turn on a "detail" column in list display. The column can be controlled per item, or through the header for the complete list of items. You can control which items are displayed using CSS rules in your page, on the condition that @div.listItem[details=true]@ or @div.listItem[details=false]@
+*Boolean* option that can turn on a "detail" column in list display. The column can be controlled per item, or through the header for the complete list of items. You can control which items are treated as a collapsable block by adding "item_details" class on related elements (directly, or preferably in a span/div wrapper.
 +Default+: False
 =:
 
