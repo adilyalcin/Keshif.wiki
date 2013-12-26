@@ -2,7 +2,8 @@
 *String* - HTML Dom element ID which will hold all the interface components (starting with # character). =:
 
 - +categoryTextWidth+ :=
-*Integer* - The text width in left facet panel (pixels). This width includes the text for category label and item count. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make them shorter . =:
+*Integer* width (in pixels) for left facet panel text, spanning the text for category label and item count. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make your labels shorter too.
++Default+: 153px=:
 
 - +source+ :=
 *Object* that described the data source (google spreadsheet, text files or memory). Source parameter options are explained "here":./Documentation-:-Data-Source-Parameters =:
