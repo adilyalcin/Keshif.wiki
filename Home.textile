@@ -33,15 +33,13 @@ Sample code is below. Keshif only has one main function: kshf.init, and all the 
         }
     ],
     sortOpts:{
+        sortColWidth: 55,
         columns : [
             {   name: 'Date',
-                width: 45,
-                value: function(d){ return d.data[postCols.date].getUTCFullYear(); },
-                value_type : 'number'
+                value: function(d){ return d.data[postCols.date].getUTCFullYear(); }
             }
         ],
-        textSearch : function (d) { return d.data[postCols.title]; },
-        textSearchTitle : "post title",
+        textSearch : 'Title',
         contentFunc : function(d) { 
         	// return an html string which you can generate from the data parameter, d
         }
