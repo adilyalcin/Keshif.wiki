@@ -55,7 +55,7 @@
 +Default+: Facet title.
 =:
 
-- +textFilter+ :=
+- +textGroup+ :=
 *String* that is used to in filter / tooltip summaries when multiple categories are collapsed into a number. Example: 10 papers *with* 5 *coauthors*.
 +Default+: "categories".
 =:
