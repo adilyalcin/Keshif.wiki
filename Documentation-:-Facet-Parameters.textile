@@ -74,6 +74,11 @@
 +Default+: Text search on category labels is auto-enabled when there are 20 or more categories.
 =:
 
+- +showResizeCorner+ :=
+*Boolean* - If this property is set false, the resize block on the corner(s) will not be shown. 
++Default+: True.
+=:
+
 - +collapsed+ :=
 *Boolean* - If set to true, the facet will be shown as collapsed (title only).
 +Default+: False
