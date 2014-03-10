@@ -66,11 +66,11 @@ h2. Demos
 
 h2. API Documentation
 
-"Main Parameters":./wiki/Documentation-:-Main-Parameters
-"Data Source Parameters":./wiki/Documentation-:-Data-Source-Parameters
-"Facet Parameters":./wiki/Documentation-:-Facet-Parameters
-"List Parameters":./wiki/Documentation-:-List-Parameters
-"Notes":./wiki/Documentation-:-Notes
+"Main Parameters":./Documentation-:-Main-Parameters
+"Data Source Parameters":./Documentation-:-Data-Source-Parameters
+"Facet Parameters":./Documentation-:-Facet-Parameters
+"List Parameters":./Documentation-:-List-Parameters
+"Notes":./Documentation-:-Notes
 
 h2. Author
 
