@@ -26,6 +26,10 @@
 *Function* called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here.
 +Default+: No operation =:
 
+- +readyCb+ :=
+*Function* called after all data sources are loaded and after charts & lists are created.
++Default+: No operation =:
+
 - +chartTitle+ := 
 *String* chart title, which is shown as the top row in the browser.
 +Default+: No title
