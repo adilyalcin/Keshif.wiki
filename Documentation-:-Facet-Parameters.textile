@@ -87,7 +87,7 @@
 - +sortingOpts+ :=
 *Object* - This is an array of sorting descriptions. =:
 
-h3. Category Sorting Options
+h3. Sorting Options
 
 - +name+ :=
 *String* name displayed in combo-box selection when multiple sorting options are presented.
