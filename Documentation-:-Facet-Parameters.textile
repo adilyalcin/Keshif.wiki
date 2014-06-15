@@ -84,17 +84,21 @@
 +Default+: False
 =:
 
-- +sortingFuncs+ :=
-*Object* - This is an array of sorting descriptions. Each option can have the following properties: =:
+- +sortingOpts+ :=
+*Object* - This is an array of sorting descriptions. =:
 
 h3. Category Sorting Options
 
 - +name+ :=
-*String* name displayed in combo-box selection when multiple sorting options are presented
-+Default+: Empty=:
+*String* name displayed in combo-box selection when multiple sorting options are presented.
+*Applies*: Facet and item list.
++Default+: Empty
+=:
 
 - +func+ :=
-*Function* taking two category data, and returning a sorting order ((-1,0,1)), as can be used by JavaScript array sort function. Library provides the following options for convenience:
+*Function* taking two category data, and returning a sorting order ((-1,0,1)), as can be used by JavaScript array sort function.
+*Applies*: Facet and item list.
+Library provides the following options for convenience:
 * kshf.sortFunc_ActiveCount_TotalCount (Default)
 * kshf.sortFunc_Column_Int_Incr
 * kshf.sortFunc_Column_Int_Decr
@@ -104,6 +108,32 @@ h3. Category Sorting Options
 * kshf.sortFunc_Time_First  
 =:
 
+- +inverse+ :=
+*Boolean* option that inverts to sorting.
+*Applies*: Both facet and item list.
++Default+: False
+=:
+
 - +no_resort+ :=
 *Boolean* option that can be used to force static ordering of categories. If set to true, categories will not be resorted after each filtering update.
-+Default+: False=:
+*Applies*: Facet only.
++Default+: False
+=:
+
+- +noGroupBorder+ :=
+*Boolean* setting that removes group borders, used to separate item groups with item list display (on list mode).
+*Applies*: Item list only.
++Default+: False
+=:
+
+
+- +label+ :=
+*Function* that takes an item and returns the label displayed for sorting columns.
+*Applies*: Item List only.
+=:
+
+- +value+ :=
+*Function* that takes an item and returns the value used for sorting columns.
+*Applies*: Item List only.
+=:
+
