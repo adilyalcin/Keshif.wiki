@@ -22,3 +22,7 @@ _array_ -  An array or sorting options. See "here":./Documentation-:-Facet-Param
 - textSearchTitle:=
 *String* that is shown  on text search display as a guide to the user on which fields are searched.
 +Default+: "Title". =:
+
+- displayType:=
+*String* list or grid
++Default+: "list". =:
