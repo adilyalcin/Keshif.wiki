@@ -12,15 +12,11 @@
 - +source+ :=
 *Object* that described the data source (google spreadsheet, text files or memory). Source parameter options are explained "here":./Documentation-:-Data-Source-Parameters =:
 
-- +charts+ :=
+- +facets+ or +charts+ :=
 *Array* of facet descriptions. Facets are inserted in the order specified top to bottom. Facet parameter options are explained "here":./Documentation-:-Facet-Parameters =:
 
 - +list+ :=
 *Object* describing list display settings. List parameter options are explained "here":./Documentation-:-List-Parameters =:
-
-- +dirRoot+ :=
-*String* - The root directory where keshif files (for now, only images) appear. 
-+Default+: @./@=:
 
 - +loadedCb+ :=
 *Function* called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here.
