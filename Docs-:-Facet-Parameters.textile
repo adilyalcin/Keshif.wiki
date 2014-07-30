@@ -20,18 +20,12 @@
 +Example+: @timeItemMap : function(post){ return post.data[postCols['DateTime']]; }@
 =:
 
-- +timeDotConfig+ :=
-*String* configuration option that forces a specific visual configuration for time dot display. If dot distribution is sparse and most dots are overlapping, use Solid. If there are many dots overlapping, use a Gradient- value.
-+Default+: The dot visual config is automatically set by the library.
-+Values+: @Solid , Gradient-100 , Gradient-75 , Gradient-50 , Gradient-25@. =:
-
 - +catTableName+ :=
 *String* -  In some cases, the category data may be available in a spreadsheet already loaded and include additional information per category. If so, you can provide catTableName, which matches the *sheet.name* in data source description. Parameters which are functions taking a category description will take all the row data in this specified table, retrieved by ID(s) returned by *catItemMap*.
 +Default+: the list of categories is generated from the values returned by catItemMap function. 
 =:
 
 <a name="catLabelText"></a>
-
 - +catLabelText+ :=
 *Function* - If you have a separate sheet that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data.
 +Default+: Category labels are automatically extracted from cells.
@@ -49,6 +43,19 @@
 +Default+: None, Bar chart scales with the largest count in the facet.
 =:
 
+- +catDispCountFix+ :=
+*Integer* - If you need a specific & static number of visible categories in a facet, you can specify it using this parameter.
++Default+: The number of visible categories is dynamically adjusted by the layout algorithm. =:
+
+- +forceSearch+ :=
+*Boolean* - If this property is set false, text search will not be shown in such a case. If this property is set true, text search will be shown regardless of category count. 
++Default+: Text search on category labels is auto-enabled when there are 20 or more categories.
+=:
+
+- +collapsed+ :=
+*Boolean* - If set to true, the facet will be shown as collapsed (title only).
++Default+: False
+=:
 
 - +textFilter+ :=
 *String* that is used to in filter / tooltip summaries. Example: 10 countries *size* Large.
@@ -60,29 +67,10 @@
 +Default+: "categories".
 =:
 
-- +catDispCountFix+ :=
-*Integer* - If you need a specific & static number of visible categories in a facet, you can specify it using this parameter.
-+Default+: The number of visible categories is dynamically adjusted by the layout algorithm. =:
-
-- +singleSelect+ := 
-*Boolean* - If you want the categories to be single-select only (like a radio box), set this parameter to true.
-+Default+: False
-=:
-
-- +forceSearch+ :=
-*Boolean* - If this property is set false, text search will not be shown in such a case. If this property is set true, text search will be shown regardless of category count. 
-+Default+: Text search on category labels is auto-enabled when there are 20 or more categories.
-=:
-
-- +showResizeCorner+ :=
-*Boolean* - If this property is set false, the resize block on the corner(s) will not be shown. 
-+Default+: True.
-=:
-
-- +collapsed+ :=
-*Boolean* - If set to true, the facet will be shown as collapsed (title only).
-+Default+: False
-=:
+- +timeDotConfig+ :=
+*String* configuration option that forces a specific visual configuration for time dot display. If dot distribution is sparse and most dots are overlapping, use Solid. If there are many dots overlapping, use a Gradient- value.
++Default+: The dot visual config is automatically set by the library.
++Values+: @Solid , Gradient-100 , Gradient-75 , Gradient-50 , Gradient-25@. =:
 
 - +sortingOpts+ :=
 *Object* - This is an array of sorting descriptions. =:
