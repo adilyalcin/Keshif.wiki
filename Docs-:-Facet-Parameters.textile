@@ -26,6 +26,7 @@
 =:
 
 <a name="catLabelText"></a>
+
 - +catLabelText+ :=
 *Function* - If you have a separate sheet that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data.
 +Default+: Category labels are automatically extracted from cells.
