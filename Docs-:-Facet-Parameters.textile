@@ -80,13 +80,13 @@ h3. Sorting Options
 
 - +name+ :=
 *String* name displayed in combo-box selection when multiple sorting options are presented.
-*Applies*: Facet and item list.
+*Applies*: Facet, ResultDisplay.
 +Default+: Empty
 =:
 
 - +func+ :=
 *Function* taking two category data, and returning a sorting order ((-1,0,1)), as can be used by JavaScript array sort function.
-*Applies*: Facet and item list.
+*Applies*: Facet, ResultDisplay.
 Library provides the following options for convenience. 
 * kshf.Util.sortFunc_ActiveCount_TotalCount (Default)
 * kshf.Util.sortFunc_Column_Int_Incr
@@ -100,7 +100,7 @@ Note: Before you use Int -based sorting methods, did you consider using "interva
 
 - +inverse+ :=
 *Boolean* option that inverts to sorting.
-*Applies*: Both facet and item list.
+*Applies*: Facet, ResultDisplay.
 +Default+: False
 =:
 
@@ -112,18 +112,16 @@ Note: Before you use Int -based sorting methods, did you consider using "interva
 
 - +noGroupBorder+ :=
 *Boolean* setting that removes group borders, used to separate item groups with item list display (on list mode).
-*Applies*: Item list only.
+*Applies*: ResultDisplay only.
 +Default+: False
 =:
 
-
 - +label+ :=
 *Function* that takes an item and returns the label displayed for sorting columns.
-*Applies*: Item List only.
+*Applies*: ResultDisplay only.
 =:
 
 - +value+ :=
 *Function* that takes an item and returns the value used for sorting columns.
-*Applies*: Item List only.
+*Applies*: ResultDisplay only.
 =:
-
