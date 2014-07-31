@@ -1,8 +1,6 @@
-h2. Tutorial & Sample Code
+h2. Sample Code
 
-"Tutorial is here":Tutorial . Using Nobel dataset, first simply import the data with default configurations, then customize for more effective and detailed browsing.
-
-A sample code is below. Keshif only has one main function: kshf.init, and all the configuration is done by modifying the parameters passed to this function.
+Keshif only has one main function: kshf.init, and all the configuration is done by modifying the parameters passed to this function.
 ```javascript
 kshf.init({
     domID : "#chart_div4",
@@ -37,6 +35,11 @@ kshf.init({
     }
 });
 ```
+
+h2. Tutorial
+
+"Tutorial is here":Tutorial . Using Nobel dataset, first simply import the data with default configurations, then customize for more effective and detailed browsing.
+
 
 h2. Demos
 
