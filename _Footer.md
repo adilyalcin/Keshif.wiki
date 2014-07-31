@@ -1,5 +1,5 @@
-h2. Author
+## Author
 
-"Mehmet Adil Yalcin":http://www.adilyalcin.me @ HCIL, University of Maryland, College Park
+[Mehmet Adil Yalcin](http://www.adilyalcin.me) - [HCIL](http:///www.cs.umd.edu/hcil), University of Maryland, College Park
 
-Funded in part by <a href="http://www.huawei.com">Huawei</a>.
+Funded in part by [Huawei](http:///www.huawei.edu).
