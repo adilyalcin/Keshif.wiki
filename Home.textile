@@ -1,17 +1,10 @@
 <img src="https://raw.github.com/adilyalcin/Keshif/master/screenshot.png" width="600">
 
-* You have some list-of-items (mails, digital collections, news, ...) that you want to easily get an overview of?
-* Filtering options that feels intuitive, and gives you the right power when needed?
-* Don't have much screen space for the box, and want to scale easily without losing control?
-* + Simple API to convert data into your interface.
-
-*Keshif* is here to help you.
-
 h2. Tutorial & Sample Code
 
 "Tutorial is here":Tutorial . Using Nobel dataset, first simply import the data with default configurations, then customize for more effective and detailed browsing.
 
-Sample code is below. Keshif only has one main function: kshf.init, and all the configuration is done by modifying the parameters passed to this function.
+A sample code is below. Keshif only has one main function: kshf.init, and all the configuration is done by modifying the parameters passed to this function.
 ```javascript
 kshf.init({
     domID : "#chart_div4",
@@ -24,7 +17,7 @@ kshf.init({
         postCols = kshf.dt_ColNames.Posts;
         kshf.cellToArray(kshf.dt.Posts, [postCols.categories], ",", false);
     },
-    charts: [ // 2 facets, the first one also describing time chart
+    facets: [ // 2 facets, the first one also describing time chart
         {   facetTitle: "Category",
             timeTitle: "Date"
         },{
@@ -33,16 +26,15 @@ kshf.init({
             textFilter: 'by', textGroup: 'authors'
         }
     ],
-    sortOpts:{
+    itemDisplay:{
         sortColWidth: 55,
         columns : [
-            {   name: 'Date',
-                value: function(d){ return d.data[postCols.date].getUTCFullYear(); }
-            }
+            {   name: 'Date', value: function(d){ return d.data[postCols.date].getUTCFullYear(); } }
         ],
         textSearch : 'Title',
         contentFunc : function(d) { 
         	// return an html string which you can generate from the data parameter, d
+                return d.data.Name; // We are using the "Name" data of the object.
         }
     }
 });
