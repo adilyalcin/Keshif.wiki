@@ -1,89 +1,74 @@
-Let's create a Keshif interface for a common and interesting dataset: Nobel Prizes! First comes the data, as with any visualization or browser. It is [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), with public read access.
+Let's create a Keshif interface for a common and interesting dataset: Nobel Prizes.
 
-To start coding, let's create the barebone HTML page that will hold our interface (you can structure this any way you like, embed it in custom pages, blog posts, etc...)
+First, We need to find the data and prepare it for use in Keshif. It is [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), with public read access.
+
+![Nobel dataset](https://github.com/adilyalcin/Keshif/blob/master/demo/nobel_data.png)
+
+Let's create the barebone HTML page that will hold our interface.
 
 ```html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-   <title>Nobel Prize Winners</title>
-   <script type="text/javascript" src="http://www.google.com/jsapi"></script>
-   <script type="text/javascript" src="../jquery/jquery-1.9.1.min.js"></script>
-   <script type="text/javascript" src="../d3.v3/d3.v3.js" charset="utf-8"></script>
-   <script type="text/javascript" src="../keshif.js" charset="utf-8"></script>
-   <link rel="stylesheet" href="../keshif.css"/ type="text/css">
-   <script type="text/javascript" src="moment.min.js" charset="utf-8"></script>
-</head>
-<body><div id="nobelDiv"></div></body>
+  <head>
+    <title>Nobel Prize Winners</title>
+    <meta charset="utf-8">
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type="text/javascript" src="../jquery/jquery-1.11.1.min.js"></script>
+    <script type="text/javascript" src="../d3.v3/d3.v3.js" charset="utf-8"></script>
+    <script type="text/javascript" src="../keshif.js" charset="utf-8"></script>
+    <link rel="stylesheet" href="../keshif.css"/ type="text/css">
+    <link rel="stylesheet" href="../font-awesome/css/font-awesome.min.css">
+  </head>
+  <body><div id="nobelDiv"></div></body>
 </html>
 ```
 
-We included Google API, jquery and d3 scripts in addition to keshif. We also linked keshif css to have the basic interface styles needed, and moment library so that we can later manipulate date data easier. The body includes just a single empty div, with id "nobelDiv".
+We included Google API, jquery and d3 scripts in addition to keshif. We also linked keshif css style and font-awesome for their nice logo set. The body includes just a single empty div, with id "nobelDiv". You can put this element in any place in your document.
 
-Let's bring our data to this page & create the keshif browser, simply by adding a few lines of javascript:
+Let's bring our data to this page & create the keshif browser, simply by adding a few lines of javascript in HTML head component, under a script tag:
 
 ```javascript
-function loadChart() {
-    kshf.init({
-        chartTitle: "Nobel Prize Winners",
+$(document).ready(function() {
+    new kshf.Browser({
         domID : "#nobelDiv",
-        dirRoot: "../",
-        categoryTextWidth: 200,
+        categoryTextWidth: 250,
         source : {
             gdocId : '0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE',
             sheets : [ {name:"Prizes"}, {name:"Laureates"} ]
         },
-        columnsSkip : ["Overall Motivation","laureate_id"],
-        list: {
+        columnsSkip : ["Overall Motivation", "laureate_id"],
+        itemDisplay: {
             sortColWidth: 45,
-            sortOpts : [ {name: 'Year'} ],
+            sortingOpts : [ {name: 'Year'} ],
             contentFunc : function(d) {
                 var laureateID = d.data[kshf.dt_ColNames.Prizes.laureate_id];
                 var laureate = kshf.dt_id.Laureates[laureateID];
-                return "<div class=\\"iteminfo iteminfo_0\\">" +
+                return "<div class=\"iteminfo iteminfo_0\">" +
                     laureate.data[kshf.dt_ColNames.Laureates.firstname] + " " + 
                     laureate.data[kshf.dt_ColNames.Laureates.surname] +
                     "</div>";
             }
         }
     });
-}
-$(document).ready(loadChart);
+});
 ```
 
-We used jquery's `$(document).ready` callback to run kshf.init to create our interface. Let's look at the parameters:
-
-* **chartTitle** is used as the top chart title, and is actually optional.
-* **domID** is where you want keshif to insert the interface. Important!
-* **dirRoot** is where your put the keshif source directory relative to the current directory. By default, it's expected to be in the same folder, but your case may vary, and this sample puts keshif in the parent directory.
+We used jquery's `$(document).ready` callback to run kshf.init to create our interface.
+The parameters used are:
+* **domID** is where you want keshif to insert the interface.
 * **categoryTextWidth** is how wide you want the left panel width to be (in pixels), which hosts category facets. You can set the value around 150, and modify it as your category labels require.
-* **source** defines our datasource, and is mostly self explanatory, and configurable further as noted [here in API docs](./Documentation-:-Data-Source-Parameters). Note that our document is identified by _0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE_ , available as a part of the link. While this document has 3 sheets, we are interested in two of them, _Prizes_ and _Laureates_.
+* **source** defines our datasource, and is mostly self explanatory, and [configurable](./Docs-:-Data-Source-Parameters). Note that our document has google-id: _0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE_. While this document has 3 sheets, we are interested in two of them, _Prizes_ and _Laureates_.
 * By default, Keshif will try to create a search facet for all columns in the first table you specified. We don't want to create search on two of the columns, so we list them in **columnsSkip**.
-* We also set our **list** options, which includes **sortColWidth**, **sortOpts**, and **contentFunc**. Details of config options are [in API docs](./Documentation-:-List-Parameters).
+* We also set our *listDisplay* options, which includes **sortColWidth**, **sortOpts**, and **contentFunc**. Details of config options are [in API docs](./Docs-:-List-Parameters).
 * **sortOpts** is a list of sorting options. The simplest approach is to use the column names as sorting options, yet customizations are possible. You need to include at least one sorting item.
 * **contentFunc** first retrieves the laureateID from prize columns, with the correct integer index retrieved using `kshf.dt_ColNames.Prizes.laureate_id`. Then, this laureateID is used to look up the second table, as in `kshf.dt_id.Laureates[laureateID]`, which includes the data for this item (row) under `.data` member. 
 
-To finish our initial take, let's also make sure that the div that holds keshif interface is of correct size, and dynamically adjusts to browser screen size! We create a function called `resetSize` below and call it in load chart function before initializing keshif, and then also link this function to window resize events and call kshf.updateLayout() after resize events so that keshif library can re-evalute its layout with updated div size. You can, if you'd like, define a static size on div element (using css or other styling options), and remove this dynamic behavior.
+Let's take a look at the result of our simple approach so far: [here](http://adilyalcin.github.io/Keshif/demo/nobel_tutorial.html)
 
-```javascript
-function resetSize(){
-    $('#nobelDiv').height($(window).height()-10);
-    $('#nobelDiv').width (1000);
-}
-function loadChart() {
-    resetSize();
-    $(window).resize(function() {
-        resetSize();
-        kshf.updateLayout();
-    });
-    // keshif init function is here as usual.
-}
-```
-
-Let's take a look at the result of our simple approach so far: [Nobel dataset - tutorial results](http://adilyalcin.github.io/Keshif/demo/nobel_tutorial.html)
-
-But, we can improve this result further, to the point of our final demo featured here:
+We can improve this result further, to the point of our final demo featured here:
 [Nobel dataset - final results](http://adilyalcin.github.io/Keshif/demo/nobel.html)
+
+![Nobelfull](https://github.com/adilyalcin/Keshif/blob/master/demo/nobel.png)
 
 Let's look at the differences on how we've made this initial result more useful. First and foremost, we will define **charts** parameter (an array) in our keshif init call, and remove **columnsSkip** parameter since we no longer will let keshif auto generate the facets and will define our facets one by one.
 
@@ -96,7 +81,6 @@ Since none of our columns included a complete date informations (years were proc
     facetTitle: "Category",
     timeTitle: "Date",
     timeItemMap : function(prize){ return new Date(moment(prize.data[prizeCols['Year']]+"01-01","YYYY-MM-DD")); },
-    singleSelect: true,
     textFilter: 'about'
 }
 ```
