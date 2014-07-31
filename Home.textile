@@ -34,15 +34,15 @@ kshf.init({
 });
 ```
 
+h2. Demos
+
+The interactive demo list (using Keshif browser) is available "here":http://adilyalcin.github.io/Keshif/demo/demo.html. You can browse through their demos, and check their source-code. Demo list is also marked by code simplicity, so you can focus on the simple pieces first and then increase complexity as you want to enable more features...
+
+!https://github.com/adilyalcin/Keshif/blob/master/demo/demo.png(The demo demo)!
+
 h2. Tutorial
 
 "Tutorial is here":Tutorial . Using Nobel dataset, first simply import the data with default configurations, then customize for more effective and detailed browsing.
-
-h2. Demos
-
-The interactive demo list (using Keshif browser) is available "here":http://adilyalcin.github.io/Keshif/demo/demo.html.
-
-
 
 h2. API Documentation
 
@@ -51,9 +51,3 @@ h2. API Documentation
 "Facet Parameters":./Documentation-:-Facet-Parameters
 "List Parameters":./Documentation-:-List-Parameters
 "Notes":./Documentation-:-Notes
-
-h2. Author
-
-"Mehmet Adil Yalcin":http://www.adilyalcin.me @ HCIL, University of Maryland, College Park
-
-Funded in part by <a href="http://www.huawei.com">Huawei</a>.
