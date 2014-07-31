@@ -48,8 +48,8 @@ Tutorial is "here":Tutorial . Using Nobel dataset, first simply import the data 
 
 h2. API Documentation
 
-"Main Parameters":./Documentation-:-Main-Parameters
-"Data Source Parameters":./Documentation-:-Data-Source-Parameters
-"Facet Parameters":./Documentation-:-Facet-Parameters
-"List Parameters":./Documentation-:-List-Parameters
+"Main Parameters":./Doc-:-Main-Parameters
+"Data Source Parameters":./Doc-:-Data-Source-Parameters
+"Facet Parameters":./Doc-:-Facet-Parameters
+"List Parameters":./Doc-:-List-Parameters
 "Notes":./Documentation-:-Notes
