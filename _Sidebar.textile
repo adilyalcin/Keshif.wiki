@@ -1,7 +1,5 @@
 h2. Demos
 
-The interactive demo list (using Keshif browser) is available "here":http://adilyalcin.github.io/Keshif/demo/demo.html. 
-
-Demo list is also marked by code simplicity, so you can focus on the simple pieces first and then increase complexity as you want to enable more features.
+The interactive demo list (using Keshif browser) is "here":http://adilyalcin.github.io/Keshif/demo/demo.html. 
 
 !https://github.com/adilyalcin/Keshif/blob/master/demo/demo.png(The demo demo)!
