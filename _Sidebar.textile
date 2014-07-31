@@ -1,5 +1,0 @@
-h2. Demos
-
-The interactive demo list (using Keshif browser) is "here":http://adilyalcin.github.io/Keshif/demo/demo.html. 
-
-!https://github.com/adilyalcin/Keshif/blob/master/demo/demo.png(The demo demo)!
