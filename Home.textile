@@ -41,15 +41,3 @@ The interactive demo list (using Keshif browser) is available "here":http://adil
 Demo list is also marked by code simplicity, so you can focus on the simple pieces first and then increase complexity as you want to enable more features.
 
 !https://github.com/adilyalcin/Keshif/blob/master/demo/demo.png(The demo demo)!
-
-h2. Tutorial
-
-Tutorial is "here":Tutorial . Using Nobel dataset, first simply import the data with default configurations, then customize for more effective and detailed browsing.
-
-h2. API Documentation
-
-"Main Parameters":./Docs-:-Main-Parameters
-"Data Source Parameters":./Docs-:-Data-Source-Parameters
-"Facet Parameters":./Docs-:-Facet-Parameters
-"List Parameters":./Docs-:-List-Parameters
-"Notes":./Docs-:-Notes
