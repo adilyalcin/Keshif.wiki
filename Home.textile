@@ -52,4 +52,4 @@ h2. API Documentation
 "Data Source Parameters":./Docs-:-Data-Source-Parameters
 "Facet Parameters":./Docs-:-Facet-Parameters
 "List Parameters":./Docs-:-List-Parameters
-"Notes":./Documentation-:-Notes
+"Notes":./Docs-:-Notes
