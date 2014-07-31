@@ -85,7 +85,7 @@ Since none of our columns included a complete date informations (years were proc
 }
 ```
 
-We needed to set **timeItemMap** configuration, since we did not have a _Date_ column with complete date objects for each row. This function converts the integer 'Year' column to the date, and parse it using moment library, and return a Date object. We also enabled **singleSelect** option that applies to all categorical facets, and changed the text that would be shown upon filtering, to "about XYZ**, where XYZ would be the selected category. This should make it easier for your users to reach filtering state in breadcumbs.
+We needed to set **timeItemMap** configuration, since we did not have a _Date_ column with complete date objects for each row. This function converts the integer 'Year' column to the date, and parse it using moment library, and return a Date object.
 
 #### Filtering by columns found in other table
 
