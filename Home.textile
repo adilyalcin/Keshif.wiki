@@ -13,13 +13,11 @@ kshf.init({
         postCols = kshf.dt_ColNames.Posts;
         kshf.cellToArray(kshf.dt.Posts, [postCols.categories], ",", false);
     },
-    facets: [ // 2 facets, the first one also describing time chart
+    facets: [ // 2 facets
         {   facetTitle: "Category",
-            timeTitle: "Date"
+            timeTitle: "Date" // displays timeline coupled with category property of "posts"
         },{
-            facetTitle: "Author",
-            catDispCountFix: 6,
-            textFilter: 'by', textGroup: 'authors'
+            facetTitle: "Author"
         }
     ],
     itemDisplay:{
