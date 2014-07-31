@@ -65,8 +65,9 @@ The parameters used are:
 
 Let's take a look at the result of our simple approach so far: [here](http://adilyalcin.github.io/Keshif/demo/nobel_tutorial.html)
 
-We can improve this result further, to the point of our final demo featured here:
-[Nobel dataset - final results](http://adilyalcin.github.io/Keshif/demo/nobel.html)
+We can improve this result further to offer the optimum exploration experience:
+* [Live demo](http://adilyalcin.github.io/Keshif/demo/nobel.html)
+* [Source code](https://github.com/adilyalcin/Keshif/blob/master/demo/nobel.html)
 
 ![Nobelfull](https://github.com/adilyalcin/Keshif/blob/master/demo/nobel.png)
 
