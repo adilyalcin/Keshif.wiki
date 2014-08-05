@@ -16,6 +16,7 @@ You need to include the following script in your page to be able to load data fr
 h3. Text File Parameters
 
 Each data sheet is expected to be in separate files. The full file path & names are generated using dirPath+sheetName+"."+fileType.
+CSV/TSV data is loaded using PapaParse library. If you are using these loaders, please include papaparse javascript files in your page. They are included under js directory of keshif project tree.
 
 - +dirPath+ := *String* name of the directory which stores the sheet files.
 - +fileType+:= *String* file extension/type. Only 'csv' (comma separated) and 'tsv' (tab separated) is supported for now. The first row (line) must only include column names / headers.  =:
