@@ -1,4 +1,4 @@
-### Demos
+### Demo Browser
 
 The interactive demo list is [here](http://adilyalcin.github.io/Keshif/demo/demo.html). 
 
