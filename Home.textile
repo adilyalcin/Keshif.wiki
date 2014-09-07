@@ -41,4 +41,4 @@ Enjoy our "interactive demo list!":http://adilyalcin.github.io/Keshif/demo/demo.
 
 Demo list is also marked by code simplicity. You can focus on the simple pieces first and then increase complexity as you want to enable more features.
 
-!https://github.com/adilyalcin/Keshif/blob/master/demo/demo.png(The demo demo)!
+!https://github.com/adilyalcin/Keshif/blob/master/demo/demo_img/demo.png(The demo demo)!
