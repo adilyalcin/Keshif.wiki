@@ -37,7 +37,7 @@ kshf.init({
 
 h2. Demos
 
-Enjoy our "interactive demo list!":http://adilyalcin.github.io/Keshif/demo/demo.html
+Enjoy our "interactive demo list at the project homepage!":http://www.keshif.me
 
 Demo list is also marked by code simplicity. You can focus on the simple pieces first and then increase complexity as you want to enable more features.
 
