@@ -1,6 +1,6 @@
 ### Demo Browser
 
-The interactive demo list is [here](http://adilyalcin.github.io/Keshif/demo/demo.html). 
+The interactive demo list is [here](http://www.keshif.me). 
 
 [![Demo](https://github.com/adilyalcin/Keshif/blob/master/demo/demo_img/demo.png)](http://adilyalcin.github.io/Keshif/demo/demo.html)
 
