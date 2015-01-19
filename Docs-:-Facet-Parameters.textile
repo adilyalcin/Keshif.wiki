@@ -7,19 +7,6 @@
 +Default+: The function retrieves data from column named *facetTitle* in primary data source sheet.
 +Example+: @catItemMap : function(country){return country.data[countryCol['Language']]; }@=:
 
-- +timeTitle+ := 
-*String* title of the time facet
-+Note+: This options only works in the first facet that's described in facet list.
-+Example+: @timeTitle : 'Purchase Date'@
-=:
-
-- +timeItemMap+ :=
-*Function* that gets a primary item and returns time object(s) relating to that item. 
-+Default+: The function retrieves data from column named *timeTitle* in primary data source sheet.
-+Note+: This options only works in the first facet that's described in facet list.
-+Example+: @timeItemMap : function(post){ return post.data[postCols['DateTime']]; }@
-=:
-
 - +catTableName+ :=
 *String* -  In some cases, the category data may be available in a spreadsheet already loaded and include additional information per category. If so, you can provide catTableName, which matches the *sheet.name* in data source description. Parameters which are functions taking a category description will take all the row data in this specified table, retrieved by ID(s) returned by *catItemMap*.
 +Default+: the list of categories is generated from the values returned by catItemMap function. 
@@ -63,14 +50,17 @@
 +Default+: Facet title
 =:
 
-
-- +timeDotConfig+ :=
-*String* configuration option that forces a specific visual configuration for time dot display. If dot distribution is sparse and most dots are overlapping, use Solid. If there are many dots overlapping, use a Gradient- value.
-+Default+: The dot visual config is automatically set by the library.
-+Values+: @Solid , Gradient-100 , Gradient-75 , Gradient-50 , Gradient-25@. =:
-
 - +sortingOpts+ :=
 *Object* - This is an array of sorting descriptions. =:
+
+h3. Interval Facet Options
+
+- +unitName+ :=
+*String* - The unit name for the values. Displayed next to the horizontal axis =:
+
+- +intervalScale+ :=
+*String* - 'linear', 'time' or 'log'. TODO: Add details=:
+
 
 h3. Sorting Options
 
