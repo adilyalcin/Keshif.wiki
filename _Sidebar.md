@@ -2,7 +2,7 @@
 
 The interactive demo list is [here](http://www.keshif.me). 
 
-[![Demo](https://github.com/adilyalcin/Keshif/blob/master/demo/demo_img/demo.png)](http://adilyalcin.github.io/Keshif/demo/demo.html)
+[![Demo](https://github.com/adilyalcin/Keshif/blob/master/demo/demo_img/demo.png)](http://keshif.me)
 
 ### Tutorial
 
