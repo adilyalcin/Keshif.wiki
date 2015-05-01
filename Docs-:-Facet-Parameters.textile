@@ -45,6 +45,12 @@
 +Default+: False
 =:
 
+- +autoExpandMore+ :=
+*Boolean* - TODO: This field will be renamed & described later
++Default+: True
+=:
+
+
 - +summaryHeader+ :=
 *String* that is used to in filter summaries (breadcrumb) in facet display. 
 +Default+: Facet title
