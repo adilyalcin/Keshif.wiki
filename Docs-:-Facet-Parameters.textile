@@ -1,3 +1,5 @@
+NOTE: THE API IS BEING UPDATED. THE INFORMATION BELOW DOES NOT REFLECT CURRENT KESHIF VERSION.
+
 - +facetTitle+ :=
 *String* title of the category facet.
 +Example+: @facetTitle : 'Language'@=:
@@ -30,10 +32,6 @@
 *String* - setting that describes customizations for bar chart scale. Currently, only supported option is *selected*, which scales the category bar chart width to the number of selected items.
 +Default+: None, Bar chart scales with the largest count in the facet.
 =:
-
-- +catDispCountFix+ :=
-*Integer* - If you need a specific & static number of visible categories in a facet, you can specify it using this parameter.
-+Default+: The number of visible categories is dynamically adjusted by the layout algorithm. =:
 
 - +forceSearch+ :=
 *Boolean* - If this property is set false, text search will not be shown in such a case. If this property is set true, text search will be shown regardless of category count. 
