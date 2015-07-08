@@ -1,4 +1,4 @@
-## Core Parameters
+# Core Parameters
 
 Core parameters can be used anywhere a **summary** is referenced.
 
@@ -13,56 +13,69 @@ Use:
 *string OR function*
 
 ### description
-string
+*string*
 
 ### type
-  "categorical" or "interval"
+*"categorical" or "interval"*
 
 ## Display Parameters
 
 ## layout (panel)
-  Values: "left" or "right" or "middle" or "bottom"
+*"left" or "right" or "middle" or "bottom"*
 
 ## collapsed:
-  Values: true or false
+*true or false*
 
-## Categorical Parameters
+# Categorical Parameters
 
 ### catTableName
-  string
+*string
 
 ### catLabel
-  string or function
+*string or function
 
 ### catTooltip
-  string or function
+*string or function
 
 ### catSortBy
-  custom
+*custom
 
 ### catBarScale
-  "scale_frequency" or "default"
+*"scale_frequency" or "default"
 
 ### minAggrValue
-  integer
+*integer
 
-## Interval Parameters
+# Interval Parameters
 
 ### intervalScale
-  "linear" or "log"
+*"linear" or "log"*
   Notes: "step" and "time" scales are auto-applied based on data content, should not be specified
 
 ### unitName
-  string
+*string*
   Notes: Not effective for time-type
 
 ### optimumTickWidth
-  integer
+*integer*
   Default: 50 (pixels)
 
 ### showPercentile
-  true or false
+*true or false*
   Note: Experimental
+
+# Record Sorting Parameters
+
+### inverse
+*true or false*
+
+### unitName
+*string*
+Note: Not effective if the summary is a time component.
+
+### label
+*function*
+
 
 Notes:
 * The API is case-dependant, specifying Title and TITLE does not work as specifying title.
