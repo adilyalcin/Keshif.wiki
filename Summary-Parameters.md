@@ -1,14 +1,19 @@
-
 ## Core Parameters
 
-### title
-  string
+Core parameters can be used anywhere a **summary** is referenced.
+
+### title 
+*string*
+Reference the summary with the title.
+Use:
+* Shown in summary header, attribute list, result sorting, etc.
+* Summaries can be indexed by name using (kshf.Browser).summaries_by_name[name]
 
 ### value
-  string OR function
-  
+*string OR function*
+
 ### description
-  string
+string
 
 ### type
   "categorical" or "interval"
