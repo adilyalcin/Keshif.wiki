@@ -2,6 +2,7 @@
 ## Core
 * title
   Type: string
+
 * value
   Type: string OR function
 * description
