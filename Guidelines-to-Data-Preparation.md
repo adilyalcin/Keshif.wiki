@@ -6,8 +6,15 @@ So, you are creating your own data, or you found an external data source and it 
 * Small (compact).
 * Consistent.
 
+## Tables
+
+* Each data table should present a single **entity**, such as people, publications, incidents, etc.
+* Avoid storing aggregate results. Each record should be of a specific item or observation.
+
 ## Numeric Data 
-* Remove the unit-names from the columns. If you list price of cellphones, do not encode price as $755, or the height as 7inches. Keep only the numeric part, and include the unitName as part of the column title, or the "metadata" of the attribute.
+* Remove the unit-names from the columns.
+
+  If you list price of cellphones, do not encode price as $755, or the height as 7inches. Keep only the numeric part, and include the unitName as part of the column title, or the "metadata" of the attribute.
 * Make sure all columns are encoded with the same unit. If part of the data is in milligrams and the other part in grams, make sure that all values have the same unit.
 
 ## Dates
@@ -18,16 +25,10 @@ So, you are creating your own data, or you found an external data source and it 
 * Be careful about "time zone". Either include time-zone information per column or dataset, or encode values in a standard time-zone.
 * (Incomplete)
 
-## Multi-Value Attributes
+## Multi-Value Categorical Attributes
 
-* Think of "tags" of an article. An article may have multiple tags, with the goal of organizing the list of articles in a searchable and indexed format.
-* Store such tags with a separator character in a single columns.
+* Store multiple values of a categorical attribute using a simple separator within a single cell. For example, an article may have multiple tags, with the goal of organizing the list of articles in a searchable and indexed format. Or, multiple authors. You may use "+" as a separator. Just be aware that any valid category text with the specific separator might be parsed incorrectly. 
 ** This is counter to database design, which would ask you to ID each tag, ID each record, and have a separate table that encodes relations between tags and records. But, this violates simplicity and compactness. If all you care about is the list of tags per record, store it that way.
-
-## Tables
-
-# Each data table should present a single **entity**, such as people, publications, incidents, etc.
-# 
 
 ## Using Spreadsheets
 
