@@ -9,7 +9,7 @@ So, you are creating your own data, or you found an external data source and it 
 ## Tables
 
 * Each data table should present a single **entity**, such as people, publications, incidents, etc.
-* Avoid storing aggregate results. Each record should be of a specific item or observation.
+* Avoid aggregating records of interest. Each record should be of a specific item or observation.
 
 ## Numeric Data 
 * Remove the unit-names from the columns.
