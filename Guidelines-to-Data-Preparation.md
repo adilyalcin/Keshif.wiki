@@ -18,15 +18,16 @@ Your data might consist of multiple tables! In keshif, you can create one browse
 
 Note: Tables can also be used as code-books for categories. For example, "E" might mean expedit, "C" may map to complete, and so on.
 
-## Numeric Data
+## Numeric Attribute
 
-** Just the number. No abbreviations. Same scale. **
+**Just the number. No abbreviations. Same scale for all records.**
 
 * Remove the unit-names from the columns. If you list price of cellphones, do not encode price as $755, or the height as 7inches. Keep only the numeric part, and include the unitName as part of the column title, or the "metadata" of the attribute.
 * Make sure all columns are encoded with the same unit. If part of the data is in milligrams and the other part in grams, make sure that all values have the same unit.
 * Do not include abbreviations like "3M" or "3 million". Put down the number using digits, to whatever accuracy you have available. You may store "accuracy" as a metadata per a numerical attribute, although keshif currently doesn't use such metadata.
 
-## Dates
+## Date/Time Attribute
+
 * Make sure all representations are consistent. If one columns in "May 2015", do not have columns like "2014", "2015-07", "07-2015", etc. 
 * Use numbers instead of strings. Parsing "05" as month is easier than parsing "May", and arguably more error prone.
 * "Date" ve "Time"... Granularity...
@@ -40,7 +41,7 @@ Note: Tables can also be used as code-books for categories. For example, "E" mig
 
 ## Multi-Value Categorical Attributes
 
-** Multi,Values,In,A,Single,Box **
+**Multi,Values,Merged,With,Commas**
 
 * Store multiple values of a categorical attribute using a simple separator within a single cell. For example, an article may have multiple tags, with the goal of organizing the list of articles in a searchable and indexed format. Or, multiple authors. You may use "+" as a separator. Just be aware that any valid category text with the specific separator might be parsed incorrectly. 
 ** This is counter to database design, which would ask you to ID each tag, ID each record, and have a separate table that encodes relations between tags and records. But, this violates simplicity and compactness. If all you care about is the list of tags per record, store it that way.
@@ -50,6 +51,8 @@ Note: Tables can also be used as code-books for categories. For example, "E" mig
 Note: See keshif:AgreeSet for set-based visualization details.
 
 ## Using Spreadsheets
+
+**Spreadsheet as database**
 
 * Make sure the first header includes the column (attribute) name.
 * First 1-2 rows should be unique identifiers per record, if any.
@@ -74,14 +77,17 @@ If you have JSON files already, keep them that way. You can parse those files ea
 * If you can generate one attribute from another, remove the longer attribute. For example, if each record has an integer id (43), and a url (www.example.com/record/1), remove the URL. You can generate it from the existing column easily (using a simple formula).
 * Ideally, if you want to store such relations, dataset should encode such formulas, and do not store values explicitly.
 
-# Dealing with Scale
+## Scaling up: More record, more attributes, larger files
+
+Visualizing 1k record is trivial, 10k is fine, and with 100k, things may start to slow down, at least on browsers. Also remember that in most web-based browser, all data is transmitted over the web, not a subset of it.
 
 The guidelines below are to deal with files that may be a little too large to be displayed and filtered on a web browser. These are *not* general guidelines.
 
-* Remove large chunks that are not "exploratory".
-Does your data include big chunks of text, descriptions, or maybe even embedded binary images, etc, that result in large files? If so, remove those columns with big chunks, and make these resources available on demand per each record. If you have an image, the image can be retrieved from www.example.com/images/1.png. Or, if you have a text description, you can return it with simple API calls on demand (when the item is visible or more item details are requested.)
+* Remove large chunks that are not "exploratory". Make these resources available on-demand per record.
 
-* Filter to recent time
+Does your data include big chunks of text, descriptions, or maybe even embedded binary images, etc, that result in large files? If so, remove those columns with big chunks, and make these resources available on demand per each record. If you have an image, the image can be retrieved from www.example.com/images/1.png. Or, if you have a text description, you can return it with simple API calls on demand (when the item is visible or more item details are requested.) 
+
+* Filter to recent time.
 
 Is your data collected over time? If so, will focusing on the most recent data records help you with analysis, at least begin understanding the current state of your data? Then, you are lucky, you can sort and filter your data based on the date field.
 
@@ -93,14 +99,13 @@ If an attribute is a categorical variable (string), create a codebook and map lo
 
 This is counter to one of the first guidelines: storing each record individually. However, there are cases where such data can be of millions of items. A good way to bring down the data size is for each row to represent multiple records in the original data. Use this method only when absolutely necessary. Note that, each record can still appear in one row only in this form of aggregation.
 
-# License and attributions
+## Licensing and attributions
 
 * Give proper attributes to your resources.
-
-Read:
-* http://pantonprinciples.org/
-* http://opendefinition.org/
-* http://opendefinition.org/licenses/#Data
+* Read:
+ * http://pantonprinciples.org/
+ * http://opendefinition.org/
+ * http://opendefinition.org/licenses/#Data
 
 ## Other Resources
 
