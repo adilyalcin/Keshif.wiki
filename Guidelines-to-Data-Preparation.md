@@ -8,16 +8,23 @@ So, you are creating your own data, or you found an external data source and it 
 
 ## Tables
 
+** One table. One entity. One record. **
+
 * Each data table should present a single **entity**, such as people, publications, incidents, etc.
 * Each record should have a uniquely identifying id. If not, you cannot create links between records between this table, and other tables if any.
-* Avoid aggregating records of interest. Each record should be of a specific item or observation.
-* Tables can also be used as code-books for categories. For example, "E" might mean expedit, "C" may map to complete, and so on.
+* **Avoid aggregating records**. Each record should be of a specific item or observation.
 
-## Numeric Data 
-* Remove the unit-names from the columns.
+Your data might consist of multiple tables! In keshif, you can create one browser for each major entity, and you can link to data in other tables when creating a summary. Other visualization tools may allow for more flexible join operations between data tables.
 
-  If you list price of cellphones, do not encode price as $755, or the height as 7inches. Keep only the numeric part, and include the unitName as part of the column title, or the "metadata" of the attribute.
+Note: Tables can also be used as code-books for categories. For example, "E" might mean expedit, "C" may map to complete, and so on.
+
+## Numeric Data
+
+** Just the number. No abbreviations. Same scale. **
+
+* Remove the unit-names from the columns. If you list price of cellphones, do not encode price as $755, or the height as 7inches. Keep only the numeric part, and include the unitName as part of the column title, or the "metadata" of the attribute.
 * Make sure all columns are encoded with the same unit. If part of the data is in milligrams and the other part in grams, make sure that all values have the same unit.
+* Do not include abbreviations like "3M" or "3 million". Put down the number using digits, to whatever accuracy you have available. You may store "accuracy" as a metadata per a numerical attribute, although keshif currently doesn't use such metadata.
 
 ## Dates
 * Make sure all representations are consistent. If one columns in "May 2015", do not have columns like "2014", "2015-07", "07-2015", etc. 
@@ -33,8 +40,14 @@ So, you are creating your own data, or you found an external data source and it 
 
 ## Multi-Value Categorical Attributes
 
+** Multi,Values,In,A,Single,Box **
+
 * Store multiple values of a categorical attribute using a simple separator within a single cell. For example, an article may have multiple tags, with the goal of organizing the list of articles in a searchable and indexed format. Or, multiple authors. You may use "+" as a separator. Just be aware that any valid category text with the specific separator might be parsed incorrectly. 
 ** This is counter to database design, which would ask you to ID each tag, ID each record, and have a separate table that encodes relations between tags and records. But, this violates simplicity and compactness. If all you care about is the list of tags per record, store it that way.
+
+* If each value has its own attributes, you'll need to have multiple tables to describe the relations. For example, assume you have a list of employees. Each employee can be a member of multiple organizations. And for each membership, there can be a starting date. If you are to store this information, separate the tables. Visualization will be more tricky.
+
+Note: See keshif:AgreeSet for set-based visualization details.
 
 ## Using Spreadsheets
 
@@ -44,11 +57,13 @@ So, you are creating your own data, or you found an external data source and it 
 
 ## Data File
 
-Google Sheets:
+** Google Sheets **
 Great for small to moderate sizes (a few thousand records, tens of attributes). Make your sheet publicly readable, so that others can view your visualization.
 
-* JSON: If you have JSON files already, nice, keep them that way. 
-* You can parse those files easily in keshif using JavaScript. Ideally, the file should be [{},{}, .... , {}], where each {} is an object with key-value pairs, such as {"id": 10, "name": "Jon", "age": 21, "likes": "data, visualization, biking"}. The keys should ideally appear for all data items (missing key is missing attribute per record). 
+** JSON **
+If you have JSON files already, keep them that way. You can parse those files easily in keshif using JavaScript. 
+* Ideally, the file should be [{},{}, .... , {}], where each {} is an object with key-value pairs, such as {"id": 10, "name": "Jon", "age": 21, "likes": "data, visualization, biking"}. The keys should ideally appear for all data items (missing key will mean missing attribute per record). If you follow this structure, keshif can detect the attributes in the record collection easily.
+* Do not have hierarchical representations. That is, if you have a record block {}, none of the attributes should be another block. Sometimes the reason is semantic grouping. Sometimes, the reason is merging multiple tables. Remember the simple tabular structure, and flatten your JSON files where possible.
 
 ## Missing Values
 
