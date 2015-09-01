@@ -1,6 +1,6 @@
 So, you are creating your own data, or you found an external data source and it seems to be a little messy. Don't worry, and ...
 
-### Keep it:
+### Keep it :
 * Simple.
 * Readable.
 * Small (compact).
