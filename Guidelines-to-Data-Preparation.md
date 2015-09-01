@@ -67,6 +67,7 @@ Great for small to moderate sizes (a few thousand records, tens of attributes). 
 If you have JSON files already, keep them that way. You can parse those files easily in keshif using JavaScript. 
 * Ideally, the file should be [{},{}, .... , {}], where each {} is an object with key-value pairs, such as {"id": 10, "name": "Jon", "age": 21, "likes": "data, visualization, biking"}. The keys should ideally appear for all data items (missing key will mean missing attribute per record). If you follow this structure, keshif can detect the attributes in the record collection easily.
 * Do not have hierarchical representations. That is, if you have a record block {}, none of the attributes should be another block. Sometimes the reason is semantic grouping. Sometimes, the reason is merging multiple tables. Remember the simple tabular structure, and flatten your JSON files where possible.
+* [Socrata's JSON formats](http://dev.socrata.com/docs/formats/json.html) are a good place to start if you want to be extensive.
 
 ## Missing Values
 
