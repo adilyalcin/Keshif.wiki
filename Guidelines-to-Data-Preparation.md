@@ -1,9 +1,8 @@
-# Goals
-
-* Keep it simple.
-* Keep it readable.
-* Keep it small / compact.
-* Keep it consistent.
+# Keep it:
+* Simple.
+* Readable.
+* Small (compact).
+* Consistent.
 
 # Formatting
 
