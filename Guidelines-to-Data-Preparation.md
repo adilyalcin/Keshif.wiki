@@ -18,7 +18,18 @@ So, you are creating your own data, or you found an external data source and it 
 * Be careful about "time zone". Either include time-zone information per column or dataset, or encode values in a standard time-zone.
 * (Incomplete)
 
-# Using Spreadsheets
+## Multi-Value Attributes
+
+* Think of "tags" of an article. An article may have multiple tags, with the goal of organizing the list of articles in a searchable and indexed format.
+* Store such tags with a separator character in a single columns.
+** This is counter to database design, which would ask you to ID each tag, ID each record, and have a separate table that encodes relations between tags and records. But, this violates simplicity and compactness. If all you care about is the list of tags per record, store it that way.
+
+## Tables
+
+# Each data table should present a single **entity**, such as people, publications, incidents, etc.
+# 
+
+## Using Spreadsheets
 
 * Make sure the first header includes the column (attribute) name.
 * First 1-2 rows should be unique identifiers per record, if any.
