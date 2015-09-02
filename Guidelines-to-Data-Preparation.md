@@ -69,11 +69,11 @@ If you have JSON files already, keep them that way. You can parse those files ea
 * Do not have hierarchical representations. That is, if you have a record block {}, none of the attributes should be another block. Sometimes the reason is semantic grouping. Sometimes, the reason is merging multiple tables. Remember the simple tabular structure, and flatten your JSON files where possible.
 * [Socrata's JSON formats](http://dev.socrata.com/docs/formats/json.html) are a good place to start if you want to be extensive.
 
-## Missing Values
+## Be careful with missing values
 
 - If you have to encode missing value, leave the field empty, or if you have to differentiate "meaning" of missing from incomplete, do simple, consistent coding, such as using "NA" to show empty fields.
 
-# Aim for compactness
+## Make it compact
 
 * If you can generate one attribute from another, remove the longer attribute. For example, if each record has an integer id (43), and a url (www.example.com/record/1), remove the URL. You can generate it from the existing column easily (using a simple formula).
 * Ideally, if you want to store such relations, dataset should encode such formulas, and do not store values explicitly.
