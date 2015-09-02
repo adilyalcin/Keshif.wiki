@@ -3,8 +3,8 @@ So, you are creating your own data, or you found a (little messy) external data 
 ### Keep your data :
 * Simple.
 * Readable.
-* Small (compact).
-* Consistent.
+* Compact.
+* Coherent.
 
 ## Tables
 
