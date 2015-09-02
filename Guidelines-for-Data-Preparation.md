@@ -10,9 +10,9 @@ So, you are creating your own data, or you found a (little messy) external data 
 
 **One table shows one entity, record by record.**
 
-* Each data table should present a single **entity**, such as people, publications, incidents, etc.
-* Each record should have a uniquely identifying id. If not, you cannot create links between records between this table, and other tables if any.
-* **Avoid aggregating records**. Each record should be of a specific item or observation.
+* Each data table presents a single **entity**, such as people, publications, incidents, etc.
+* Each record should have a uniquely identifying id, ideally. If not, you cannot create links between records.
+* **Avoid aggregating records**. Each record should describe a specific item or observation.
 
 Your data might consist of multiple tables! In keshif, you can create one browser for each major entity, and you can link to data in other tables when creating a summary. Other visualization tools may allow for more flexible join operations between data tables.
 
