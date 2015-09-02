@@ -21,5 +21,3 @@ Parameter _spill_ holds a primary item, and related data is stored in data prope
 ## lean: define body onLoad event.
 ## jquery: $(document).ready(loadChart);
 ## Google: google.setOnLoadCallback(loadChart);
-
-* You can only add 1 keshif per page for now. Future updates may support multiple instances.
