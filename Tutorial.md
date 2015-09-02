@@ -1,3 +1,5 @@
+**THIS TUTORIAL DOES NOT REFLECT RECENT KESHIF VERSION. THE SUGGESTED WAY TO LEARN ABOUT THE LIBRARY IS TO PICK YOUR DATASET AMONG MANY EXAMPLES, EXPLORE IT IN THE UI, AND CHECK ITS SOURCE CODE.**
+
 Let's create a Keshif interface for a common and interesting dataset: Nobel Prizes.
 
 First, We need to find the data and prepare it for use in Keshif. It is [here in Google Docs](https://docs.google.com/spreadsheet/ccc?key=0Ai6LdDWgaqgNdDNVcXlscjl4RzRZNl9ZSkNJLU1DWVE), with public read access.
