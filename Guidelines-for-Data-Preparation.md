@@ -6,6 +6,8 @@ So, you are creating your own data, or you found a (little messy) external data 
 * Compact.
 * Consistent.
 
+Remember: Good analysis, and good visualization, is only possible with **good data**. Successful data analysis starts with a care on how you measure, collect, store, manage, and prepare your data. The following guidelines can help your data get in better shape for analysis, from the perspective of keshif.
+
 ## Tables
 
 **One table shows one entity, record by record.**
