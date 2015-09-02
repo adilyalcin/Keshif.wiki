@@ -8,7 +8,7 @@ So, you are creating your own data, or you found a (little messy) external data 
 
 ## Tables
 
-**One table. One entity. One record.**
+**One table shows one entity, record by record.**
 
 * Each data table should present a single **entity**, such as people, publications, incidents, etc.
 * Each record should have a uniquely identifying id. If not, you cannot create links between records between this table, and other tables if any.
