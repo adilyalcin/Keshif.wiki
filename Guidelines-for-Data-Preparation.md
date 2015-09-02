@@ -37,9 +37,10 @@ Note: Tables can also be used as code-books for categories. For example, "E" mig
 
 # Categorical Attributes
 
-* You may use standard codes in place of categorical variables, such as [ISO 3166 Country Codes](https://en.wikipedia.org/wiki/ISO_3166)
+* You may use standard codes in place of categorical variables, such as [ISO 3166 Country Codes](https://en.wikipedia.org/wiki/ISO_3166), or in place of county names, you can use [FIPS Codes](http://www.census.gov/geo/reference/codes/cou.html). Both examples also represent some geographical context, but same practice can apply to other data points too.
+* If the values of categories can be further described/identified, such as "authors" in a paper collection may have data related to them (affiliation, gender, location, etc), use the unique identifier for each item to describe the categories of the current table. 
 
-## Multi-Value Categorical Attributes
+## Multi-Valued Categorical Attributes
 
 **Multi,Values,Merged,With,Commas**
 
