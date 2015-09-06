@@ -4,7 +4,7 @@ You can load data to Keshif from :
 * Text File
  * On Google Drive
  * On Dropbox
- * File on your (local/public) webserver
+ * File on your webserver
 
 ### Text File Types
 Keshif can be used with the following data file types:
