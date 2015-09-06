@@ -57,7 +57,7 @@ source: { callback: function(browser){ ... } },
 source: {
   gdocId: '1zmtJuAfh2foJD1Ha4Ppiuisq4Wx5DDUt61zwiCjf500',
   tables: {name:"Companies", id:'Stock'}
-},
+}
 
 // Using locally hosted JSON file, with custom URL for attribution on interface
 source: {
@@ -65,7 +65,7 @@ source: {
   dirPath: "./data/",
   fileType: 'json',
   tables: "chromefeatures"
-},
+}
 
 // Using Google Drive hosted csv file
 source: {
@@ -81,7 +81,7 @@ source: {
   dirPath: 'https://dl.dropboxusercontent.com/u/1951639/',
   fileType: 'json',
   tables: "cnmtl_portfolio"
-},
+}
 ```
 ## Specifying data tables
 
