@@ -77,11 +77,11 @@ source: {
 ```
 ## Specifying data tables
 
-Data tables are described using **tables** key in your **source** object. The **tables** can be a single table description, or an array of multiple descriptions. 
+Data tables are described using **tables** key in your **source** object. The **tables** can be a single table description, or an array of descriptions. 
 
 If you only specify a string as data description, it is used as the **[table name](#name)** parameter.
 
-If an array with multiple descriptions, the first table is expected to hold primary data (shown/filtered on the list). The rest of the tables can be used to look-up / link to information in other tables.
+If an array of descriptions is used, the first table description is expected to hold primary entity (shown/filtered on the list). The rest of the tables can be used to look-up / link to information in other tables.
 
 <a name="name" href="#name">#</a> <b>name</b>
 
