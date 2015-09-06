@@ -10,8 +10,8 @@ You can load data to Keshif from :
 Keshif can be used with the following data file types:
 * CSV / TSV
 * JSON
-* XML (See [Custom Data Loading](#custom-data-loading))
-* + Any file type that you can load and parse in JavaScript
+* XML 
+* Any other file type that you can load and parse in JavaScript. See [Custom Data Loading](#custom-data-loading)
 
 **Hint:** The dataset explorer at the [frontpage](http://www.keshif.me) indexes demos by file type and resource. Filter by *data source* to find example source code on how to apply a specific file loading approach.
 
