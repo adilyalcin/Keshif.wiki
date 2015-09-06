@@ -7,7 +7,7 @@ You can load data to Keshif from :
  * Local file / your webserver
 
 ### Text File Types
-Keshif can be used with the following file types:
+Keshif can be used with the following data file types:
 * CSV / TSV (comma / tab separated values)
 * JSON
 * XML (See Custom Data Loading)
@@ -47,18 +47,15 @@ Set share setting of your document to whoever you want to allow access (read) to
 ## File Loading
 
 Each data table is expected to be in a separate file. 
-The full file path & names are generated using dirPath+sheetName+"."+fileType.
+The full file url is generated using dirPath + table name + "." + fileType.
 
 <a name="dirPath" href="#dirPath">#</a> <b>dirPath</b>
 
 **String** - Name of the directory which stores the sheet files.
 
-
 <a name="fileType" href="#fileType">#</a> <b>fileType</b>
 
-**String** - File extension/type.
-
-Currently supported data types are 'csv' (comma separated file), 'tsv' (tab separated file), and 'json'.
+**String** - File extension/type. Currently supported data types are 'csv' (comma separated file), 'tsv' (tab separated file), and 'json'.
 
 ### Loading CSV / TSV files
 
@@ -82,37 +79,22 @@ If you want to use automated JSON loading, the source file should be an array at
 
 Data source description object is composed of main source parameters (google doc,text file or memory), and an array of data sheet descriptions.
 
-h3. Sheet Parameters
+## Specifying data tables
 
+Data tables are described using **tables** key in your **source** object. 
 
-#### sdsd
+**tables** can be a single table description, or an array of multiple descriptions.
 
-Sheets are described as an array under *tables* property. First sheet is always expected to hold primary data (shown/filtered on the list). Following parameters are supported:
+If an array with multiple descriptions, the first table is expected to hold primary data (shown/filtered on the list). The rest of the tables can be used to look-up / link to information in other tables.
 
-+Default+: Goggle Spreadsheets only - If no sheet info is provided, we load first sheet (with id=0) into the table called "Sheet_0".
+<a name="name" href="#name">#</a> <b>name</b>
 
-- +name+ := 
-*String* sheet name. If using google spreadhseet, it is the sheet name shown on bottom. If using text files, it is the file name without extension.
-=:
+**String** - Table name. If using Google Sheet, it is the sheet name shown on bottom. If using text files, it is the file name without extension.
 
-- +data+ := 
-*2D array* which includes your data table *for loading data from memory*. The first row includes column header names. Structure is similar to a csv file, but with a 2D javascript array format. =:
+<a name="id" href="#id">#</a> <b>id</b>
 
-- +id+ := 
-*String* column name that holds the unique id for each row in the data tables. If you don't want to/cannot update spreadsheet to the default column name, insert the column header name here. 
-+Default+: @id@
-=:
+**String** - The column name that holds the unique id for each record in the table. Default is 'id'. If your table has a unique descriptor under a different column name, specify the column name here.
 
-- +tableName+ := 
-*String* table name which the data sheet is loaded to. If you need to use the same data table for multiple charts (for example, have two filters based on teams (baseball dataset)), you need to specify the same source twice using different tableName's. You should then link catTableName of charts with this custom tableNames. 
-+Default+: The same as name parameter for sheet. 
-=:
+<a name="query" href="#query">#</a> <b>query</b>
 
-- +query+ := 
-*String* query (_Google Spreadheet only_) as documented on "this page":https://developers.google.com/chart/interactive/docs/querylanguage. 
-+Example+: "select A,B,D". =:
-
-- +range+ :=
-_string - Optional, Google Spreadheet only_
-You can get a subset of the dataset using this parameter. Example: "A1:S100"
-The range (including header row) that you want to retrieve from the data sheet. =:
+**String** Query. Google Sheet only, as documented on [Google Sheet query language](https://developers.google.com/chart/interactive/docs/querylanguage). Example: "select A,B,D".
