@@ -4,10 +4,6 @@ The interactive demo list is [here](http://www.keshif.me).
 
 [![Demo](https://github.com/adilyalcin/Keshif/blob/master/demo/demo_img/demo.png)](http://keshif.me)
 
-### Tutorial
-
-Tutorial is [here](Tutorial). 
-
 ### API Documentation
 
 * [Main Parameters](./Docs-:-Main-Parameters)
@@ -15,3 +11,4 @@ Tutorial is [here](Tutorial).
 * [Facet Parameters](./Docs-:-Facet-Parameters)
 * [List Parameters](./Docs-:-List-Parameters)
 * [Notes](./Docs-:-Notes)
+* [Loading Data](./Docs-:-Loading-Data)
