@@ -41,6 +41,10 @@ If you are using a Google Sheet as data source, include the following script in 
 
 **String** - ID of your google document.
 
+<a name="query" href="#query">#</a> <b>query</b>
+
+**String** - Google Sheet Query, as documented on [Google Sheet query language](https://developers.google.com/chart/interactive/docs/querylanguage). Example: "select A,B,D".
+
 ***Access control:***
 Set share setting of your document to whoever you want to allow access (read) to your data on the webpage. You can make your spreadsheet public, or you can only share it with a specific group of people.
 
@@ -48,8 +52,8 @@ Set share setting of your document to whoever you want to allow access (read) to
 
 ## File Loading
 
-Each data table is expected to be in a separate file. 
-The full file url is generated using dirPath + table name + "." + fileType.
+Each data table must be in a separate file.
+The file url for each table is generated using dirPath + table name + "." + fileType.
 
 <a name="dirPath" href="#dirPath">#</a> <b>dirPath</b>
 
@@ -72,7 +76,6 @@ PapaParse is included under keshif/js/ directory.
 ### Loading JSON files
 
 If you want to use automated JSON loading, the source file should be an array at the top level, with a list of objects, each describing a record in your database. For example:
-
 ```javascript
 [ {name:'Joe', age:23} , {name:'Mary', age:25} , {name:'Nick', age:27} , (...) ]
 ```
@@ -104,7 +107,3 @@ If an array with multiple descriptions, the first table is expected to hold prim
 <a name="id" href="#id">#</a> <b>id</b>
 
 **String** - The column name that holds the unique id for each record in the table. Default is 'id'. If your table has a unique descriptor under a different column name, specify the column name here.
-
-<a name="query" href="#query">#</a> <b>query</b>
-
-**String** - Google Sheet Query, as documented on [Google Sheet query language](https://developers.google.com/chart/interactive/docs/querylanguage). Example: "select A,B,D".
