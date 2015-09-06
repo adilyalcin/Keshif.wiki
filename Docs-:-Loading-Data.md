@@ -28,6 +28,22 @@ To load data to keshif, you can
 
 Each browser specification object must have a "source" key, which describes the browser data.
 
+## Specifying data tables
+
+Data tables are described using **tables** key in your **source** object. The **tables** can be a single table description, or an array of multiple descriptions. 
+
+If you only specify a string as data description, it is used as the **[table name](#name)** parameter.
+
+If an array with multiple descriptions, the first table is expected to hold primary data (shown/filtered on the list). The rest of the tables can be used to look-up / link to information in other tables.
+
+<a name="name" href="#name">#</a> <b>name</b>
+
+**String** - Table name. If using Google Sheet, it is the sheet name shown on bottom. If using text files, it is the file name without extension.
+
+<a name="id" href="#id">#</a> <b>id</b>
+
+**String** - The column name that holds the unique id for each record in the table. Default is 'id'. If your table has a unique descriptor under a different column name, specify the column name here.
+
 ## Using Google Sheet
 
 If you are using a Google Sheet as data source, include the following script in your html page:
@@ -91,19 +107,3 @@ To define your own function to load/parse your own data, use *callback* key.
 You can use ajax to load data files, and parse them to keshif tables.
 
 Through this function, you can load custom JSON / XML files. For examples, please see existing demos.
-
-## Specifying data tables
-
-Data tables are described using **tables** key in your **source** object. The **tables** can be a single table description, or an array of multiple descriptions. 
-
-If you only specify a string as data description, it is used as the **[table name](#name)** parameter.
-
-If an array with multiple descriptions, the first table is expected to hold primary data (shown/filtered on the list). The rest of the tables can be used to look-up / link to information in other tables.
-
-<a name="name" href="#name">#</a> <b>name</b>
-
-**String** - Table name. If using Google Sheet, it is the sheet name shown on bottom. If using text files, it is the file name without extension.
-
-<a name="id" href="#id">#</a> <b>id</b>
-
-**String** - The column name that holds the unique id for each record in the table. Default is 'id'. If your table has a unique descriptor under a different column name, specify the column name here.
