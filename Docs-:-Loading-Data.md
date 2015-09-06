@@ -30,10 +30,12 @@ Each browser specification object must have a "source" key, which describes the 
 
 ## Using Google Sheet
 
-Include the following script in your html page:
+If you are using a Google Sheet as data source, include the following script in your html page:
 ```html
 <script type="text/javascript" src="http://www.google.com/jsapi"></script>
 ```
+
+**API Parameters:**
 
 <a name="gdocId" href="#gdocId">#</a> <b>gdocId</b>
 
