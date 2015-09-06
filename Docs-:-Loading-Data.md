@@ -107,4 +107,4 @@ If an array with multiple descriptions, the first table is expected to hold prim
 
 <a name="query" href="#query">#</a> <b>query</b>
 
-**String** Query. Google Sheet only, as documented on [Google Sheet query language](https://developers.google.com/chart/interactive/docs/querylanguage). Example: "select A,B,D".
+**String** - Google Sheet Query, as documented on [Google Sheet query language](https://developers.google.com/chart/interactive/docs/querylanguage). Example: "select A,B,D".
