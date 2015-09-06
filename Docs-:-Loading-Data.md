@@ -28,6 +28,53 @@ To load data to keshif, you can
 
 Each browser specification object must have a "source" key, which describes the browser data.
 
+### Examples
+
+```javascript
+// Using Google Sheets, single table (sheet)
+source: {
+  gdocId: '0Ai6LdDWgaqgNdFlZRk83NmpDLVc2cllCRjhpdkNYOWc',
+  tables: "Demos"
+}
+
+// Using Google Sheets, single table (sheet), with a custom link URL for the UI
+source: {
+  url: "http://www.bloomberg.com/infographics/2014-08-21/top-data-breaches.html",
+  gdocId: '14vd0RHPy-JyetjppxJ4R5UywaeszV0HR599MX91KkjI',
+  tables: "Breaches"
+}
+
+// Using Google Sheets, multiple tables, focusing on Publications
+source: {
+  gdocId: '0Ai6LdDWgaqgNdEp1aHBzSTg0T0RJVURqWVNGOGNkNXc',
+  sheets: [ "Publications", "Venues", "Authors", "Keywords", "VenueTypes", "AuthorTypes" ]
+}
+
+// Using custom callback
+source: { callback: function(browser){ ... } },
+
+// Using Google Sheets, table with customized id column
+source: {
+  gdocId: '1zmtJuAfh2foJD1Ha4Ppiuisq4Wx5DDUt61zwiCjf500',
+  tables: {name:"Companies", id:'Stock'}
+},
+
+// Using Google Drive hosted csv file
+source: {
+  url: 'http://www.consumerfinance.gov/complaintdatabase',
+  dirPath: 'https://ca480fa8cd553f048c65766cc0d0f07f93f6fe2f.googledrive.com/host/0By6LdDWgaqgNfmpDajZMdHMtU3FWTEkzZW9LTndWdFg0Qk9MNzd0ZW9mcjA4aUJlV0p1Zk0/',
+  fileType: 'csv',
+  tables: "Consumer_Complaints_2015"
+}
+
+// Using Dropbox hosted json file
+source: {
+  url: "http://ccnmtl.columbia.edu/portfolio/exhibit_view.html",
+  dirPath: 'https://dl.dropboxusercontent.com/u/1951639/',
+  fileType: 'json',
+  tables: "cnmtl_portfolio"
+},
+```
 ## Specifying data tables
 
 Data tables are described using **tables** key in your **source** object. The **tables** can be a single table description, or an array of multiple descriptions. 
@@ -95,6 +142,14 @@ If you want to use automated JSON loading, the source file should be an array at
 ```javascript
 [ {name:'Joe', age:23} , {name:'Mary', age:25} , {name:'Nick', age:27} , (...) ]
 ```
+
+### Loading files from the cloud (Google Drive / Dropbox)
+
+Loading file from the cloud just requires setting the dirPath parameter correctly to point to the URL that's made available by the cloud file service.
+
+For Google Drive, ... (more info)...
+
+For Dropbox, you need to copy your Public folder URL. [See here for more info](https://www.dropbox.com/en/help/16).
 
 ## Custom Data Loading
 
