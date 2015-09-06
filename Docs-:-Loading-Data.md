@@ -77,7 +77,9 @@ source: {
 ```
 ## Specifying data tables
 
-Data tables are described using **tables** key in your **source** object. The **tables** can be a single table description, or an array of descriptions. 
+Data tables are described using **tables** key in your **source** object. The **tables** can be a single table description, or an array of descriptions.
+
+**Note:** Earlier, the key name was *sheets* instead of *tables*. Both keys are currently supported to describe the table data, however, in future, *sheets* key support may be removed.
 
 If you only specify a string as data description, it is used as the **[table name](#name)** parameter.
 
