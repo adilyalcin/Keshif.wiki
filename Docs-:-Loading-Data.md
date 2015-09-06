@@ -79,7 +79,15 @@ If you want to use automated JSON loading, the source file should be an array at
 
 ## Custom Data Loading
 
-Data source description object is composed of main source parameters (google doc,text file or memory), and an array of data sheet descriptions.
+To define your own function to load/parse your own data, use *callback* key.
+
+<a name="callback" href="#callback">#</a> <b>callback</b>
+
+**Function** - Callback function for data source. The first parameter is a pointer to browser object.
+
+You can use ajax to load data files, and parse them to keshif tables.
+
+Through this function, you can load custom JSON / XML files. For examples, please see existing demos.
 
 ## Specifying data tables
 
