@@ -59,6 +59,14 @@ source: {
   tables: {name:"Companies", id:'Stock'}
 },
 
+// Using locally hosted JSON file, with custom URL for attribution on interface
+source: {
+  url: "http://www.chromestatus.com/features",
+  dirPath: "./data/",
+  fileType: 'json',
+  tables: "chromefeatures"
+},
+
 // Using Google Drive hosted csv file
 source: {
   url: 'http://www.consumerfinance.gov/complaintdatabase',
