@@ -53,7 +53,7 @@ The full file url is generated using dirPath + table name + "." + fileType.
 
 <a name="dirPath" href="#dirPath">#</a> <b>dirPath</b>
 
-**String** - Name of the directory which stores the sheet files.
+**String** - The directory path which stores the sheet files.
 
 <a name="fileType" href="#fileType">#</a> <b>fileType</b>
 
@@ -85,7 +85,7 @@ Data source description object is composed of main source parameters (google doc
 
 Data tables are described using **tables** key in your **source** object. The **tables** can be a single table description, or an array of multiple descriptions. 
 
-If you only specify a string as data description, it is used as the **[#name](nam)e** parameter.
+If you only specify a string as data description, it is used as the **[#name](name)** parameter.
 
 If an array with multiple descriptions, the first table is expected to hold primary data (shown/filtered on the list). The rest of the tables can be used to look-up / link to information in other tables.
 
