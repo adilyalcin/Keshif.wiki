@@ -111,6 +111,19 @@ This is counter to one of the first guidelines: storing each record individually
  * http://opendefinition.org/
  * http://opendefinition.org/licenses/#Data
 
+## Sample Datasets
+
+Below are some sample datasets that mostly follow these guidelines. These datasets may have some formatting issues too. They are not tailored for absolute conformance. However, their structure allows for effective visual analytics, and they are easy to read. They are chosen from the keshif datasets at Google Sheets for convenience.
+
+* [Fastest Growing Companies](https://docs.google.com/spreadsheets/d/1UEMgcSJiiPRWZKuV4_oYuLU1XcMkhwzTu2977E7au2A)
+* [Mass Shootings in the U.S.](https://docs.google.com/spreadsheets/d/1yvkEwRmxHH_1fjIMGQQd2Tq2ygA0CaTmAKi3muToXBw)
+* [Olympic Medals](https://docs.google.com/spreadsheets/d/14pTPhd44ic_ppJhBEsk0o1-5bVh0l1RAT5tYf17X7-8)
+* [USDA Food Safety Awards](https://docs.google.com/spreadsheets/d/1XLyXuVv6-zM6yMWcDnhiTHimyC1sYtmfLM6JOjOB5vY/edit#gid=1357460392)
+* [Mushrooms](https://docs.google.com/spreadsheets/d/1G_itMKOz-mxZNZNT_71JaCBghX9RbudADiFz4X1pc7I)
+* [Film Set Accidents](https://docs.google.com/spreadsheets/d/1ooCfrHUY0stGmrMK84Dh3RkgXBkmKCMU5tIB7VNRpss)
+* [FDA Inspection Citations](https://docs.google.com/spreadsheets/d/1BCg4eJqksUL2IDeo5xyWPX0heH3QRzDMcxmxoO67Q5Y)
+* [U.S. Presidents](https://docs.google.com/spreadsheets/d/1jgAyJGyDeoEplfeEJOW7xvEledi25iAR0hf7NFMwFWk)
+
 ## Other Resources
 
 * http://www.clean-sheet.org/
