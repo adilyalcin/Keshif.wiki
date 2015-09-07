@@ -99,7 +99,7 @@ Is your data collected over time? If so, will focusing on the most recent data r
 
 If an attribute is a categorical variable (string), create a codebook and map long strings to 1-2 letter codes. For example, "Architectural Planning" can be "AP". You can convert these codes to their original text form while visualizing/exploring the data.
 
-* Aggregate by sum
+* Aggregate records, and store the number of records per aggregation.
 
 This is counter to one of the first guidelines: storing each record individually. However, there are cases where such data can be of millions of items. A good way to bring down the data size is for each row to represent multiple records in the original data. Use this method only when absolutely necessary. Note that, each record can still appear in one row only in this form of aggregation.
 
