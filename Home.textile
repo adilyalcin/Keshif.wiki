@@ -22,8 +22,9 @@ browser = new kshf.Browser({
     displayType: 'grid',
     textSearch: "Name",
     recordView: function(){ 
-      return "<a href='http://www.whitehouse.gov/about/presidents/"+this.Link+"' target='_blank'>"+
-         "<img src='"+this.Image+"'></a>";
+      return "<a href='http://www.whitehouse.gov/about/presidents/"
+         +this.Link+"' target='_blank'>"
+         +"<img src='"+this.Image+"'></a>";
     }
   }
 });
