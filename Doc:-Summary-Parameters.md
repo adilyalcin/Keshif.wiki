@@ -5,7 +5,7 @@ Core parameters can be used anywhere a **summary** is referenced.
 ### title 
 *string*
 Reference the summary with the title.
-Use:
+
 * Shown in summary header, attribute list, result sorting, etc.
 * Summaries can be indexed by name using (kshf.Browser).summaries_by_name[name]
 
@@ -23,10 +23,10 @@ Use:
 ## layout (panel)
 *"left" or "right" or "middle" or "bottom"*
 
-## collapsed:
+## collapsed
 *true or false*
 
-# Categorical Parameters
+# Categorical Summary Parameters
 
 ### catTableName
 *string
@@ -46,7 +46,7 @@ Use:
 ### minAggrValue
 *integer
 
-# Interval Parameters
+# Interval Summary Parameters
 
 ### intervalScale
 *"linear" or "log"*
@@ -71,11 +71,11 @@ Use:
 
 ### unitName
 *string*
-Note: Not effective if the summary is a time component.
+Note: Not effective if the summary is based on time.
 
 ### label
 *function*
 
 
 Notes:
-* The API is case-dependant, specifying Title and TITLE does not work as specifying title.
+* The API is case-dependant, i.e. title-Title-TITLE are different, and only 'title' is correct.
