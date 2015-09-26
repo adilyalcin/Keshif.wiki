@@ -2,34 +2,28 @@ h2. Sample Code
 
 Keshif only has one main function: kshf.init, and all the configuration is done by modifying the parameters passed to this function.
 ```javascript
-kshf.init({
-  domID : "#chart_div4",
-  categoryTextWidth:186,
-  source : {
-    gdocId : '0Ai6LdDWgaqgNdFhuMXh0V1E2Wk5tU19JaDltUWVMVnc',
-    sheets : [ {name:"Posts"} ]
+browser = new kshf.Browser({
+  domID: "#chart_div",
+  source: {
+    gdocId: '0Ai6LdDWgaqgNdG1WX29BanYzRHU4VHpDUTNPX3JLaUE',
+    tables: "Presidents"
   },
-  loadedCb: function(){
-    postCols = kshf.dt_ColNames.Posts;
-    kshf.cellToArray(kshf.dt.Posts, [postCols.categories], ",", false);
-  },
-  facets: [ // 2 facets
-    { facetTitle: "Category",
-      timeTitle: "Date" // converts the facet to timeline
-    },{
-      facetTitle: "Author"
-    }
+  summaries: [
+    { title: "Party" },
+    { title: "State of Birth" },
+    { title: "Occupation" },
+    { title: "College", layout: 'right' },
+    { title: "Religion", layout: 'right' },
+    { title: "Notes", layout: 'right' },
+    { title: "Age at inaguration", layout: 'right' },
+    { title: "Term Start", layout: 'bottom' }
   ],
-  itemDisplay:{
-    sortColWidth: 55,
-    columns : [{
-      name: 'Date',
-      value: function(d){ return d.data[postCols.date].getUTCFullYear(); }
-    }],
-    textSearch : 'Title',
-    contentFunc : function(d) { 
-      // return an html string which you can generate from the data parameter, d
-      return d.data.Name; // We are using the "Name" data of the object.
+  itemDisplay: {
+    displayType: 'grid',
+    textSearch: "Name",
+    recordView: function(){ 
+      return "<a href='http://www.whitehouse.gov/about/presidents/"+this.Link+"' target='_blank'>"+
+         "<img src='"+this.Image+"'></a>";
     }
   }
 });
