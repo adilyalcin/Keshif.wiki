@@ -1,6 +1,6 @@
-# Core Parameters
+# Basic Summary Parameters
 
-Core parameters can be used anywhere a **summary** is referenced.
+Basic parameters can be used anywhere a **summary** is referenced.
 
 ### title 
 *string*
