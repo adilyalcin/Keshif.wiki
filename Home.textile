@@ -1,6 +1,6 @@
 h2. Sample Code
 
-Keshif only has one main function: kshf.init, and all the configuration is done by modifying the parameters passed to this function.
+Keshif only has one main function: its constructor with a few configuration parameters that describe the data source, the summaries, and the record display.
 ```javascript
 browser = new kshf.Browser({
   domID: "#chart_div",
@@ -31,8 +31,8 @@ browser = new kshf.Browser({
 
 h2. Demos
 
-Enjoy our "interactive demo list at the project homepage!":http://www.keshif.me
+Enjoy the "interactive demo list at the project homepage!":http://www.keshif.me
 
-Demo list is also marked by code simplicity. You can focus on the simple pieces first and then increase complexity as you want to enable more features.
+Demos are also coded by simplicity of source code. You can review on the simple demos first and then increase complexity as you want to enable more features and see different ways to expand keshif.
 
 !https://github.com/adilyalcin/Keshif/blob/master/demo/demo_img/demo.png(The demo demo)!
