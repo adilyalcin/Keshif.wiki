@@ -101,7 +101,7 @@ If an array of descriptions is used, the first table description is expected to 
 
 **String** - The column name that holds the unique id for each record in the table. Default is 'id'. If your table has a unique descriptor under a different column name, specify the column name here.
 
-## Using Google Sheet
+## Using Google Sheets
 
 If you are using a Google Sheet as data source, include the following script in your html page:
 ```html
