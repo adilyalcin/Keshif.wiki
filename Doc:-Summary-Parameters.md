@@ -32,7 +32,7 @@ These parameters define where/how the summaries are displayed.
 _Default_: Left
 
 ### collapsed
-`true OR false` Whether the summary in the browser is collapsed (shown only by header) or not.
+`true OR false` Whether the summary in the browser is collapsed (shown only by header) or not. If set to true, the facet will be shown as collapsed (title only).
 
 _Default_: False
 
