@@ -2,43 +2,43 @@
 
 Basic parameters can be used anywhere a summary is defined or referenced.
 
-### title 
+### <a name="dirPath" href="#title">#</a> title 
 `string` The summary title shown in summary header, attribute list, result sorting, etc. If the records have an attribute with the same name, then that value is used to create the summary. If not, the "value" parameter also needs to be specified. 
 
 _Note_: Summaries can be indexed by name using (kshf.Browser).summaries_by_name[name]
 
 _Default_: None
 
-### value
+### <a name="dirPath" href="#value">#</a> value
 `string OR function` TODO
 
-### description
+### <a name="dirPath" href="#description">#</a> description
 `string` The description of what the summary presents, shown in the browser interface on the summary header by the info button.
 
 _Default_: None
 
 _Example_: `{title: "Carat", description: "Weight of the diamond"}`
 
-### type
+### <a name="dirPath" href="#type">#</a> type
 `"categorical" OR "interval"` This value is detected automatically depending on the retrieved record value for this summary, or whether type-specific attributes are set. There may be some cases where a conversion is necessary.
 
 # Display Parameters
 
 These parameters define where/how the summaries are displayed.
 
-### layout (panel)
+### <a name="dirPath" href="#layout">#</a> layout
 `"left" OR "right" OR "middle" OR "bottom"` The side of the browser you'd like this summary to appear. The order of summary within a panel depends on its specification order in the browser summary configuration.
 
 _Default_: Left
 
-### collapsed
+### <a name="dirPath" href="#collapsed">#</a> collapsed
 `true OR false` Whether the summary in the browser is collapsed (shown only by header) or not. If set to true, the facet will be shown as collapsed (title only).
 
 _Default_: False
 
 # Categorical Summary Parameters
 
-### catTableName
+### <a name="dirPath" href="#catTableName">#</a> catTableName
 `string` If defined, the retrieved value per record for this summary is used as look-up index in the catTableName table.
 
 _Default_: None
