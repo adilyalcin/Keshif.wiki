@@ -1,4 +1,4 @@
-# Basic Summary Parameters
+## Basic Summary Parameters
 
 Basic parameters can be used anywhere a summary is defined or referenced.
 
@@ -22,7 +22,7 @@ _Example_: `{title: "Carat", description: "Weight of the diamond"}`
 ### <a name="dirPath" href="#-type">#</a> type
 `"categorical" OR "interval"` This value is detected automatically depending on the retrieved record value for this summary, or whether type-specific attributes are set. There may be some cases where a conversion is necessary.
 
-# Display Parameters
+## Display Parameters
 
 These parameters define where/how the summaries are displayed.
 
@@ -65,7 +65,7 @@ _Default_: None
 ###<a name="dirPath" href="#-minAggrValue">#</a>  minAggrValue
 `integer` If set, the categorical values are filtered by the aggregate value. Default is one (categories with at least one record are shown).
 
-# Interval Summary Parameters
+## Interval Summary Parameters
 
 ### intervalScale
 `"linear" OR "log"`
