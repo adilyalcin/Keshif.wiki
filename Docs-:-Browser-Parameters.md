@@ -7,13 +7,13 @@
 ### <a name="dirPath" href="#-summaries">#</a> summaries 
 `Array` of summary descriptions. Facets are inserted in the order specified top to bottom. See [Docs-Summary Parameters](./Docs:-Summary-Parameters).
 
-### <a name="dirPath" href="#-itemName">#</a> itemName 
-`String` Name of the primary item of your dataset. 
-
-_Default_: The first table name in data source. 
-
 ### <a name="dirPath" href="#-itemDisplay">#</a> itemDisplay 
 `object - optional` describing list display settings. See [Docs-List Parameters](./Docs-:-List-Parameters)
+
+### <a name="dirPath" href="#-itemName">#</a> itemName 
+`string - optional` Name of the primary item of your dataset. 
+
+_Default_: The first table name in data source. 
 
 ### <a name="dirPath" href="#-categoryTextWidth">#</a> categoryTextWidth 
 `intege - optionalr` width (in pixels) for left facet panel category label text. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make your labels shorter too.
