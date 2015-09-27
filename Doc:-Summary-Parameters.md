@@ -12,15 +12,17 @@ Basic parameters can be used anywhere a **summary** is referenced.
 `string` The description of what the summary presents, shown in the browser interface on the summary header by the info button.
 
 ### type
-`"categorical" OR "interval"` This value is detected automatically depending on the retrieved record value for this summary. There may be some cases where a conversion is necessary.
+`"categorical" OR "interval"` This value is detected automatically depending on the retrieved record value for this summary, or whether type-specific attributes are set. There may be some cases where a conversion is necessary.
 
-## Display Parameters
+# Display Parameters
 
-## layout (panel)
+These parameters define where/how the summaries are displayed.
+
+### layout (panel)
 `"left" OR "right" OR "middle" OR "bottom"`
 
-## collapsed
-`true or false` Whether the summary in the browser is collapsed (shown only by header) or not.
+### collapsed
+`true OR false` Whether the summary in the browser is collapsed (shown only by header) or not.
 
 # Categorical Summary Parameters
 
