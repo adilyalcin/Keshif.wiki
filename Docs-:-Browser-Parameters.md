@@ -16,7 +16,7 @@
 _Default_: The first table name in data source. 
 
 ### <a name="dirPath" href="#-categoryTextWidth">#</a> categoryTextWidth 
-`intege - optionalr` width (in pixels) for left facet panel category label text. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make your labels shorter too.
+`integer - optional` width (in pixels) for left facet panel category label text. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make your labels shorter too.
 
 _Default_: 107 (pixels)
 
