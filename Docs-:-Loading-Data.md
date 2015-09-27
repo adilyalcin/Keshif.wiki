@@ -22,7 +22,7 @@ Keshif can be used with the following data file types:
 To load data to keshif, you can 
 
 1.  Use the API to create a keshif browser, or 
-2.  Use the experimental [browser authoring webpage](http://www.keshif.me/demo/YourData).
+2.  Use the experimental [browser authoring page](http://www.keshif.me/demo/YourData).
 
 # Using the API
 
