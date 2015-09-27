@@ -26,7 +26,7 @@ To load data to keshif, you can
 
 # Using the API
 
-Each browser specification object must have a "source" key, which describes the browser data.
+Each browser specification object must have a "source" key that describes the data for the keshif browser.
 
 ### Examples
 
