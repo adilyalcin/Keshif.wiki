@@ -1,15 +1,23 @@
 # Basic Summary Parameters
 
-Basic parameters can be used anywhere a **summary** is referenced.
+Basic parameters can be used anywhere a summary is defined or referenced.
 
 ### title 
-`string` The summary title shown in summary header, attribute list, result sorting, etc. Summaries can be indexed by name using (kshf.Browser).summaries_by_name[name]
+`string` The summary title shown in summary header, attribute list, result sorting, etc. If the records have an attribute with the same name, then that value is used to create the summary. If not, the "value" parameter also needs to be specified. 
+
+_Note_: Summaries can be indexed by name using (kshf.Browser).summaries_by_name[name]
+
+_Default_: None
 
 ### value
 `string OR function` TODO
 
 ### description
 `string` The description of what the summary presents, shown in the browser interface on the summary header by the info button.
+
+_Default_: None
+
+_Example_: `{title: "Carat", description: "Weight of the diamond"}`
 
 ### type
 `"categorical" OR "interval"` This value is detected automatically depending on the retrieved record value for this summary, or whether type-specific attributes are set. There may be some cases where a conversion is necessary.
@@ -19,24 +27,40 @@ Basic parameters can be used anywhere a **summary** is referenced.
 These parameters define where/how the summaries are displayed.
 
 ### layout (panel)
-`"left" OR "right" OR "middle" OR "bottom"`
+`"left" OR "right" OR "middle" OR "bottom"` The side of the browser you'd like this summary to appear. The order of summary within a panel depends on its specification order in the browser summary configuration.
+
+_Default_: Left
 
 ### collapsed
 `true OR false` Whether the summary in the browser is collapsed (shown only by header) or not.
 
+_Default_: False
+
 # Categorical Summary Parameters
 
 ### catTableName
-`string` If defined, the retrieved value per record for this summary is used as look-up index in the catTableName.
+`string` If defined, the retrieved value per record for this summary is used as look-up index in the catTableName table.
+
+_Default_: None
 
 ### catLabel
-`string OR function` 
+`string OR function` If you have a separate sheet that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data. By default, the categorical value (label) is available as `this.id` ("id").
+
+_Default_: "id"
+
+_Example_: `{ title: "Road Surface Condition", catTableName: "RoadSurface", catLabel: "name"}` This summary retrieves record attributes called "Road Surface Condition", looks-up in a table called "RoadSurface", and returns the "name" attribute in this lookup table to display the value on the browser.
+
+_Example_: `... catLabel: function(){ return getMonthNameFromNumber(this.id); } ... ` This function gets a numeric value (a month index), and uses a lookup function to return the string representation of the month.
 
 ### catTooltip
-`string OR function`
+`string OR function` The tooltip is shown on mouse-over on the categorical value. You can use this function to define the text shown as tooltip. Similar to catLabel parameter.
+
+_Default_: None
 
 ### catSortBy
-`custom`
+`custom` TODO
+
+_Default_: None
 
 ### minAggrValue
 `integer` If set, the categorical values are filtered by the aggregate value. Default is one (categories with at least one record are shown).
@@ -50,15 +74,18 @@ Notes: "step" and "time" scales are auto-applied based on data content, should n
 
 ### unitName
 `string`
-  Notes: Not effective for time-type
+
+_Default_: None
+
+_Note_: Not effective for time-type
 
 ### optimumTickWidth
 `integer`
-  Default: 50 (pixels)
+
+_Default_: 50 (pixels)
 
 ### showPercentile
-`true OR false`
-  Note: Experimental
+`true OR false` TODO
 
 # Record Sorting Parameters
 
@@ -71,6 +98,14 @@ Note: Not effective if the summary is based on time.
 
 ### label
 `function`
+
+# Record View Parameters
+
+### autoExpandMore
+
+_Default_: True
+
+###
 
 Notes:
 * The API is case-dependant, i.e. title-Title-TITLE are different, and only 'title' is correct.
