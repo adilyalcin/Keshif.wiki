@@ -13,18 +13,18 @@
 _Default_: The first table name in data source. 
 
 ### <a name="dirPath" href="#-itemDisplay">#</a> itemDisplay 
-`object` describing list display settings. See [Docs-List Parameters](./Docs-:-List-Parameters)
+`object - optional` describing list display settings. See [Docs-List Parameters](./Docs-:-List-Parameters)
 
 ### <a name="dirPath" href="#-categoryTextWidth">#</a> categoryTextWidth 
-`integer` width (in pixels) for left facet panel category label text. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make your labels shorter too.
+`intege - optionalr` width (in pixels) for left facet panel category label text. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make your labels shorter too.
 
 _Default_: 107 (pixels)
 
 ### <a name="dirPath" href="#-barChartWidth">#</a> barChartWidth 
-`integer` Width (in pixels) for left facet panel bar chart size. Setting it to zero will remove bar charts.
+`integer - optional` Width (in pixels) for left facet panel bar chart size. Setting it to zero will remove bar charts.
 
 ### <a name="dirPath" href="#-loadedCb">#</a> loadedCb 
-`function` Called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here.
+`function - optional` Called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here.
 
 ### <a name="dirPath" href="#-readyCb">#</a> readyCb 
-`function` Called after all data sources are loaded and after charts & lists are created.
+`function - optional` Called after all data sources are loaded and after charts & lists are created.
