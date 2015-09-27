@@ -2,7 +2,7 @@
 
 Basic parameters can be used anywhere a summary is defined or referenced.
 
-### <a name="dirPath" href="#title">#</a> title 
+### <a name="dirPath" href="#title">#</a>title 
 `string` The summary title shown in summary header, attribute list, result sorting, etc. If the records have an attribute with the same name, then that value is used to create the summary. If not, the "value" parameter also needs to be specified. 
 
 _Note_: Summaries can be indexed by name using (kshf.Browser).summaries_by_name[name]
