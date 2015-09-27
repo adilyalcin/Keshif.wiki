@@ -92,6 +92,8 @@ _Default_: 50 (pixels)
 ### inverse
 `true or false`
 
+_Default_: False
+
 ### unitName
 `string`
 Note: Not effective if the summary is based on time.
