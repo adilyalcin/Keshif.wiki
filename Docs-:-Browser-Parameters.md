@@ -13,7 +13,7 @@
 _Default_: The first table name in data source. 
 
 ### <a name="dirPath" href="#-itemDisplay">#</a> itemDisplay 
-`object` describing list display settings. See [Docs-List Parameters]:(./Docs-:-List-Parameters)
+`object` describing list display settings. See [Docs-List Parameters](./Docs-:-List-Parameters)
 
 ### <a name="dirPath" href="#-categoryTextWidth">#</a> categoryTextWidth 
 `integer` width (in pixels) for left facet panel category label text. Make it wide enough so that all your labels are visible. You can <a href="#catLabelText">define</a> abbreviations to make your labels shorter too.
