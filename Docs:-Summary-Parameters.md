@@ -13,14 +13,11 @@ _Default_: None
 `string OR function` TODO
 
 ### <a name="dirPath" href="#-description">#</a> description
-`string` The description of what the summary presents, shown in the browser interface on the summary header by the info button.
+`string` The description of what the summary presents. This is shown in the summary header on hovering the info button.
 
-_Default_: None
+_Default_: No description
 
 _Example_: `{title: "Carat", description: "Weight of the diamond"}`
-
-### <a name="dirPath" href="#-type">#</a> type
-`"categorical" OR "interval"` This value is detected automatically depending on the retrieved record value for this summary, or whether type-specific attributes are set. There may be some cases where a conversion is necessary.
 
 ## Display Parameters
 
@@ -107,7 +104,10 @@ Note: Not effective if the summary is based on time.
 
 _Default_: True
 
-###
+# Not Actively Used
+
+### <a name="dirPath" href="#-type">#</a> type
+`"categorical" OR "interval"` This value is detected automatically depending on the retrieved record value for this summary, or whether type-specific attributes are set. There may be some cases where an explicit conversion is necessary. For example, if summary shows 
 
 Notes:
 * The API is case-dependant, i.e. title-Title-TITLE are different, and only 'title' is correct.
