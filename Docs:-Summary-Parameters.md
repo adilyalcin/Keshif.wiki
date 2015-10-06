@@ -24,7 +24,7 @@ _Example_: `{title: "Carat", description: "Weight of the diamond"}`
 These parameters define where/how the summaries are displayed.
 
 ### <a name="dirPath" href="#-panel">#</a> panel
-`"left" OR "right" OR "middle" OR "bottom"` The side of the browser you'd like this summary to appear. The order of summary within a panel depends on its specification order in the browser summary configuration.
+`"left" OR "right" OR "middle" OR "bottom"` The panel of the browser you'd like this summary to appear. The order of summary within a panel depends on its order in the browser summary specifications.
 
 _Default_: Left
 
