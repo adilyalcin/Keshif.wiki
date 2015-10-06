@@ -104,6 +104,32 @@ Note: Not effective if the summary is based on time.
 
 _Default_: True
 
+### <a name="dirPath" href="#-sortColWidth">#</a> sortColWidth
+`integer` TODO
+
+### <a name="dirPath" href="#-textSearch">#</a> textSearch
+`string OR summaryBlock` TODO
+
+### <a name="dirPath" href="#-displayType">#</a> displayType
+`list OR grid` TODO
+
+### <a name="dirPath" href="#-recordView">#</a> recordView
+`string OR function` TODO
+
+### <a name="dirPath" href="#-sortingOpts">#</a> sortingOpts
+TODO
+
+### <a name="dirPath" href="#-visibleCb">#</a> visibleCb
+`function` TODO
+
+### <a name="dirPath" href="#-detailsToggle">#</a> detailsToggle
+`"one" OR "zoom" OR "off"`
+
+_Default_: "off"
+
+### <a name="dirPath" href="#-showRank">#</a> showRank
+`true OR false`
+
 # Not Actively Used
 
 ### <a name="dirPath" href="#-type">#</a> type
