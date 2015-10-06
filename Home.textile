@@ -4,27 +4,27 @@ Keshif only has one main function: its constructor with a few configuration para
 ```javascript
 browser = new kshf.Browser({
   domID: "#chart_div",
+  categoryTextWidth: 160,
   source: {
     gdocId: '0Ai6LdDWgaqgNdG1WX29BanYzRHU4VHpDUTNPX3JLaUE',
     tables: "Presidents"
   },
   summaries: [
-    { title: "Party" },
-    { title: "State of Birth" },
-    { title: "Occupation" },
-    { title: "College", layout: 'right' },
-    { title: "Religion", layout: 'right' },
-    { title: "Notes", layout: 'right' },
-    { title: "Age at inaguration", layout: 'right' },
-    { title: "Term Start", layout: 'bottom' }
+    "Party",
+    "State of Birth",
+    "Occupation",
+    { name: "College", panel: 'right' },
+    { name: "Religion", panel: 'right' },
+    { name: "Notes", panel: 'right' },
+    { name: "Age at inaguration", panel: 'right' },
+    { name: "Term Start", panel: 'bottom' }
   ],
   itemDisplay: {
     displayType: 'grid',
     textSearch: "Name",
     recordView: function(){ 
-      return "<a href='http://www.whitehouse.gov/about/presidents/"
-         +this.Link+"' target='_blank'>"
-         +"<img src='"+this.Image+"'></a>";
+      return "<a href='http://www.whitehouse.gov/about/presidents/"+this.Link+"' target='_blank'>"+
+        "<img src='"+this.Image+"'></a>";
     }
   }
 });
