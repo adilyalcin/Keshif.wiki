@@ -31,7 +31,7 @@ _Default_: Left
 ### <a name="dirPath" href="#-collapsed">#</a> collapsed
 `true OR false` Whether the summary in the browser is collapsed (shown only by header) or not. If set to true, the facet will be shown as collapsed (title only).
 
-_Default_: False
+_Default_: false
 
 # Categorical Summary Parameters
 
