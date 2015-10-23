@@ -84,10 +84,10 @@ _Default_: 50 (pixels)
 ### showPercentile
 `true OR false` TODO - Not applicable for time summaries (line charts)
 
-# Record Sorting Parameters
+# Record-Sorter Summary Parameters
 
 ### inverse
-`true or false`
+`true or false` Revert the sorting order.
 
 _Default_: False
 
