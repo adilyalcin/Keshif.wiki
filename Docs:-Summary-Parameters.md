@@ -130,10 +130,12 @@ _Default_: "off"
 ### <a name="dirPath" href="#-showRank">#</a> showRank
 `true OR false`
 
-# Not Actively Used
+# Not Used
 
 ### <a name="dirPath" href="#-type">#</a> type
 `"categorical" OR "interval"` This value is detected automatically depending on the retrieved record value for this summary, or whether type-specific attributes are set. There may be some cases where an explicit conversion is necessary. For example, if summary shows 
+
+### catBarScale (not used)
 
 Notes:
 * The API is case-dependant, i.e. title-Title-TITLE are different, and only 'title' is correct.
