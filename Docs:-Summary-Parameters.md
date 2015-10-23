@@ -82,7 +82,7 @@ _Note_: Not effective for time-type
 _Default_: 50 (pixels)
 
 ### showPercentile
-`true OR false` TODO
+`true OR false` TODO - Not applicable for time summaries (line charts)
 
 # Record Sorting Parameters
 
