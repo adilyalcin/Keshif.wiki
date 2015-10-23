@@ -1,4 +1,4 @@
-## Basic Summary Parameters
+## Core Summary Parameters
 
 Basic parameters can be used anywhere a summary is defined or referenced.
 
