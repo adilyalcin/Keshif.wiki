@@ -116,7 +116,7 @@ _Default_: True
 ### <a name="dirPath" href="#-recordView">#</a> recordView
 `string OR function` Function that takes a data record, and returns an html describing how an item should appear on the display.
 
-### <a name="dirPath" href="#-sortingOpts">#</a> sortingOpts
+### <a name="dirPath" href="#-sortingOpts">#</a> sortBy
 TODO
 
 ### <a name="dirPath" href="#-visibleCb">#</a> visibleCb
