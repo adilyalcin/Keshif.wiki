@@ -8,6 +8,8 @@ So, you are creating your own data, or you found a (little messy) external data 
 
 Good analysis and good visualization is only possible with **good data**. Successful and rapid data analysis starts with an attention and care on how you measure, collect, store, manage, and prepare your data. The following guidelines can help your data get in better shape for analysis, from the perspective of keshif.
 
+Also, check out the amazing bad-data guide by Quartz :: https://github.com/Quartz/bad-data-guide
+
 ## Tables
 
 **One table shows one entity, record by record.**
