@@ -23,24 +23,24 @@ _Example_: `{title: "Carat", description: "Weight of the diamond"}`
 
 These parameters define where/how the summaries are displayed.
 
-### <a name="dirPath" href="#panel">#</a> panel
+### <a name="dirPath" href="#-panel">#</a> panel
 `"left" OR "right" OR "middle" OR "bottom"` The panel of the browser you'd like this summary to appear. The order of summary within a panel depends on its order in the browser summary specifications.
 
 _Default_: Left
 
-### <a name="dirPath" href="#collapsed">#</a> collapsed
+### <a name="dirPath" href="#-collapsed">#</a> collapsed
 `true OR false` Whether the summary in the browser is collapsed (shown only by header) or not. If set to true, the facet will be shown as collapsed (title only).
 
 _Default_: false
 
 # Categorical Summary Parameters
 
-### <a name="dirPath" href="#catTableName">#</a> catTableName
+### <a name="dirPath" href="#-catTableName">#</a> catTableName
 `string` If defined, the retrieved value per record for this summary is used as look-up index in the catTableName table.
 
 _Default_: None
 
-### <a name="dirPath" href="#catLabel">#</a> catLabel
+### <a name="dirPath" href="#-catLabel">#</a> catLabel
 `string OR function` If you have a separate sheet that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data. By default, the categorical value (label) is available as `this.id` ("id").
 
 _Default_: "id"
