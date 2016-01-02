@@ -64,7 +64,7 @@ _Default_: None
 
 ## Interval Summary Parameters
 
-### intervalScale
+### scaleType
 `"linear" OR "log"`
 
 Notes: "step" and "time" scales are auto-applied based on data content, should not be specified
