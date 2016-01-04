@@ -7,8 +7,8 @@
 ### <a name="dirPath" href="#-summaries">#</a> summaries 
 `Array` of summary descriptions. Facets are inserted in the order specified top to bottom. See [Docs-Summary Parameters](./Docs:-Summary-Parameters).
 
-### <a name="dirPath" href="#-itemDisplay">#</a> itemDisplay 
-`object - optional` describing list display settings. See [Docs-List Parameters](./Docs-:-List-Parameters)
+### <a name="dirPath" href="#-recordDisplay">#</a> recordDisplay 
+`object - optional` Describes how records are displayed. See [Docs-List Parameters](./Docs-:-List-Parameters)
 
 ### <a name="dirPath" href="#-itemName">#</a> itemName 
 `string - optional` Name of the primary item of your dataset. 
