@@ -93,8 +93,8 @@ Note: See keshif:AgreeSet for set-based visualization details.
 **Spreadsheet as database**
 
 * Make sure the first header includes the column (attribute) name.
-* First 1-2 rows should be unique identifiers per record, if any.
-* You can "fix" the topmost and leftmost columns, so that when you scroll in the spreadsheet, you always see the attribute name and record identifier.
+* First 1-2 columns in your table should be unique identifiers per record, if any.
+* You can "freeze/fix" the topmost and leftmost columns, so that when you scroll in the spreadsheet, you always see the attribute name on the row top and the unique record identifiers on the left column.
 
 ## Data File
 
