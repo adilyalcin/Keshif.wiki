@@ -32,24 +32,22 @@ Note: Tables can also be used as code-books for categories. For example, "E" mig
 
 ## Date/Time Attribute
 
-When you load data using CSV or JSON files, the date attributes are loaded as strings, and thus need to be parsed to create Date objects before they can be displayed with date/time semantics.
+When you load data using CSV or JSON files, the date attributes are loaded as strings, and thus need to be parsed to create Date objects before they can be displayed with date/time semantics. Thus, you will most probably want to use the JS API to create a browser that shows temporal features in your data.
 
 You can use the default JS Date object to represent your attributes. For reference, you may use:
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date
 
 If you summarize an attribute of data type Date(), keshif automatically shows a line-chart with an appropriate level of aggregation.
 
-You can use d3's time formatting functions to parse or display date strings (https://github.com/mbostock/d3/wiki/Time-Formatting).
-
-To use d3's formatting capabilities, you need to create a dateFormat object first, ideally before you create kshf.Browser().
+You can use d3's time formatting functions to parse or display date strings. For details on the type of formats d3 recognizes, please refer to https://github.com/mbostock/d3/wiki/Time-Formatting. To use d3's formatting capabilities, you need to create a dateFormat object first, ideally before you create new kshf.Browser().
 
     var dateFormat = d3.time.format("%m/%d/%Y");
 
-One option is to convert the type of the data to create a single summary:
+One option is to convert the type of the data to create a single summary. Assuming the "DateString" field holds values such as "1/25/2011", and using the dateFormat defined above, you may define the value for your summary as:
 
       value: function(){ return dateFormat.parse(this.DateString); }
 
-Another option is to update the data directly after the data is loaded
+Another option is to update the data directly after it is loaded. This will give you more control over re-using the same Date() object to extract day/month/year/etc, or to re-format it for display. 
 
     loadedCb: function(){
       var dateFormat = d3.time.format("%m/%d/%Y");
@@ -57,8 +55,6 @@ Another option is to update the data directly after the data is loaded
         d.data.Date = dateFormat.parse(d.data.Date);
       });
     },
-
-Updating data after loading it will give you more control over re-using the same Date() object to extract day/month/year/etc, or to re-format it for display. 
 
 You may also use momentjs (http://momentjs.com/) library for more flexibility (dealing with timezones, more advanced formatting and parsing options, etc.). If you choose to convert the attribute to a moment object, you can extract various time/date properties using functions in moment library. An example which extracts hour, date, month, year, and also the full JS Date (linechart) is available at:
 
