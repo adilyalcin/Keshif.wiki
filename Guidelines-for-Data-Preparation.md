@@ -34,9 +34,7 @@ Note: Tables can also be used as code-books for categories. For example, "E" mig
 
 When you load data using CSV or JSON files, the date attributes are loaded as strings, and thus need to be parsed to create Date objects before they can be displayed with date/time semantics.
 
-You can use the default JS Date object to represent your attributes. 
-
-You may use the following page for reference:
+You can use the default JS Date object to represent your attributes. For reference, you may use:
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date
 
 If you summarize an attribute which is of type Date(), keshif automatically shows a line-chart with an appropriate level of aggregation.
