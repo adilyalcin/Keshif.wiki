@@ -37,15 +37,15 @@ When you load data using CSV or JSON files, the date attributes are loaded as st
 You can use the default JS Date object to represent your attributes. For reference, you may use:
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date
 
-If you summarize an attribute which is of type Date(), keshif automatically shows a line-chart with an appropriate level of aggregation.
+If you summarize an attribute of data type Date(), keshif automatically shows a line-chart with an appropriate level of aggregation.
 
 You can use d3's time formatting functions to parse or display date strings (https://github.com/mbostock/d3/wiki/Time-Formatting).
 
-To use d3's formatting capabilities, you need to define a dateFormat object.
+To use d3's formatting capabilities, you need to create a dateFormat object first, ideally before you create kshf.Browser().
 
     var dateFormat = d3.time.format("%m/%d/%Y");
 
-One option is to convert the type of the data while you create a new summary:
+One option is to convert the type of the data to create a single summary:
 
       value: function(){ return dateFormat.parse(this.DateString); }
 
@@ -58,11 +58,13 @@ Another option is to update the data directly after the data is loaded
       });
     },
 
-You may also use momentjs (http://momentjs.com/) library for more flexibility (dealing with timezones, more advanced formatting and parsing options, etc.). If you choose to convert the attribute to a moment object, you can extract various properties using functions in moment library. An example which extracts hour, date, month, year, and also the full JS Date (linechart) is available at:
+Updating data after loading it will give you more control over re-using the same Date() object to extract day/month/year/etc, or to re-format it for display. 
+
+You may also use momentjs (http://momentjs.com/) library for more flexibility (dealing with timezones, more advanced formatting and parsing options, etc.). If you choose to convert the attribute to a moment object, you can extract various time/date properties using functions in moment library. An example which extracts hour, date, month, year, and also the full JS Date (linechart) is available at:
 
 https://github.com/adilyalcin/Keshif/blob/master/demo/bookdownloads.html
 
-To retrieve Month/date/year/etc from a JS Date object while displaying a timechart, keshif retrieves the UTC-based values from date objects. If such accuracy is important, please convert your time objects into the UTC timezone.
+To display the month/date/year/etc. on a linechart given a JS Date object, keshif retrieves the UTC-based values from date objects. If time-zone accuracy is important, please convert your time objects into the UTC timezone.
 
 * In future, Keshif may try to auto-detect certain date formats. However, at the moment, it does not impose a specific required format, and offers flexible ways to work with Date fields using JS.
 
