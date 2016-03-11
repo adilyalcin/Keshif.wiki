@@ -32,9 +32,9 @@ Note: Tables can also be used as code-books for categories. For example, "E" mig
 
 ## Date/Time Attribute
 
-When you load data using CSV or JSON files, the date attributes are loaded as strings, and thus need to be parsed to create Date objects before they can be displayed with date/time semantics. Thus, you will most probably want to use the JS API to create a browser that shows temporal features in your data.
+When you load data using CSV or JSON files, the date attributes are loaded as strings, and thus need to be parsed to create Date objects before they can be displayed with date/time semantics. Thus, you will most probably want to use the JS API to create a browser that shows temporal features in your data. If you implement a customized JS callback to load your data, you may also need to parse any date-related string in your input appropriately.
 
-You can use the default JS Date object to represent your attributes. For reference, you may use:
+You can use the default JS Date object to represent your time-attributes. For reference, you may use:
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date
 
 If you summarize an attribute of data type Date(), keshif automatically shows a line-chart with an appropriate level of aggregation.
