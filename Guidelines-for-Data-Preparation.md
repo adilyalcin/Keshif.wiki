@@ -110,22 +110,21 @@ If you have JSON files already, keep them that way. You can parse those files ea
 
 ## Make it compact
 
-* If you can generate one attribute from another, remove the longer attribute. For example, if each record has an integer id (43), and a url (www.example.com/record/1), remove the URL. You can generate it from the existing column easily (using a simple formula).
-* Ideally, if you want to store such relations, dataset should encode such formulas, and do not store values explicitly.
+* If you can generate one attribute from another, remove the longer attribute. For example, if each record has an integer id (43), and a url (www.example.com/record/43), remove the URL. You can generate it from the existing column easily (using a simple custom formula).
 
 ## Scaling up: More record, more attributes, larger files
 
-Visualizing 1k record is trivial, 10k is fine, and with 100k, things may start to slow down, at least on browsers. Also remember that in most web-based browser, all data is transmitted over the web, not a subset of it.
+Visualizing 1k record is trivial, 10k is fine, and with 100k, things may start to slow down, at least on browsers. Also remember that all data is transmitted over the web to create a browser, not a subset of it.
 
 The guidelines below are to deal with files that may be a little too large to be displayed and filtered on a web browser. These are *not* general guidelines.
 
 * Remove large chunks that are not "exploratory". Make these resources available on-demand per record.
 
-Does your data include big chunks of text, descriptions, or maybe even embedded binary images, etc, that result in large files? If so, remove those columns with big chunks, and make these resources available on demand per each record. If you have an image, the image can be retrieved from www.example.com/images/1.png. Or, if you have a text description, you can return it with simple API calls on demand (when the item is visible or more item details are requested.) 
+Does your data include big chunks of text, descriptions, or maybe even embedded binary images, etc, that result in large files? If so, remove those columns with big chunks, and make these resources available on demand per each record. If you have an image, the image can be retrieved from www.example.com/images/1.png. Or, if you have a text description, you can return it with simple API calls on demand (when the record is visible or more record details are requested.) 
 
 * Filter to recent time.
 
-Is your data collected over time? If so, will focusing on the most recent data records help you with analysis, at least begin understanding the current state of your data? Then, you are lucky, you can sort and filter your data based on the date field.
+Is your data collected over time? If so, can you start with focusing on the most recent data records for exploration? Then, you are lucky, you can preprocess your data to use the most recent records, like last month, last year, or most recent 5 years.
 
 * "Code" categories.
 
