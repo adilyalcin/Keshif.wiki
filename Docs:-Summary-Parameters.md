@@ -76,6 +76,20 @@ _Default_: None
 
 _Note_: Not effective for time-type
 
+### timeFormat
+`string`
+
+Converts the value to a date object using the format specified. The format specification is [d3.time.format](https://github.com/mbostock/d3/wiki/Time-Formatting).
+
+_Default_: None
+
+_Examples_:
+
+    { name: "Year" timeFormat: "%Y" },
+    { name: "Date", timeFormat: "%m/%d/%Y" },
+    { name: "Start Date", timeFormat: "%b-%y }
+
+
 ### optimumTickWidth
 `integer`
 
