@@ -10,6 +10,9 @@ Good analysis and good visualization is only possible with **good data**. Succes
 
 Also, check out the amazing bad-data guide by Quartz :: https://github.com/Quartz/bad-data-guide
 
+The concepts in this page are also relevant to the "Tiny Data" concept described by Hadley Wickham :: http://vita.had.co.nz/papers/tidy-data.pdf It is no surprise that good analysis (with Keshif) starts with tidy data!
+
+
 ## Tables
 
 **One table shows one entity, record by record.**
