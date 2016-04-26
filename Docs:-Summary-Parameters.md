@@ -133,7 +133,7 @@ _Default_: True
 ### <a name="dirPath" href="#-sortingOpts">#</a> sortBy
 TODO
 
-### <a name="dirPath" href="#-visibleCb">#</a> visibleCb
+### <a name="dirPath" href="#-onDOM">#</a> onDOM
 `function` TODO
 
 ### <a name="dirPath" href="#-detailsToggle">#</a> detailsToggle
