@@ -10,7 +10,7 @@
 ### <a name="dirPath" href="#-recordDisplay">#</a> recordDisplay 
 `object - optional` Describes how records are displayed. See [Docs-List Parameters](./Docs-:-List-Parameters)
 
-### <a name="dirPath" href="#-itemName">#</a> itemName 
+### <a name="dirPath" href="#-recordName">#</a> recordName 
 `string - optional` Name of the primary item of your dataset. 
 
 _Default_: The first table name in data source. 
