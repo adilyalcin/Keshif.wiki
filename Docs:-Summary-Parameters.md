@@ -22,12 +22,12 @@ _Example_: `{name: "Carat", description: "Weight of the diamond"}`
 ## Display Parameters
 
 ### <a name="panel" href="#panel">#</a> panel
-`"left" OR "right" OR "middle" OR "bottom"` The panel of the browser you'd like this summary to appear. The order of summary within a panel depends on its order in the browser summary specifications.
+`"left" OR "right" OR "middle" OR "bottom"` The browser panel that this summary will be inserted to. The order of summary within a panel depends on its position in the summary specifications.
 
-_Default_: Left
+_Default_: left
 
 ### <a name="collapsed" href="#collapsed">#</a> collapsed
-`true OR false` Whether the summary in the browser is collapsed (only header / name shown) or not. If set to true, the facet will be shown as collapsed.
+`true OR false` If set to true, the summary will be collapsed (only header / name shown).
 
 _Default_: false
 
