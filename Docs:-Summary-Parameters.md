@@ -13,7 +13,7 @@ _Default_: None
 `string OR function` TODO
 
 ### <a name="description" href="#description">#</a> description
-`string` The description of what the data (attribute) presented in the summary. This is shown in the summary header on hovering the info button.
+`string` The description of the data (attribute) presented in the summary. This is shown in the summary header on hovering the info button.
 
 _Default_: No description
 
