@@ -1,11 +1,11 @@
 ## Core Summary Parameters
 
-Basic parameters can be used anywhere a summary is defined or referenced.
+Core parameters can be used anywhere a summary is defined or referenced.
 
 ### <a name="name" href="#name">#</a> name
 `string` The summary title shown in summary header, attribute list, record sorting, etc. If the records have an attribute with the same name, then that value is used to create the summary. If not, the "value" parameter also needs to be specified. 
 
-_Note_: Summaries can be indexed by name using (kshf.Browser).summaries_by_name[name]
+_Note_: Summaries can be indexed in JS using (kshf.Browser).summaries_by_name[name]
 
 _Default_: None
 
@@ -51,11 +51,13 @@ _Examples_:
 _Default_: None
 
 ### <a name="catLabel" href="#catLabel">#</a> catLabel
-`string OR function` If you have a separate tab;e that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data. By default, the categorical value (label) is available as `this.id` ("id").
+`object OR string OR function` If you have a separate table that describes labels or if you want to use abbreviations, you can define a function which returns the label of a given category. If defined as a function, the categorical value (label) is available as `this.id` ("id").
 
 _Default_: "id"
 
-_Example_: `{ name: "Road Surface Condition", catTableName: "RoadSurface", catLabel: "name"}` This summary retrieves record attributes called "Road Surface Condition", looks-up in a table called "RoadSurface", and returns the "name" attribute in this lookup table to display the value on the browser.
+_Example_: `{ name: "Fatal?", catLabel: { Y: "Yes", N: "No"} }` Here, the data includes "Y" and "N" values for "Fatal?" attribute. The summary converts the labels from Y->Yes , and N->No.
+
+_Example_: `{ name: "Road Surface Condition", catTableName: "RoadSurface", catLabel: "name"}` This summary show record attributes called "Road Surface Condition", looks-up in a table called "RoadSurface", and returns the "name" attribute in this lookup table to display the value on the browser.
 
 _Example_: `... catLabel: function(){ return getMonthNameFromNumber(this.id); } ... ` This function gets a numeric value (a month index), and uses a lookup function to return the string representation of the month.
 
