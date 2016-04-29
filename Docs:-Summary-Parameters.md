@@ -1,11 +1,9 @@
 ## Core Summary Parameters
 
 ### <a name="name" href="#name">#</a> name
-`string` The summary title shown in summary header, attribute list, record sorting, etc. If the records have an attribute with the same name, then that value is used to create the summary. If not, the "value" parameter also needs to be specified. 
+`string` The summary name is shown in summary header, attribute list, record sorting, etc. If the records have an attribute with the same name, then that value is used to create the summary. If not, the "value" parameter also needs to be specified.
 
-_Note_: Summaries can be indexed in JS using (kshf.Browser).summaries_by_name[name]
-
-_Default_: None
+_Note_: This parameter must be defined for all summaries. Summaries can be indexed in JS using (kshf.Browser).summaries_by_name[name]
 
 ### <a name="value" href="#value">#</a> value
 `string OR function` TODO
@@ -20,12 +18,12 @@ _Example_: `{name: "Carat", description: "Weight of the diamond"}`
 ## Display Parameters
 
 ### <a name="panel" href="#panel">#</a> panel
-`"left" OR "right" OR "middle" OR "bottom"` The browser panel that this summary will be inserted to. The order of summary within a panel depends on its position in the summary specifications.
+`"left" OR "right" OR "middle" OR "bottom"` The browser panel that this summary will be inserted to. The order of the summary within a panel depends on its position in the summary specifications.
 
 _Default_: left
 
 ### <a name="collapsed" href="#collapsed">#</a> collapsed
-`true OR false` If set to true, the summary will be collapsed (only header / name shown).
+`true OR false` If set to true, the summary will be collapsed (only header / name shown) on load.
 
 _Default_: false
 
