@@ -40,8 +40,10 @@ _Default_: false
 
 _Examples_:
 
-    { name: "Keywords", catSplit: ", "} // splits by ,-and-space
-    { name: "Co-Author", catSplit: /,\b/g } // regular expression, with a comma, and an optional space that follow
+```javascript
+{ name: "Keywords", catSplit: ", "} // splits by ,-and-space
+{ name: "Co-Author", catSplit: /,\b/g } // regular expression, with a comma, and an optional space that follow
+```
 
 ### <a name="catTableName" href="#catTableName">#</a> catTableName
 `string` If defined, the retrieved value per record for this summary is used as look-up index in the catTableName table.
