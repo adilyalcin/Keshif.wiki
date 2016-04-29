@@ -92,17 +92,27 @@ _Examples_:
 
 ## Interval Summary Parameters
 
-###<a name="scaleType" href="#scaleType">#</a> scaleType
-`"linear" OR "log"`
+###<a name="optimumTickWidth" href="#optimumTickWidth">#</a> optimumTickWidth
+`integer`
 
-Notes: "step" and "time" scales are auto-applied based on data content, should not be specified
+_Default_: 50 (pixels)
+
+## Interval 'Number' Summary Parameters
+
+###<a name="intervalScale" href="#intervalScale">#</a> intervalScale
+`"linear" OR "log"` (TODO)
+
+_Default_: Auto-set by data distribution
 
 ###<a name="unitName" href="#unitName">#</a> unitName
-`string`
+`string` (TODO). Examples are "$", "kg", "%", "ft", etc.
 
 _Default_: None
 
-_Note_: Not effective for time-type
+###<a name="showPercentile" href="#showPercentile">#</a> showPercentile
+`true OR false` TODO 
+
+## Interval 'Time' Summary Parameters
 
 ###<a name="timeFormat" href="#timeFormat">#</a> timeFormat
 `string`
@@ -116,18 +126,6 @@ _Examples_:
     { name: "Year" timeFormat: "%Y" },
     { name: "Date", timeFormat: "%m/%d/%Y" },
     { name: "Start Date", timeFormat: "%b-%y }
-
-###<a name="optimumTickWidth" href="#optimumTickWidth">#</a> optimumTickWidth
-`integer`
-
-_Default_: 50 (pixels)
-
-###<a name="showPercentile" href="#showPercentile">#</a> showPercentile
-`true OR false` TODO - Note: Only applicable for number summaries.
-
-###<a name="unitName" href="#unitName">#</a> unitName
-`string`
-Note: Only applicable for number summaries.
 
 ### label
 `function`
@@ -166,7 +164,7 @@ _Default_: "off"
 
 # Not Used
 
-### <a name="dirPath" href="#-type">#</a> type
+### <a name="type" href="#type">#</a> type
 `"categorical" OR "interval"` This value is detected automatically depending on the retrieved record value for this summary, or whether type-specific attributes are set. There may be some cases where an explicit conversion is necessary.
 
 Notes:
