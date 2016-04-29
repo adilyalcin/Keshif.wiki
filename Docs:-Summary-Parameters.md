@@ -1,7 +1,5 @@
 ## Core Summary Parameters
 
-Core parameters can be used anywhere a summary is defined or referenced.
-
 ### <a name="name" href="#name">#</a> name
 `string` The summary title shown in summary header, attribute list, record sorting, etc. If the records have an attribute with the same name, then that value is used to create the summary. If not, the "value" parameter also needs to be specified. 
 
