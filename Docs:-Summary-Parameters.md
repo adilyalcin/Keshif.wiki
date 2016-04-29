@@ -9,7 +9,7 @@
 `string OR function` TODO
 
 ### <a name="description" href="#description">#</a> description
-`string` The description of the data (attribute) presented in the summary. This is shown in the summary header (i) info button mouse-over.
+`string` The description of the data (attribute) presented in the summary. This is shown in the summary header ( i ) info button mouse-over.
 
 **Default**: No description
 
