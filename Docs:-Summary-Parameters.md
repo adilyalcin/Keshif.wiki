@@ -46,12 +46,12 @@ _Examples_:
 ```
 
 ### <a name="catTableName" href="#catTableName">#</a> catTableName
-`string` If defined, the retrieved value per record for this summary is used as look-up index in the catTableName table.
+`string` If defined, the retrieved value per record is used as look-up index in the catTableName table.
 
 _Default_: None
 
 ### <a name="catLabel" href="#catLabel">#</a> catLabel
-`string OR function` If you have a separate sheet that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data. By default, the categorical value (label) is available as `this.id` ("id").
+`string OR function` If you have a separate tab;e that describes labels and/or you want to use abbreviations, you can define a function which returns the label of a given category data. By default, the categorical value (label) is available as `this.id` ("id").
 
 _Default_: "id"
 
