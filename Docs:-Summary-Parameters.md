@@ -55,19 +55,21 @@ _Default_: None
 
 _Default_: "id"
 
-_Example_: `{ name: "Fatal?", catLabel: { Y: "Yes", N: "No"} }` Here, the data includes "Y" and "N" values for "Fatal?" attribute. The summary converts the labels from Y->Yes , and N->No.
+_Examples_: 
 
-_Example_: `{ name: "Road Surface Condition", catTableName: "RoadSurface", catLabel: "name"}` This summary show record attributes called "Road Surface Condition", looks-up in a table called "RoadSurface", and returns the "name" attribute in this lookup table to display the value on the browser.
+`{ name: "Fatal?", catLabel: { Y: "Yes", N: "No"} }` Here, the data includes "Y" and "N" values for "Fatal?" attribute. The summary converts the labels from Y->Yes , and N->No.
 
-_Example_: `... catLabel: function(){ return getMonthNameFromNumber(this.id); } ... ` This function gets a numeric value (a month index), and uses a lookup function to return the string representation of the month.
+`{ name: "Road Surface Condition", catTableName: "RoadSurface", catLabel: "name"}` This summary show record attributes called "Road Surface Condition", looks-up in a table called "RoadSurface", and returns the "name" attribute in this lookup table to display the value on the browser.
+
+`... catLabel: function(){ return ((this.id%4===0)?"Winter ":"Summer ")+this.id; } }` This function gets a numeric value (a year) and adds either "Winter " or "Summer " before the number.
 
 ###<a name="catTooltip" href="#catTooltip">#</a>  catTooltip
-`string OR function` The tooltip is shown on mouse-over on the categorical value. You can use this function to define the text shown as tooltip. Similar to catLabel parameter.
+`string OR function` The tooltip is shown on mouse-over on a category. You can use this function to define the tooltip text. Defined in similar way to catLabel.
 
 _Default_: None
 
 ###<a name="catSortBy" href="#catSortBy">#</a> catSortBy
-`custom` TODO
+`custom` (TODO)
 
 _Default_: None
 
