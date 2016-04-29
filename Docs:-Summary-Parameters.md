@@ -23,19 +23,28 @@ _Example_: `{title: "Carat", description: "Weight of the diamond"}`
 
 These parameters define where/how the summaries are displayed.
 
-### <a name="dirPath" href="#-panel">#</a> panel
+### <a name="panel" href="#-panel">#</a> panel
 `"left" OR "right" OR "middle" OR "bottom"` The panel of the browser you'd like this summary to appear. The order of summary within a panel depends on its order in the browser summary specifications.
 
 _Default_: Left
 
-### <a name="dirPath" href="#-collapsed">#</a> collapsed
+### <a name="collapsed" href="#-collapsed">#</a> collapsed
 `true OR false` Whether the summary in the browser is collapsed (only header / name shown) or not. If set to true, the facet will be shown as collapsed.
 
 _Default_: false
 
 # Categorical Summary Parameters
 
-### <a name="dirPath" href="#-catTableName">#</a> catTableName
+### <a name="catTableName" href="#-catTableName">#</a> catTableName
+`string OR regular expression` If defined, the retrieved value per record is split using the provided string or regular expression to generate multiple values for each record. For example, splitting "A+B+C" by "+" creates three separate values for this record: "A","B","C". The relationships between these values can be explored using the set-pair matrix, shown when the "tag" icon in upper right corner of the summary is clicked.
+
+_Examples_:
+
+    { name: "Keywords", catSplit: ", "} // splits by ,-and-space
+    { name: "Co-Author", catSplit: /,\b/g } // regular expression, with a comma, and an optional space that follow
+
+
+### <a name="catTableName" href="#-catTableName">#</a> catTableName
 `string` If defined, the retrieved value per record for this summary is used as look-up index in the catTableName table.
 
 _Default_: None
@@ -88,7 +97,6 @@ _Examples_:
     { name: "Year" timeFormat: "%Y" },
     { name: "Date", timeFormat: "%m/%d/%Y" },
     { name: "Start Date", timeFormat: "%b-%y }
-
 
 ### optimumTickWidth
 `integer`
