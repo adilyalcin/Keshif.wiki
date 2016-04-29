@@ -13,15 +13,13 @@ _Default_: None
 `string OR function` TODO
 
 ### <a name="description" href="#description">#</a> description
-`string` The description of the data (attribute) presented in the summary. This is shown in the summary header on hovering the info button.
+`string` The description of the data (attribute) presented in the summary. This is shown in the summary header (i) info button mouse-over.
 
 _Default_: No description
 
 _Example_: `{name: "Carat", description: "Weight of the diamond"}`
 
 ## Display Parameters
-
-These parameters define where/how the summaries are displayed.
 
 ### <a name="panel" href="#panel">#</a> panel
 `"left" OR "right" OR "middle" OR "bottom"` The panel of the browser you'd like this summary to appear. The order of summary within a panel depends on its order in the browser summary specifications.
