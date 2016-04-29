@@ -3,7 +3,7 @@
 ### <a name="name" href="#name">#</a> name
 `string` The summary name is shown in summary header, attribute list, record sorting, etc. If the records have an attribute with the same name, then that value is used to create the summary. If not, the "value" parameter also needs to be specified.
 
-_Note_: This parameter must be defined for all summaries. Summaries can be indexed in JS using (kshf.Browser).summaries_by_name[name]
+**Note**: This parameter must be defined for all summaries. Summaries can be indexed in JS using (kshf.Browser).summaries_by_name[name]
 
 ### <a name="value" href="#value">#</a> value
 `string OR function` TODO
@@ -11,28 +11,28 @@ _Note_: This parameter must be defined for all summaries. Summaries can be index
 ### <a name="description" href="#description">#</a> description
 `string` The description of the data (attribute) presented in the summary. This is shown in the summary header (i) info button mouse-over.
 
-_Default_: No description
+**Default**: No description
 
-_Example_: `{name: "Carat", description: "Weight of the diamond"}`
+**Example**: `{name: "Carat", description: "Weight of the diamond"}`
 
 ## Display Parameters
 
 ### <a name="panel" href="#panel">#</a> panel
 `"left" OR "right" OR "middle" OR "bottom"` The browser panel that this summary will be inserted to. The order of the summary within a panel depends on its position in the summary specifications.
 
-_Default_: left
+**Default**: left
 
 ### <a name="collapsed" href="#collapsed">#</a> collapsed
 `true OR false` If set to true, the summary will be collapsed (only header / name shown) on load.
 
-_Default_: false
+**Default**: false
 
 # Categorical Summary Parameters
 
 ### <a name="catSplit" href="#catSplit">#</a> catSplit
 `string OR regular expression` If defined, the retrieved value per record is split using the provided string or regular expression to generate multiple values for each record. For example, splitting "A+B+C" by "+" creates three separate values for this record: "A","B","C". The relationships between these values can be explored using the set-pair matrix, shown when the "tag" icon in upper right corner of the summary is clicked.
 
-_Examples_:
+**Examples**:
 
 ```javascript
 // splits by ", "
@@ -44,14 +44,14 @@ _Examples_:
 ### <a name="catTableName" href="#catTableName">#</a> catTableName
 `string` If defined, the retrieved value per record is used as look-up index in the catTableName table.
 
-_Default_: None
+**Default**: None
 
 ### <a name="catLabel" href="#catLabel">#</a> catLabel
 `object OR string OR function` If you have a separate table that describes labels or if you want to use abbreviations, you can define a function which returns the label of a given category. If defined as a function, the categorical value (label) is available as `this.id` ("id").
 
-_Default_: "id"
+**Default**: None
 
-_Examples_: 
+**Examples**: 
 
 `{ name: "Fatal?", catLabel: { Y: "Yes", N: "No"} }` Here, the data includes "Y" and "N" values for "Fatal?" attribute. The summary converts the labels from Y->Yes , and N->No.
 
@@ -62,14 +62,14 @@ _Examples_:
 ###<a name="catTooltip" href="#catTooltip">#</a>  catTooltip
 `string OR function` The tooltip is shown on mouse-over on a category. You can use this function to define the tooltip text. Defined in similar way to catLabel.
 
-_Default_: None
+**Default**: None
 
 ###<a name="catSortBy" href="#catSortBy">#</a> catSortBy
 `custom` (TODO)
 
-_Default_: None
+**Default**: None (dynamic order by value)
 
-_Examples_:
+**Examples**:
 
 ```javascript
 { name: "Population", catSortBy: [ "1,000-10,000", "10,000-25,000", "25,000-50,000", "50,000+"] },
@@ -89,9 +89,8 @@ _Examples_:
 ## Interval Summary Parameters
 
 ###<a name="optimumTickWidth" href="#optimumTickWidth">#</a> optimumTickWidth
-`integer`
-
-_Default_: 50 (pixels)
+`integer` (in pixels)
+**Default**: 50
 
 ###<a name="label" href="#label">#</a> label
 `function` Only used when using an interval summary as sorting option in record display.
@@ -101,12 +100,12 @@ _Default_: 50 (pixels)
 ###<a name="intervalScale" href="#intervalScale">#</a> intervalScale
 `"linear" OR "log"` (TODO)
 
-_Default_: Auto-set by data distribution
+*Default**: Auto-set by data distribution
 
 ###<a name="unitName" href="#unitName">#</a> unitName
 `string` (TODO). Examples are "$", "kg", "%", "ft", etc.
 
-_Default_: None
+**Default**: None
 
 ###<a name="showPercentile" href="#showPercentile">#</a> showPercentile
 `true OR false` TODO 
@@ -116,9 +115,9 @@ _Default_: None
 ###<a name="timeFormat" href="#timeFormat">#</a> timeFormat
 `string` Converts the value to a date object using the format specified. The format specification is [d3.time.format](https://github.com/mbostock/d3/wiki/Time-Formatting).
 
-_Default_: None
+**Default**: None
 
-_Examples_:
+*Examples*:
 
     { name: "Year" timeFormat: "%Y" },
     { name: "Date", timeFormat: "%m/%d/%Y" },
@@ -128,7 +127,7 @@ _Examples_:
 
 ### autoExpandMore
 
-_Default_: True
+**Default**: True
 
 ### <a name="sortColWidth" href="#sortColWidth">#</a> sortColWidth
 `integer` TODO
@@ -151,7 +150,7 @@ TODO
 ### <a name="detailsToggle" href="#detailsToggle">#</a> detailsToggle
 `"one" OR "zoom" OR "off"`
 
-_Default_: "off"
+**Default**: "off"
 
 ### <a name="showRank" href="#showRank">#</a> showRank
 `true OR false`
