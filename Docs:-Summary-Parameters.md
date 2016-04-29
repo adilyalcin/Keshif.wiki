@@ -35,7 +35,7 @@ _Default_: false
 
 # Categorical Summary Parameters
 
-### <a name="catSplit" href="#-catSplit">#</a> catSplit
+### <a name="catSplit" href="#catSplit">#</a> catSplit
 `string OR regular expression` If defined, the retrieved value per record is split using the provided string or regular expression to generate multiple values for each record. For example, splitting "A+B+C" by "+" creates three separate values for this record: "A","B","C". The relationships between these values can be explored using the set-pair matrix, shown when the "tag" icon in upper right corner of the summary is clicked.
 
 _Examples_:
