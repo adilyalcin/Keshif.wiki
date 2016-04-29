@@ -83,6 +83,7 @@ _Examples_:
  { name: "Session", catSortBy: "id", catLabel: {1: "1st", 2: "2nd"} },
 // multiple sorting options
  ..., catSortBy: [ { name: "# of Screenings" }, { name: "Close to me", value: function(){ return ...; } } 
+```
 
 ###<a name="minAggrValue" href="#minAggrValue">#</a>  minAggrValue
 `integer` If set, the categorical values are filtered by the aggregate value. Default is one (categories with at least one record are shown).
