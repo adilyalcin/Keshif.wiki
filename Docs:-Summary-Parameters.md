@@ -113,7 +113,7 @@
 ## Interval 'Time' Summary Parameters
 
 ###<a name="timeFormat" href="#timeFormat">#</a> timeFormat
-`string` Converts the value to a date object using the format specified. The format specification is [d3.time.format](https://github.com/mbostock/d3/wiki/Time-Formatting).
+`string` Converts the value to a date object using the format specified in [d3.time.format](https://github.com/mbostock/d3/wiki/Time-Formatting).
 
 **Default**: None
 
