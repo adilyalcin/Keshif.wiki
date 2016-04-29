@@ -93,6 +93,9 @@ _Examples_:
 
 _Default_: 50 (pixels)
 
+###<a name="label" href="#label">#</a> label
+`function` Only used when using an interval summary as sorting option in record display.
+
 ## Interval 'Number' Summary Parameters
 
 ###<a name="intervalScale" href="#intervalScale">#</a> intervalScale
@@ -111,9 +114,7 @@ _Default_: None
 ## Interval 'Time' Summary Parameters
 
 ###<a name="timeFormat" href="#timeFormat">#</a> timeFormat
-`string`
-
-Converts the value to a date object using the format specified. The format specification is [d3.time.format](https://github.com/mbostock/d3/wiki/Time-Formatting).
+`string` Converts the value to a date object using the format specified. The format specification is [d3.time.format](https://github.com/mbostock/d3/wiki/Time-Formatting).
 
 _Default_: None
 
@@ -122,9 +123,6 @@ _Examples_:
     { name: "Year" timeFormat: "%Y" },
     { name: "Date", timeFormat: "%m/%d/%Y" },
     { name: "Start Date", timeFormat: "%b-%y }
-
-### label
-`function`
 
 # Record View Parameters
 
