@@ -41,8 +41,10 @@ _Default_: false
 _Examples_:
 
 ```javascript
-{ name: "Keywords", catSplit: ", "} // splits by ,-and-space
-{ name: "Co-Author", catSplit: /,\b/g } // regular expression, with a comma, and an optional space that follow
+// splits by ", "
+{ name: "Keywords", catSplit: ", "} 
+// splits by regular expression that requires a comma and an optional space that follows
+{ name: "Co-Author", catSplit: /,\b/g } 
 ```
 
 ### <a name="catTableName" href="#catTableName">#</a> catTableName
@@ -71,15 +73,16 @@ _Default_: None
 
 _Examples_:
 
-    { name: "Population", catSortBy: [ "1,000-10,000", "10,000-25,000", "25,000-50,000", "50,000+"] },
-    // _demo.Month_id is an array that describes month order
-     { name: "Month", catSortBy: _demo.Month_id }, 
-    // sort by number
-     { name: "Cylinders", catSortBy: "id" }, 
-    // sort by (integer) value
-     { name: "Session", catSortBy: "id", catLabel: {1: "1st", 2: "2nd"} },
-    // multiple sorting options
-     catSortBy: [ { name: "# of Screenings" }, { name: "Close to me", value: function(){ return ...; } } 
+```javascript
+{ name: "Population", catSortBy: [ "1,000-10,000", "10,000-25,000", "25,000-50,000", "50,000+"] },
+// _demo.Month_id is an array that describes month order
+ { name: "Month", catSortBy: _demo.Month_id }, 
+// sort by number
+ { name: "Cylinders", catSortBy: "id" }, 
+// sort by (integer) value
+ { name: "Session", catSortBy: "id", catLabel: {1: "1st", 2: "2nd"} },
+// multiple sorting options
+ ..., catSortBy: [ { name: "# of Screenings" }, { name: "Close to me", value: function(){ return ...; } } 
 
 ###<a name="minAggrValue" href="#minAggrValue">#</a>  minAggrValue
 `integer` If set, the categorical values are filtered by the aggregate value. Default is one (categories with at least one record are shown).
