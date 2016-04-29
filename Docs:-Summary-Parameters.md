@@ -70,10 +70,14 @@ _Default_: None
 _Examples_:
 
     { name: "Population", catSortBy: [ "1,000-10,000", "10,000-25,000", "25,000-50,000", "50,000+"] },
-    { name: "Month", catSortBy: _demo.Month_id }, // _demo.Month_id is an array that describes month order
-    { name: "Cylinders", catSortBy: "id" }, // sort by number
-    { name: "Session", catSortBy: "id", catLabel: {1: "1st", 2: "2nd"} }, // sort by (integer) value
-    catSortBy: [ { name: "# of Screenings" }, { name: "Close to me", value: function(){ return ...; } } // multiple sorting options
+    // _demo.Month_id is an array that describes month order
+     { name: "Month", catSortBy: _demo.Month_id }, 
+    // sort by number
+     { name: "Cylinders", catSortBy: "id" }, 
+    // sort by (integer) value
+     { name: "Session", catSortBy: "id", catLabel: {1: "1st", 2: "2nd"} },
+    // multiple sorting options
+     catSortBy: [ { name: "# of Screenings" }, { name: "Close to me", value: function(){ return ...; } } 
 
 ###<a name="minAggrValue" href="#minAggrValue">#</a>  minAggrValue
 `integer` If set, the categorical values are filtered by the aggregate value. Default is one (categories with at least one record are shown).
