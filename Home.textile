@@ -1,6 +1,7 @@
 h2. Sample Code
 
-Keshif only has one main function: its constructor with a few configuration parameters that describe the data source, the summaries, and the record display.
+Keshif only has one main function: a browser constructor with a few configuration parameters that describe the data source, the summaries, and the record display.
+
 ```javascript
 browser = new kshf.Browser({
   domID: "#chart_div",
@@ -19,7 +20,7 @@ browser = new kshf.Browser({
     { name: "Age at inaguration", panel: 'right' },
     { name: "Term Start", panel: 'bottom' }
   ],
-  itemDisplay: {
+  recordDisplay: {
     displayType: 'grid',
     textSearch: "Name",
     recordView: function(){ 
