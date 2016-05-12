@@ -23,8 +23,8 @@ _Default_: 107 (pixels)
 ### <a name="dirPath" href="#-barChartWidth">#</a> barChartWidth 
 `integer - optional` Width (in pixels) for left facet panel bar chart size. Setting it to zero will remove bar charts.
 
-### <a name="dirPath" href="#-loadedCb">#</a> loadedCb 
+### <a name="dirPath" href="#-onLoad">#</a> onLoad 
 `function - optional` Called after all the data sources are loaded and before charts & list are created. You can do any updates/bookkeeping on the data here.
 
-### <a name="dirPath" href="#-readyCb">#</a> readyCb 
+### <a name="dirPath" href="#-onReady">#</a> onReady 
 `function - optional` Called after all data sources are loaded and after charts & lists are created.
