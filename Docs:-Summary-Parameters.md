@@ -8,6 +8,15 @@
 ### <a name="value" href="#value">#</a> value
 `string OR function` TODO
 
+**Examples**:
+
+```javascript
+{ name: "Protein", value: "Protein (gr)", unitName: "gr"} // rename attribute name when both name and value are string
+{ name: "Implementation Status", value: "impl_status_chrome"} // same as above
+{ name: "Link count", value: function(){ return this.links.length; }} // custom computation
+{ name: "Average Travel Minutes", value: function(){ return this['Total Travel Minutes']/this['# Riders']; } } // custom
+```
+
 ### <a name="description" href="#description">#</a> description
 `string` The description of the data (attribute) presented in the summary. This is shown in the summary header ( i ) info button mouse-over.
 
