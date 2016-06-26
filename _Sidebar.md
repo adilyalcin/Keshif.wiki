@@ -6,7 +6,7 @@ The interactive demo list is [here](http://www.keshif.me).
 
 ### API Documentation
 
-* [Docs: Browser Parameters](./Docs-:-Browser-Parameters)
+* [Docs: Browser Parameters](./Docs:-Browser-Parameters)
 * [Docs: Summary Parameters](./Docs:-Summary-Parameters)
-* [Docs: Loading Data](./Docs-:-Loading-Data)
+* [Docs: Loading Data](./Docs:-Loading-Data)
 * [Guidelines for Data Preparation](./Guidelines-for-Data-Preparation)
