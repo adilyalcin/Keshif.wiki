@@ -15,7 +15,7 @@ Keshif can be used with the following data file types:
 
 **Hint:** The dataset explorer at the [frontpage](http://www.keshif.me) indexes demos by file type and resource. Filter by *data source* to find example source code on how to apply a specific file loading approach.
 
-**Note:** You cannot currently use multiple file types in a browser unless you use a custom data loading function.
+**Note:** You cannot currently use multiple data sources or file types in a browser unless you use custom data loading function.
 
 ### Usage Options
 
