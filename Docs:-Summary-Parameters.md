@@ -92,6 +92,9 @@
  ..., catSortBy: [ { name: "# of Screenings" }, { name: "Close to me", value: function(){ return ...; } } 
 ```
 
+###<a name="catHeight" href="#catHeight">#</a> catHeight
+`integer` The pixel-height of a category in this summary. Default is 18.
+
 ###<a name="minAggrValue" href="#minAggrValue">#</a>  minAggrValue
 `integer` If set, the categorical values are filtered by the aggregate value. Default is one (categories with at least one record are shown).
 
