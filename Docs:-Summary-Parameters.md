@@ -153,7 +153,10 @@
 ### <a name="recordView" href="#recordView">#</a> recordView
 `string OR function` Function that takes a data record, and returns an html describing how an item should appear on the display.
 
-### <a name="sortingOpts" href="#sortingOpts">#</a> sortBy
+### <a name="sortBy" href="#sortBy">#</a> sortBy
+TODO
+
+### <a name="scatterBy" href="#scatterBy">#</a> scatterBy
 TODO
 
 ### <a name="onDOM" href="#onDOM">#</a> onDOM
